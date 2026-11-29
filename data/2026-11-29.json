@@ -1,0 +1,630 @@
+{
+  "report": {
+    "run_date": "2026-11-29",
+    "generated_at": "2026-11-29T01:50:58.295431+00:00",
+    "timezone": "Asia/Tokyo",
+    "lookback_hours": 48,
+    "feeds_total": 16,
+    "feeds_ok": 16,
+    "item_count": 51,
+    "errors": [],
+    "summary_error": "one or more services failed; see workflow logs"
+  },
+  "items": [
+    {
+      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+      "link": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+      "published_at": "2026-11-29T00:57:07+00:00",
+      "summary": "<p>Article URL: <a href=\"https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797\">https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50683882\">https://news.ycombinator.com/item?id=50683882</a></p>\n<p>Points: 22</p>\n<p># Comments: 5</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Lua as a Query Language",
+      "link": "https://remy.wang/blog/lua-ql.html",
+      "published_at": "2026-11-29T00:09:06+00:00",
+      "summary": "<p>Article URL: <a href=\"https://remy.wang/blog/lua-ql.html\">https://remy.wang/blog/lua-ql.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50683565\">https://news.ycombinator.com/item?id=50683565</a></p>\n<p>Points: 12</p>\n<p># Comments: 4</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "link": "https://github.com/Zabaca/peat",
+      "published_at": "2026-11-28T22:39:20+00:00",
+      "summary": "<p>Article URL: <a href=\"https://github.com/Zabaca/peat\">https://github.com/Zabaca/peat</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50682897\">https://news.ycombinator.com/item?id=50682897</a></p>\n<p>Points: 36</p>\n<p># Comments: 6</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "published_at": "2026-11-28T22:12:15+00:00",
+      "summary": "<p>Article URL: <a href=\"https://github.com/pocketbase/pocketbase/issues/7872\">https://github.com/pocketbase/pocketbase/issues/7872</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50682659\">https://news.ycombinator.com/item?id=50682659</a></p>\n<p>Points: 170</p>\n<p># Comments: 67</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "link": "https://trost.co/venndetta/",
+      "published_at": "2026-11-28T21:47:13+00:00",
+      "summary": "<p>Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out:<p><a href=\"https://trost.co/venndetta/\" rel=\"nofollow\">https://trost.co/venndetta/</a><p>Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts.<p>Scoring is 40 pts for st",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "The importance of understanding what the fuck is going on",
+      "link": "https://blog.jsbarretto.com/post/understanding",
+      "published_at": "2026-11-28T21:41:36+00:00",
+      "summary": "<p>Article URL: <a href=\"https://blog.jsbarretto.com/post/understanding\">https://blog.jsbarretto.com/post/understanding</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50682381\">https://news.ycombinator.com/item?id=50682381</a></p>\n<p>Points: 76</p>\n<p># Comments: 21</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "link": "https://archive95.net/",
+      "published_at": "2026-11-28T21:17:51+00:00",
+      "summary": "<p>Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web.<p>While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlook",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "published_at": "2026-11-28T20:47:38+00:00",
+      "summary": "<p>Article URL: <a href=\"https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html\">https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681878\">https://news.ycombinator.com/item?id=50681878</a></p>\n<p>Points: 41</p>\n<p># Comments: 19</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "link": "https://tinysfo.com/",
+      "published_at": "2026-11-28T20:19:37+00:00",
+      "summary": "<p>Hey all!<p>For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.<p>I welcome feedback, and hope you have fun exploring!!</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681616\">htt",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "published_at": "2026-11-28T20:07:37+00:00",
+      "summary": "<p>Article URL: <a href=\"https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\">https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681509\">https://news.ycombinator.com/item?id=50681509</a></p>\n<p>Points: 273</p>\n<p># Comments: 183</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Language Modeling Is Compression [pdf]",
+      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "published_at": "2026-11-28T20:03:12+00:00",
+      "summary": "<p>Article URL: <a href=\"https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf\">https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681474\">https://news.ycombinator.com/item?id=50681474</a></p>\n<p>Points: 65</p>\n<p># Comments: 15</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "link": "https://pippin.chat",
+      "published_at": "2026-11-28T18:17:58+00:00",
+      "summary": "<p>Hi guys,<p>Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet.<p>It's free, no account is needed and it's end-to-end encrypted.<p>Let me know if you have any issues or questions.<p>Thanks,\nChris</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50680411\">https://news.ycombinator.com/item?id=506",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "published_at": "2026-11-28T17:53:53+00:00",
+      "summary": "<p>Article URL: <a href=\"https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive\">https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50680175\">https://news.ycombinator.com/item?id=50680175</a></p>\n<p>Points: 155</p>\n<p># Comments: 94</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Computer Disease (2020)",
+      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "published_at": "2026-11-28T17:12:25+00:00",
+      "summary": "<p>Article URL: <a href=\"https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/\">https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50679708\">https://news.ycombinator.com/item?id=50679708</a></p>\n<p>Points: 200</p>\n<p># Comments: 76</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "published_at": "2026-11-28T15:55:54+00:00",
+      "summary": "<p>Article URL: <a href=\"https://twitter.com/TimSweeneyEpic/status/2126682647862862063\">https://twitter.com/TimSweeneyEpic/status/2126682647862862063</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50678901\">https://news.ycombinator.com/item?id=50678901</a></p>\n<p>Points: 639</p>\n<p># Comments: 257</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Claude Code GitHub Actionsが便利だしBedrockでも使えるし",
+      "link": "https://qiita.com/moritalous/items/acbd691de2c262dbbd08?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-28T14:54:56+00:00",
+      "summary": "Claude Code GitHub Actionsを今日、改めて導入したんですが、めっちゃ便利！\n\nドキュメントはこちら。\nざっと図にするとこんな感じ。\n\nじつは、これ、AnthropicのAPIだけじゃなく、AmazonBedrockでも使えます！\n知らなかった〜\n...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Physics Breakthrough Simulator",
+      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "published_at": "2026-11-28T14:52:45+00:00",
+      "summary": "<p>Article URL: <a href=\"https://pages.ethanmdavidson.com/ai-physics-breakthrough\">https://pages.ethanmdavidson.com/ai-physics-breakthrough</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50678273\">https://news.ycombinator.com/item?id=50678273</a></p>\n<p>Points: 161</p>\n<p># Comments: 60</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "React JSXでのmapの作法(アロー関数)",
+      "link": "https://qiita.com/polymetisoutis/items/5fc821a2c7822b165975?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-28T14:30:52+00:00",
+      "summary": "問題が何処かまったく分からない・・・\nReactをとある教材で学習中、JSX内でmapを使う場面があり、\nCardを配列の要素分、画面に表示させる局面があった\n\n上記教材\nセクション6: コンポーネントの分割方法(Atomic Design)\n34.Pageの作成\nで...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "link": "https://github.com/RiccardoSottini/AffrescoUI",
+      "published_at": "2026-11-28T14:09:39+00:00",
+      "summary": "<p>Article URL: <a href=\"https://github.com/RiccardoSottini/AffrescoUI\">https://github.com/RiccardoSottini/AffrescoUI</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50677861\">https://news.ycombinator.com/item?id=50677861</a></p>\n<p>Points: 104</p>\n<p># Comments: 80</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！",
+      "link": "https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-28T13:06:20+00:00",
+      "summary": "はじめに\nSkill、便利ですよね\nただ、普段の仕事で使うMicrosoft 365 CopilotくんでもSkillを使いたい！と思っても、環境によってはSkill機能が使えないこともあるかと思います。\nじゃあどうするか・・・。\n毎回、OneDrive上のSkillを探...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "published_at": "2026-11-28T11:57:04+00:00",
+      "summary": "<p>Article URL: <a href=\"https://malspark.com/blog/malicious-gguf-models-hugging-face/\">https://malspark.com/blog/malicious-gguf-models-hugging-face/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676752\">https://news.ycombinator.com/item?id=50676752</a></p>\n<p>Points: 261</p>\n<p># Comments: 86</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Audible removes download option for purchased audiobooks",
+      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "published_at": "2026-11-28T11:51:27+00:00",
+      "summary": "<p>Article URL: <a href=\"https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks\">https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676723\">https://news.ycombinator.com/item?id=50676723</a></p>\n<p>Points: 1091</p>\n<p># Comments: 429</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Farewell",
+      "link": "https://github.com/p-e-w/heretic/issues/601",
+      "published_at": "2026-11-28T11:42:26+00:00",
+      "summary": "<p>Article URL: <a href=\"https://github.com/p-e-w/heretic/issues/601\">https://github.com/p-e-w/heretic/issues/601</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676672\">https://news.ycombinator.com/item?id=50676672</a></p>\n<p>Points: 1023</p>\n<p># Comments: 411</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "【AWS】Amazon Neptuneにグラフセッションが来たので、どれくらい安くなるのか試してみた",
+      "link": "https://qiita.com/yakumo_09/items/6c1764ee0c216819cd47?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-28T08:29:53+00:00",
+      "summary": "はじめに\n2026年11月27日に、Amazon Neptune Analytics の新しいグラフの種類として Neptune Graph Sessions が GA しました。\n\n私は個人的に Neptune が好きで、最近は AI-DLC のようなチーム開発の文...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "初めての re:Invent に行ってきます！",
+      "link": "https://qiita.com/s_moriyama/items/201f4b9bc5a3dab28a98?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-28T07:50:01+00:00",
+      "summary": "はじめに\n初めて AWS re:Invent へ現地参加します！\n今回は、個人ではなく所属する会社の一メンバーとして参加することになっています。\nまずは、このような素晴らしい機会をいただいたことに感謝したいです、ありがとうございます。\nre:Invent 及び、いわゆる「...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "なんか全体的に青とか茶色っぽくてやたら説明臭い画像",
+      "link": "https://qiita.com/rana_kualu/items/f58211eea3fa7186e59a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-28T06:47:35+00:00",
+      "summary": "この手の画像が目に入った瞬間、どれだけ優れているように見えるテキストだったとしても即座に回れ右するんですが、一般的にはそうでもないんですかね？\n\nせめてもう少しくらいAI臭さを隠す努力くらいしてほしい。",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "【Oracle AI Data Platform】Notebook を Workflow のジョブにして毎日 7 時に実行する：手で止めたクラスタで失敗した話も",
+      "link": "https://qiita.com/engchina/items/ab313cba6f3a979c67f0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-28T06:36:20+00:00",
+      "summary": "初めに\n前回の記事では、Oracle AI Data Platform（以下 AIDP）の Notebook で External Catalog の受注データを集計し、結果を Standard catalog の Delta 表 default.default.sora...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "【Oracle AI Data Platform】Notebook で External Catalog の受注データを集計し、結果を Delta 表に保存する",
+      "link": "https://qiita.com/engchina/items/39444155670c87c66ef2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-28T05:57:48+00:00",
+      "summary": "初めに\n前回の記事では、Oracle Autonomous AI Lakehouse（以下 ADB）の表を、Oracle AI Data Platform（以下 AIDP）の External Catalog として登録しました。今回はその続きです。\nAIDP の Not...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "初心者がダイエットアプリ作ってみた【個人開発】",
+      "link": "https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-28T05:31:28+00:00",
+      "summary": "はじめに\nダイエットアプリを入れては消す、を何度も繰り返してきました。\n理由はいつも同じで、体重計に乗るのがつらくなるからです。\n昨日より 0.4kg 増えているだけで気持ちが折れて、記録が止まり、そのままアプリを開かなくなります。\nそこで、体重を一切記録しないダイエット...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話",
+      "link": "https://qiita.com/nezumickey/items/7fe0d1630ecff5000e6a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-28T05:22:51+00:00",
+      "summary": "高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話\n前回、中学生のときに「型情報で式を区切る」というアイデアで自作言語 Zenith を紹介しました。あれから1年弱。その方式は捨てました。今はレベル宣言という別の仕組みで、括弧な...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "【Oracle AI Data Platform】Autonomous AI Lakehouse の表を External Catalog に登録する：日本語の合成受注データで画面ごとに追う",
+      "link": "https://qiita.com/engchina/items/ce25eb5c3510e6ce0031?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-28T04:47:28+00:00",
+      "summary": "初めに\nOracle AI Data Platform（以下 AIDP）では、Oracle Autonomous AI Lakehouse（以下 ADB）の表を External Catalog として登録すると、AIDP の Master catalog から ADB ...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "DataScience&DataEngineering MeetUp #3 レポート",
+      "link": "https://qiita.com/mshdtksk/items/ebb3aeb8cfd39b4caa9c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-28T03:58:52+00:00",
+      "summary": "イベント概要\n　2026年11月24日，DataScience&amp;DataEngineering MeetUp #3を開催した．本イベントは，データサイエンスとデータエンジニアリングの垣根を超えた交流を目的としており，会場（Snowflake合同会社 オフィス）とオンライン...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "1時間で作るPerlOS: Yet Another Perl Computer",
+      "link": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
+      "published_at": "2026-11-27T23:32:57+00:00",
+      "summary": "普段書いているC言語のプログラムで疑問に思ったことはないでしょうか？ #include で使われる標準ライブラリの実体は、どこにある？ main関数が呼ばれるまで、誰がどんなことをしている？ printf関数は、どうやって文字を画面に出している？ この記事では、組み込み用のPerl言語処理系「microperl」を自作OSに組み込み、起動するとPerlのシェルが使える「PerlOS」を作る手順を解説します。 最初はC言語で自作OSの数十行のコードを書いて、仮想環境QEMUを用いてシリアルコンソール経由で文字を表示できるところから始めます。printfが存在しないベアメタ...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Microsoft Copilot Chat の「フェアユース」 公正使用の制限について",
+      "link": "https://qiita.com/makinono/items/2a224ce24f6674bc27f1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-27T23:06:16+00:00",
+      "summary": "はじめに\n職場の Copilot Chat ユーザーが、仕事の途中に「利用上限に達した。今までと同じ使い方ができるのかな」とちょっとザワつき始めた2026年11月。\nこの利用上限通知の背景にあるのが、フェアユース（fair use）と言われる制限です。\n本記事で扱うのは、...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "パスキーは最強で美しいよ、正しく実装すればね",
+      "link": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
+      "published_at": "2026-11-27T23:00:52+00:00",
+      "summary": "近年、パスワード漏洩やフィッシングによる不正アクセス、さらには証券口座の乗っ取りといった認証にまつわるセキュリティ事件が後を絶ちません。こうしたニュースが出るたびに、「パスワードを使い回さないようにしよう」「SMS や認証アプリによる 2 段階認証を設定しよう」といった対策記事や呼びかけを目にします。 しかし、現在の攻撃手法はそれよりも一歩先を行っており、偽サイトを中継してリアルタイムに認証情報を奪う リアルタイムフィッシング（AiTM: Adversary-in-the-Middle 攻撃） の前では、従来の SMS や認証アプリを使った 2 段階認証すら突破されてしまいます。実際、金...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "【GitHub日報】初登場ゼロが8日連続、spec-kitが再ランクイン — 2026-11-28",
+      "link": "https://qiita.com/Git_Dayori/items/fbd342d5ad92c7552e29?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-27T22:32:35+00:00",
+      "summary": "GitHub Trending から、日本の開発者に役立ちそうなリポジトリを毎日ピックアップしてお届けします。\n\n🆕 初登場（First Timers）\n今日初めてトレンド入りしたリポジトリ。\n（該当なし）\n\n🔁 常連（Repeat Performers）\n過去にもトレ...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/",
+      "published_at": "2026-11-27T22:30:00+00:00",
+      "summary": "<p>Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters, which let you assign a different instance size to each node role in an InfluxDB 3 Enterprise cluster. You can size the writer, reader, and compactor roles independently. You set the size for each role when you create a cluster or add nodes to an existing cluster, using the Amazon Timestream console, the AWS Command Line Interface (CLI), or the AWS SDKs.</p> \n<p>Time series workloads rarely load every part of a database the ",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/",
+      "published_at": "2026-11-27T21:03:00+00:00",
+      "summary": "<p>Amazon CloudWatch now offers basic OpenTelemetry enrichment for AWS service metrics at no additional cost. Basic enrichment turns the metrics that AWS services publish to CloudWatch into OpenTelemetry data points you can query with PromQL. It covers metrics that identify a resource, such as Amazon EC2 CPUUtilization with an InstanceId dimension. Enriched metrics get resource attributes for the Amazon Resource Name, cloud provider, Region, and account ID, plus an instrumentation scope naming t",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Codex CLI に貼った API キーは ~/.codex/sessions と SQLite に平文で残る：codex delete 後も DB ファイルに文字列が残り、--ephemeral なら残らなかった（Codex CLI 0.172.0で確認）",
+      "link": "https://qiita.com/supportapp3/items/48ddf2dba69dc2382f41?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-27T20:16:53+00:00",
+      "summary": "先に結論\n「このキーで 401 になる: sk-...」のように、Codex CLI のプロンプトに API キーを貼ったとき、それがどこに残るかを試しました（ダミーのキーで確認）。\n\n操作\n\nHOME 以下でキーの文字列が見つかった場所\n\ncodex exec...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available",
+      "published_at": "2026-11-27T19:00:00+00:00",
+      "summary": "<p><a href=\"https://aws.amazon.com/neptune/\">Amazon Neptune</a> now supports Neptune Graph Sessions, a compute mode designed for agents that scales memory and CPU automatically and scales to zero when idle. You can give each agent, user or task its own graph without paying for the 16 m-NCU minimum of a provisioned graph. You choose a starting size of 4 s-NCU (sessions Neptune capacity units) or 8 s-NCU of working memory when you create a graph.</p> \n<p>Applications such as GraphRAG assistants, A",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
+      "link": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
+      "published_at": "2026-11-27T16:15:44+00:00",
+      "summary": "「脆弱性対応をしてほしい」と頼まれたとき、古い PHP や Laravel のシステムでまずやるべきことは、個別のパッチ当てではありません。サポートが切れたバージョンには、もうセキュリティ修正が出ないからです。脆弱性対応の本体はサポートされているバージョンまで上げることです。 上げると聞くと大仕事に思えますが、今は Rector で機械的に書き換え、残りを AI に直させれば、たいていのシステムでは想像するほど大変ではありません。何から手を付ければいいかを、順に書きます。 2026 年 11 月 28 日時点の公式の情報です。 PHP 8.2 は、あと 1 か月ほどでセキュリティ修正が終...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "2027 Japan All AWS Credentials Engineersを目指してMicrocredentials「AWS アプリケーションネットワークの実証」を受けてみた",
+      "link": "https://qiita.com/haniwa_qiita/items/9d14fe2e42195cb038ea?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-27T14:54:53+00:00",
+      "summary": "目次\n\nはじめに（きっかけ）\n\n対象となる10個の Microcredentials\n\nAWS Microcredentials とは？\n「AWS アプリケーションネットワークの実証」の概要\n\n実際に受けてみた感想・所感\n\n1. 調べながら進めてOKだが、AI なしで...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "【Rails初学者向け】Ransackの日付範囲検索で、終了日当日のデータまで取得する仕組みを調べてみた",
+      "link": "https://qiita.com/Iriei/items/1c08ef5a4ba0857d0e9a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-27T12:36:30+00:00",
+      "summary": "はじめに\nRUNTEQにてプログラミングを学習中のイリエイです。\nカリキュラムでRails基礎の学習をしていた時の話しです。\nカリキュラム内のRailsの管理画面で、掲示板を作成日で検索できる機能を実装しました。\n最初は「開始日以降」「終了日以前」の条件を書けば終わりだと...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "【JISSEN】ドメイン記述ミニ言語",
+      "link": "https://qiita.com/J-T_ky2g/items/206b9a8d29982ff089c0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-27T11:51:04+00:00",
+      "summary": "前提\n\nAIとの壁打ち\nドメイン記述ミニ言語を使ってモデルを記述→TypwScriptで漏れを可視化してもらう→修正というワーク\n\n最初書いたものと感想\n\n大量に要素がある\n派生することがたくさんあるな\n優先度をつけないと散らかってしまう\n\ndata 本 = 書名 AN...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "ClaudeCodeのOpus 5.5が英語で喋りだす問題、みのるんさんの「claude-code-japanese-guard」を使ったらほぼ解決した",
+      "link": "https://qiita.com/inoyu-qiita/items/e3469857e012a23ed8fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-27T10:04:07+00:00",
+      "summary": "はじめに\nClaude CodeのOpus 5.5、気を抜くと英語で喋りだす、、！\nこの対策として、みのるんさんの「claude-code-japanese-guard」を導入して数日経ちました。自分の環境では、急に英語で返ってくることがほとんどなくなりました。\n前から英...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "November 27, 2026",
+      "link": "https://docs.cloud.google.com/release-notes#November_27_2026",
+      "published_at": "2026-11-27T08:00:00+00:00",
+      "summary": "<h2 class=\"release-note-product-title\">Managed Service for Apache Spark</h2>\n<h3>Feature</h3>\n<p><strong>Private Preview: Managed Service for Apache Spark on GKE v2</strong></p>\n<p>Run fully managed Apache Spark workloads natively on your Standard GKE clusters with the next-generation Managed Service for Apache Spark on GKE.</p>\n<p>To enroll in the preview and get projects allowlisted, reach out to dataproc-previews@google.com.</p>",
+      "source": "Google Cloud Release Notes",
+      "source_url": "https://cloud.google.com/feeds/gcp-release-notes.xml",
+      "tags": [
+        "gcp",
+        "cloud"
+      ]
+    },
+    {
+      "title": "【公式】Pyxelのユーザー作品集に「Play」ボタン追加！ ブラウザですぐに遊べます",
+      "link": "https://qiita.com/kitao/items/21044c77a6abe10afd80?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-11-27T06:25:53+00:00",
+      "summary": "広がるPyxelのコミュニティ\nPyxel（ピクセル）は、ドット絵を描いたり、ファミコン風の音を鳴らしたりできるPython向けのゲームエンジンです。公開から8年、ゲームやアプリの制作に使っていただいています。\nおかげさまで、GitHubのスターも19,000まであと少し...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Leanで安全制約を書くと、ハザード候補がビルドエラーとして見つかる",
+      "link": "https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error",
+      "published_at": "2026-11-27T04:40:24+00:00",
+      "summary": "Google の『Site Reliability Engineering』第2版に、「Safety Engineering for SRE with STPA and CAST」という章が加わりました。STAMP/STPA はシステム安全工学から生まれた考え方と分析手法で、Google では2021年に社内研修が始まり、2025年の SREcon では Google Maps への適用事例も紹介されています（STPA: Teaching a New Way to Prevent Outages at Google）。こうした流れと、STPA を SRE の実務にどう使うかは、STAMP...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
+      "link": "https://zenn.dev/tmknom/articles/github-app-token-exchange-system",
+      "published_at": "2026-11-27T02:51:13+00:00",
+      "summary": "GitHub ActionsではGITHUB_TOKENで権限が足りない場合、PAT（Personal Access Token）やGitHub App Token（Installation Access Token）を使います。PATに比べるとGitHub App Tokenはだいぶマシですが、Private Keyの管理が課題になります。そこで GATES というソフトウェアを作ってみたので紹介します。 GitHub App Tokenをワークフロー内で直接生成するには、GitHub AppのPrivate Keyをワークフローへ渡すのが一般的です。actions/create-gi...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "禁止しても止まらないClaudeの「欲」を飼いならしてみる",
+      "link": "https://zenn.dev/rescuenow/articles/9d1e89a941f4f1",
+      "published_at": "2026-11-27T02:47:09+00:00",
+      "summary": "Claudeにコードを書かせると、頼んでもない挙動をしれっと足してくることよくあって、「頼まれていないことはやるな」って書いても全然効いている感じがしないですよね。 Claudeはどうしても頼まれていなくても自分が考える良いものにしようとする「欲」が強いように感じます。 どうも、しもちです。 こういうときによく言われるのが「プロンプトは禁止じゃなくて肯定形で書け」というやつです。本当に効くのか疑問だったので実験してみました。 Pythonの標準ライブラリだけで、CSVをグループ別に集計するCLI csvsumを新しく作らせました。 以下の内容で依頼してみました。 --group-byと-...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "自宅PCを格安ファイルサーバーとして構築してみた",
+      "link": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
+      "published_at": "2026-11-27T02:09:30+00:00",
+      "summary": "ポート開放なしで、外からアクセスできる自宅ファイルサーバーを構築したので、構成をご紹介します。 この記事は、こんな人に向けています。 外部から接続できる自宅サーバーをなるべく安く構築したいが、ポート開放や認証まわりが不安な人 PC が余っていた 外から接続できるファイルサーバーが欲しかった せっかくなら認証周り（Auth0）も触ってみたかった ※ 記事執筆時点での価格 外から入る経路を作る主な手段を比べると、次のようになります。 一番の理由は Auth0 に触れてみたかった からです。 今回は個人で利用するファイルサーバーのため、Auth0 は必須ではありません。Access はログイン...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    }
+  ],
+  "day_summary": "",
+  "broadcast": "",
+  "service_summaries": {}
+}
