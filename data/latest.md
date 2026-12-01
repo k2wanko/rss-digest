@@ -1,102 +1,137 @@
-# RSS digest — 2026-11-30
+# RSS digest — 2026-12-01
 
-- Generated (UTC): 2026-11-30T02:25:20.673201+00:00
-- Items: 84
+- Generated (UTC): 2026-12-01T09:43:30.348533+00:00
+- Items: 104
 - Feeds OK: 16 / 16
 
 
 ## Hacker News (front page)
 
-- [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4) — `2026-11-30T00:53:27+00:00`
-- [The US Lock of the Web: Let's Talk about Let's Encrypt](https://ache.one/notes/the-us-lock-of-the-web) — `2026-11-29T23:54:57+00:00`
-- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) — `2026-11-29T23:39:37+00:00`
-- [Porting Old Llamasoft Games to iOS](https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/) — `2026-11-29T23:37:49+00:00`
-- [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/) — `2026-11-29T23:36:54+00:00`
-- [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/) — `2026-11-29T23:36:19+00:00`
-- [Increased Capacity Amplifies Direction](https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html) — `2026-11-29T23:32:07+00:00`
-- [Post-Quantum Encryption Adoption](https://radar.cloudflare.com/post-quantum) — `2026-11-29T23:31:48+00:00`
-- [Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit](https://github.com/oxydizer/rediwm) — `2026-11-29T23:12:16+00:00`
-- [Are atmospheric CO2 levels lowering our intelligence and making us anxious?](https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious) — `2026-11-29T23:03:10+00:00`
-- [Banned from Google?](https://bannedfromgoogle.com/) — `2026-11-29T23:02:27+00:00`
-- [The End of Robot Learning and the Last Research Agenda](https://vedder.io/misc/end_of_robot_learning.html) — `2026-11-29T21:48:10+00:00`
-- [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) — `2026-11-29T19:54:02+00:00`
-- [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) — `2026-11-29T18:35:02+00:00`
-- [Four federal cases trace $974M in Nvidia chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china) — `2026-11-29T18:28:11+00:00`
-- [Underrated reasons to be thankful VI](https://dynomight.net/thanks-6/) — `2026-11-29T18:03:47+00:00`
-- [Microplastics in household dust](https://idw-online.de/en/news881452) — `2026-11-29T17:48:42+00:00`
-- [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed) — `2026-11-29T17:26:09+00:00`
-- [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) — `2026-11-29T17:12:02+00:00`
-- [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) — `2026-11-29T17:02:54+00:00`
-
-## AWS What's New
-
-- [AWS Glue Data Catalog now supports built-in lineage for data and AI assets](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/) — `2026-11-29T22:49:00+00:00`
-- [AWS Certificate Manager announces Essentials and Pro plans](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/) — `2026-11-29T22:30:00+00:00`
-- [AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/) — `2026-11-29T21:00:00+00:00`
-- [AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/) — `2026-11-29T21:00:00+00:00`
-- [Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results](https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/) — `2026-11-29T20:18:00+00:00`
-- [Amazon S3 Files now supports mounting from agents outside your VPC](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/) — `2026-11-29T20:05:00+00:00`
-- [AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/) — `2026-11-29T18:51:00+00:00`
-- [AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/) — `2026-11-29T18:29:00+00:00`
-- [AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/) — `2026-11-29T18:00:00+00:00`
-- [Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/) — `2026-11-29T17:00:00+00:00`
-- [Amazon S3 Metadata removes the monthly fee for live inventory tables](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables/) — `2026-11-29T17:00:00+00:00`
-- [Amazon S3 now supports reading parts of multipart uploads in progress](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/) — `2026-11-29T17:00:00+00:00`
-- [Amazon S3 Storage Lens now supports metrics for S3 Tables](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics/) — `2026-11-29T17:00:00+00:00`
-- [Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/) — `2026-11-29T17:00:00+00:00`
-- [Amazon EMR introduces system tables for observability, auditing, and usage analytics](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables/) — `2026-11-29T16:00:00+00:00`
-- [AWS announces gated preview of Amazon EC2 at the edge](https://aws.amazon.com/about-aws/whats-new/2026/11/announces-amazon-ec2-at-the-edge-preview/) — `2026-11-29T16:00:00+00:00`
-- [Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/) — `2026-11-29T16:00:00+00:00`
-- [Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/) — `2026-11-29T10:00:00+00:00`
-- [AWS announces the public preview of AWS IAM Credential Broker](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/) — `2026-11-29T08:00:00+00:00`
-- [AWS Backup now protects on-premises and self-managed workloads](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-on-premises-self-managed-workloads/) — `2026-11-29T08:00:00+00:00`
-- [Amazon CloudWatch now supports profiles (preview)](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/) — `2026-11-29T08:00:00+00:00`
-- [AWS Systems Manager Cloud Extensions is now generally available](https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga/) — `2026-11-29T08:00:00+00:00`
-- [AWS announces the Multicloud Placement Advisor](https://aws.amazon.com/about-aws/whats-new/2026/11/multicloud-placement-advisor/) — `2026-11-29T08:00:00+00:00`
-- [AWS Transform for mainframe introduces a modernization build agent (preview)](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent/) — `2026-11-29T08:00:00+00:00`
-- [Observations in Amazon CloudWatch for proactive incident detection (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/) — `2026-11-29T08:00:00+00:00`
-- [AWS announces Payments Manager](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payments-manager/) — `2026-11-29T08:00:00+00:00`
-- [Announcing Amazon EC2 High Memory U8inh instances](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/) — `2026-11-29T08:00:00+00:00`
-- [Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog](https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/) — `2026-11-29T08:00:00+00:00`
-- [AWS introduces Forward Deployed Engineering Competency for Services Partners](https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/) — `2026-11-29T07:00:00+00:00`
-
-## Qiita Trending (official)
-
-- [「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ](https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-29T19:05:48+00:00`
-- [なぜ AI は堂々と嘘をつくのか？ AI エージェントの「心理学」と「行動学」— 8 回中 2 回ウソつきの実験から分かったこと](https://qiita.com/songchong/items/cf50402859f6d83f9024?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-29T19:05:08+00:00`
-- [最新SDKでビルドしたらアプリが起動しなくなった話から考える、システム保守と互換性](https://qiita.com/poku_log/items/180521e18268d6b0340b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-29T12:16:06+00:00`
-- [【JISSEN】第3回リアルイベントに参加して](https://qiita.com/polymetisoutis/items/03046c1d54a73e0fa15b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-29T10:42:19+00:00`
-- [ないならば、作ってしまおう、デバッガー ~VS Code 拡張編~ x86 の C# を VS Code で止める](https://qiita.com/takahino/items/36ca9f55bd4dc472147e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-29T09:41:58+00:00`
-- [Day0 (11/29) AWS re:Invent 2026 参加レポート・現地速報](https://qiita.com/yakumo_09/items/5c75166a042d81a55a7d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-29T09:33:23+00:00`
-- [【Teams＋Copilot】母語で話し、母語で理解する多言語会議。Azure Speechで自動言語検出と91言語の翻訳字幕も試してみた](https://qiita.com/makinono/items/df210971af30c0f69c0c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-29T09:01:41+00:00`
-- [Reactを使っているそこの学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？](https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-29T07:48:28+00:00`
-- [大事なメールを見逃さず、外出先から開発を進める。Dotsに任せている3つのこと](https://qiita.com/Tachiuo/items/f5d04bd914791a1d2f3c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-29T06:15:22+00:00`
-- [【Docker入門】Nginxコンテナを起動してWindowsからWebページにアクセスする](https://qiita.com/NoguchiHikaru/items/2de25296eb5af3b88e3b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-29T04:49:17+00:00`
-- [【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた](https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-29T04:40:01+00:00`
-- [ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI](https://qiita.com/k2_naka/items/7ae283ff0157c35aee60?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-29T04:21:59+00:00`
-- [Elasticsearchの権限変更が検索に反映されない事故を防ぐ ACL同期の実装](https://qiita.com/takumi_engineer/items/d78243f4c4c47c9c960d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-29T00:00:22+00:00`
-- [GASエディタに Gemini が来ない。聞いたら、とっくに来てた ── 爆速生成を GASクイックで資産化する話](https://qiita.com/shu15511551/items/a71b5715cacb83fa055c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-28T23:53:07+00:00`
-- [MCP の中に AI を飼ってはいけなかった ── GASマネージャーを「Python 直撃 3 秒台」へ作り直した話](https://qiita.com/shu15511551/items/6cce16cbe262a50ee3c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-28T22:09:13+00:00`
-- [Claude Code GitHub Actionsが便利だしBedrockでも使えるし](https://qiita.com/moritalous/items/acbd691de2c262dbbd08?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-28T14:54:56+00:00`
-- [「送り仮名を無視する言語」のために Language Server を作った話 ― 日本語プログラミング言語 Mind の VS Code 拡張](https://qiita.com/shin3tky/items/d542a5a340ddd8ee06fa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-28T13:44:35+00:00`
-- [Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！](https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-28T13:06:20+00:00`
-- [【AGENTS.md】AIは古い指示を9割信じる。一文足すだけで「コードに従う割合」が4%→91%に](https://qiita.com/mizuki_wakabayashi/items/0521a6bcdf967e19a7da?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-28T12:29:22+00:00`
-- [【新卒エンジニア体験記】苦しい日もあった入社7か月の記録](https://qiita.com/fuyunoki/items/d9fad1d25a7c5dd8d577?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-28T12:28:25+00:00`
-- [Claude Code プラグイン入門、3スコープの書き込み先と安全確認を実機で検証した](https://qiita.com/kai_kou/items/e0401d98b44711e0c7a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-28T07:09:07+00:00`
-- [なんか全体的に青とか茶色っぽくてやたら説明臭い画像](https://qiita.com/rana_kualu/items/f58211eea3fa7186e59a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-28T06:47:35+00:00`
-- [初心者がダイエットアプリ作ってみた【個人開発】](https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-28T05:31:28+00:00`
-- [ElastiCache Serverless for ValkeyのDynamoDB cachingをLambda+cdkdで試してみた](https://qiita.com/news_it_enj/items/ac541d96c8bb999eda7d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-28T04:47:38+00:00`
+- [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/) — `2026-12-01T08:51:47+00:00`
+- [Bob's Company](https://lucumr.pocoo.org/2026/11/28/bob/) — `2026-12-01T08:46:34+00:00`
+- [C++ Needs to Catch Up, and Fast](https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast) — `2026-12-01T08:18:00+00:00`
+- [Pegasus spyware maker registers as a Canadian lobby](https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html) — `2026-12-01T06:46:14+00:00`
+- [Cloudflare Clairic System One Extraction Models Are Now Open-Weight](https://blog.cloudflare.com/open-clairic/) — `2026-12-01T03:08:58+00:00`
+- [Cause of FAA systems failure that grounded flights nationwide identified](https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html) — `2026-12-01T02:45:29+00:00`
+- [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe/) — `2026-12-01T01:34:31+00:00`
+- [Red heads are linked to a mutation that makes them resistant to anesthesia (2024)](https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia) — `2026-12-01T00:50:51+00:00`
+- [Why is the keyboard and telephone numbers in a different order? (2020)](https://retrocomputing.stackexchange.com/questions/15611) — `2026-12-01T00:27:51+00:00`
+- [Advent of Puzzles – An advent calendar with 25 logic puzzles](https://adventofpuzzles.io/) — `2026-12-01T00:01:11+00:00`
+- [Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf) — `2026-11-30T23:00:42+00:00`
+- [Best Buy Putting 4K UHD Discs Back on Store Shelves](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/) — `2026-11-30T22:58:26+00:00`
+- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) — `2026-11-30T22:55:32+00:00`
+- [Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second](https://bel.belfortlabs.com/) — `2026-11-30T22:27:19+00:00`
+- [Writing a paper is no longer a signal](https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/) — `2026-11-30T21:27:13+00:00`
+- [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/) — `2026-11-30T21:26:04+00:00`
+- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) — `2026-11-30T19:48:01+00:00`
+- [Show HN: Device, a free open-source DAW for Mac, Windows and Linux](https://devicedaw.github.io/) — `2026-11-30T19:18:14+00:00`
+- [Philip Emanuel Weidmann has died](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/) — `2026-11-30T19:15:22+00:00`
+- [Netflix turns low-fidelity media into production-grade HDR with GlowNet](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da) — `2026-11-30T18:56:37+00:00`
 
 ## Zenn Trending
 
-- [[LLMの仕組みから理解する] Strands Decider はどう動いているのか](https://zenn.dev/aws_japan/articles/strands-decider-how-it-works) — `2026-11-29T07:14:55+00:00`
-- [複数サービス構成でのフィーチャーフラグ導入設計](https://zenn.dev/yasuakiomokawa/articles/14b996f741648f) — `2026-11-29T07:03:40+00:00`
-- [ECS on EC2は管理が面倒なだけだと思っていた：レガシーアプリをリプラットフォームして見えた使い道](https://zenn.dev/yoss_k3/articles/138243d2bea924) — `2026-11-29T03:00:05+00:00`
-- [Proxmox内で802.1Xの検証を完結させよう (CML/Windows VM)](https://zenn.dev/5x4x7/articles/d02753e9a6974d) — `2026-11-29T02:14:27+00:00`
-- [Kiroと Lambda MicroVMs で Software Factory を作る（実践編）：IssueからPRまで任せる](https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try) — `2026-11-29T01:20:29+00:00`
-- [Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ](https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup) — `2026-11-29T01:20:16+00:00`
-- [Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする](https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check) — `2026-11-28T12:38:14+00:00`
-- [図解でわかるOpenShift入門](https://zenn.dev/gachigachi/books/openshift-visual-guide) — `2026-11-28T11:24:17+00:00`
-- [ルールを増やすな、検証を自動化しろ](https://zenn.dev/karamage/articles/506ee10c5fdc59) — `2026-11-28T10:49:29+00:00`
-- [Kubernetesをどれで動かすか - 選択肢を比べてみる](https://zenn.dev/r4ynode/articles/kubernetes-distributions) — `2026-11-28T03:00:05+00:00`
-- [Amazon CloudFrontで固定IPあるいは証明書を持つユーザーのみのアクセスを許可する構成](https://zenn.dev/aws_japan/articles/cloudfront-mtls-ip-or-cert) — `2026-11-28T02:37:47+00:00`
+- [Web 標準動向 2026年11月版](https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611) — `2026-12-01T03:00:05+00:00`
+- [SendGrid Event Webhook で 届かなかったメールを拾う](https://zenn.dev/porters_tech/articles/c0c9ff0c92eecd) — `2026-12-01T01:00:07+00:00`
+- [「ローカルで再現しません」の前に疑うこと ── QAが実際に踏んだ“環境の差”5選](https://zenn.dev/sdb_blog/articles/ooba-blog-009) — `2026-12-01T00:00:24+00:00`
+- [OSS貢献はプルリクだけじゃない！1ヶ月でOpenTelemetryのTriagerになるまで](https://zenn.dev/satoshikamiyama/articles/otel-advent-calendar-2026) — `2026-12-01T00:00:23+00:00`
+- [AIエージェント時代のE2E自動テストフレームワーク "e2e" について](https://zenn.dev/tsuemura/articles/81194bee65de6a) — `2026-11-30T23:04:15+00:00`
+- [ssh 先の Claude Code に手元のマイクで音声入力する話](https://zenn.dev/daiius/articles/micmux-ssh-microphone-forwarding) — `2026-11-30T22:30:05+00:00`
+- [並列開発していたら http.ServeMux の二重登録で panic した話](https://zenn.dev/handy_inc/articles/5328a133042b68) — `2026-11-30T21:00:06+00:00`
+- [M5Stack StopWatchで作る自作スマートウォッチ](https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch) — `2026-11-30T15:00:08+00:00`
+- [アウトプットをアウトカムに昇華させる覚悟](https://zenn.dev/kubell/articles/9d10af80187fd4) — `2026-11-30T10:45:47+00:00`
+- [Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った](https://zenn.dev/shougo/articles/goda-rogue-vim-beta) — `2026-11-30T10:33:14+00:00`
+- [Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています](https://zenn.dev/layerx/articles/20261126-haro-clm-automation) — `2026-11-30T09:39:43+00:00`
+- [エージェントと画面の間に AG-UI を推す理由](https://zenn.dev/chot/articles/agui-between-agent-and-ui) — `2026-11-30T06:47:29+00:00`
+- [AI Slop登壇を、温かく見守ると状況が良くなるのだろうか](https://zenn.dev/watany/articles/c71f53f8c99002) — `2026-11-30T02:52:33+00:00`
+- [AI 時代のオンボーディング](https://zenn.dev/dress_code/articles/c2daa990d4a52f) — `2026-11-30T01:00:07+00:00`
+- [作って学ぶ Void のしくみ](https://zenn.dev/morinokami/books/how-void-works) — `2026-11-29T23:51:43+00:00`
+- [ITエンジニア採用広報入門](https://zenn.dev/tbpgr/books/5c603f123db36d) — `2026-11-29T22:20:36+00:00`
+- [Claude Data を使ってリソース管理ダッシュボードを作成してみた](https://zenn.dev/sonicmoov/articles/d9e6e71eabbf2a) — `2026-11-29T15:00:08+00:00`
+
+## Qiita Trending (official)
+
+- [仕事のほとんどをAIに任せられるようになった営業が、じゃあ今何をそんなに忙しくしているのか。そもそも忙しいのか。](https://qiita.com/takasuke22/items/98f8ee67ebb2adc33242?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T01:25:27+00:00`
+- [「AIに仕事を奪われる？」｜今、求人が爆増中の言語TOP5](https://qiita.com/nuco_d/items/2509c81f812f2ceb5206?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T01:22:26+00:00`
+- [文章校正ツール「Typoless」〜カスタム辞書の苦悩〜](https://qiita.com/kazama-k1/items/cfd59946f68706a01d8f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:10:13+00:00`
+- [AIが絶対にわからないことをどう伝えるか ― コーヒー焙煎編](https://qiita.com/tomoma2/items/fc650d475b98a76468cb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:09:42+00:00`
+- [ブラウザだけで SD-WAN・SSE・SCC・CCC の実機連携を遊び尽くす「SASE 体験ツアー」を作ってみた](https://qiita.com/KoheiYamashita1/items/e3b54fad52e298892747?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:09:38+00:00`
+- [Pythonで地震を解析するならObsPy。地震波形の取得から可視化・周波数解析まで](https://qiita.com/kkqiitasystemi/items/ff60abdf6381b36ec3ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:09:11+00:00`
+- [CLAUDE.md は「令和の Excel マクロ」だった](https://qiita.com/TaichiYamasaki/items/9226c32f8877616722e7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:09:03+00:00`
+- [金融系 EKS エンジニアが、「ECS ならどうやる？」を5つの観点で深掘りしてみた](https://qiita.com/daitak/items/121911d6f84dc7712431?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:08:58+00:00`
+- [【クソアプリ】Windows95 DG Edition](https://qiita.com/pik/items/787116d20bc7cdc3db31?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:06:41+00:00`
+- [Happy Holidays 2026 from OpenChain](https://qiita.com/AyumiWatanabe/items/053c3f432c25788f2703?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:06:05+00:00`
+- [プリザンターのダッシュボード経由でテーブルにデータを登録する](https://qiita.com/maki_s/items/a0bc5545ff0bf9e97a6c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:05:52+00:00`
+- [個人的な課題を解決するアプリをたくさん作ってくれてありがとうAI大好き！](https://qiita.com/okayus/items/abb0ecfb6ca82e5e5237?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:05:45+00:00`
+- [Cursor + mkdocs で CCNP ハンズオンガイドを 10 分で作ってみた](https://qiita.com/hiroactivity/items/aaa7bd7307b320c82c99?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:04:17+00:00`
+- [AI を使った新しい Power BI 開発 （Power BI Agentic）🧠〜基礎編〜](https://qiita.com/akihiro_suto/items/d47869ed1cdaed9021a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:04:10+00:00`
+- [「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全](https://qiita.com/kikuziro/items/580da6efb303b01d9ec0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:04:05+00:00`
+- [「聞く」から「任せる」へ ― AI Agent を使い始めて変わった作業と、安心して任せるためのちょっとした備え](https://qiita.com/omomukumamani_piroshi/items/5948adfaab08efcac69f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:01:54+00:00`
+- [2026年12月、まだAIに仕事は奪われないと思う理由と、車に轢かれた5分間の話](https://qiita.com/sapi_kawahara/items/5651b6499ca494ae9145?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T16:59:11+00:00`
+- [コミュニティを盛り上げたいなら「光るオタク」を見つけよう](https://qiita.com/ponponmikankan/items/69067913ab37ce11bbf8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T15:00:36+00:00`
+- [地震情報地図描画システムを6年越しにWebアプリ化した話](https://qiita.com/compo031/items/5da9e8773cc905180519?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T15:00:34+00:00`
+- [スーパーの店舗分布の二点相関関数](https://qiita.com/inuverse44/items/1b352023fa761371c2c6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T13:13:15+00:00`
+- [期限直前のカバーが不要になった｜issue作成とDB設計を段階的に任せて、AI時代の「設計力」を育てた3ヶ月の記録](https://qiita.com/Nao52/items/d280c852af9abe0195fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T11:37:53+00:00`
+- [本番環境に入れるAWSセキュリティ対策6選と、導入前にチームで決めておくこと](https://qiita.com/Nao52/items/a9903fbbd26af6fba1b4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T11:18:06+00:00`
+- [「ECDSA が破られた」は本当か：ePrint 2026/3020（決定的な準指数時間の離散対数アルゴリズム）を読む](https://qiita.com/satokan3/items/015dacd6e133c9f1327e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T09:02:04+00:00`
+- [AI は敵か、味方か？【特集】AI 時代の情報セキュリティ — 悪用された AI の攻撃を、味方の AI で守る](https://qiita.com/songchong/items/60ed7d9056db1c433556?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T08:05:08+00:00`
+- [「AIが暗号を破った」と聞いたら：CIRGをめぐる経緯と発表を読むための確認項目](https://qiita.com/satokan3/items/01d94979529bd4806ba0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T06:17:02+00:00`
+- [Claudeは変われる。激太りCLAUDE.md専門ダイエットプログラム「AIZAP」](https://qiita.com/nuco_d/items/281e0383bf23d851890d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T03:50:34+00:00`
+- [【デンソー超え】Opus5.5が世界最高精度のQRコードスキャナーを作った【個人開発】](https://qiita.com/yangon/items/25584d343d0345b95dbb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-29T23:47:09+00:00`
+
+## AWS What's New
+
+- [AWS Interconnect - last mile is now generally available with AT&T](https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/) — `2026-11-30T19:30:00+00:00`
+- [Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision](https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes) — `2026-11-30T17:01:00+00:00`
+- [Amazon EBS now supports multi-Availability Zone volumes](https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes) — `2026-11-30T16:45:00+00:00`
+- [AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/) — `2026-11-30T14:00:00+00:00`
+- [Reintroducing AWS Amplify for web apps that go live in under a minute](https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/) — `2026-11-30T08:00:00+00:00`
+- [Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs](https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/) — `2026-11-30T08:00:00+00:00`
+- [AWS Transform now supports EBS Adaptive Volumes](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/) — `2026-11-30T08:00:00+00:00`
+- [AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity](https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/) — `2026-11-30T06:00:00+00:00`
+- [AWS Quick now catches what changes in your work and follows up the way you would (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/) — `2026-11-30T02:51:00+00:00`
+- [New features for AWS Quick include Kiro integration and a shared license](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/) — `2026-11-30T00:58:00+00:00`
+- [Find, buy, and pull premium container content on Amazon ECR Public](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content) — `2026-11-29T23:19:00+00:00`
+- [AWS Glue Data Catalog now supports built-in lineage for data and AI assets](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/) — `2026-11-29T22:49:00+00:00`
+- [AWS Certificate Manager announces Essentials and Pro plans](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/) — `2026-11-29T22:30:00+00:00`
+- [AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/) — `2026-11-29T21:00:00+00:00`
+- [AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/) — `2026-11-29T21:00:00+00:00`
+- [Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results](https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/) — `2026-11-29T20:18:00+00:00`
+- [Amazon S3 Files now supports mounting from agents outside your VPC](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/) — `2026-11-29T20:05:00+00:00`
+- [Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models](https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/) — `2026-11-29T18:56:00+00:00`
+- [AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/) — `2026-11-29T18:51:00+00:00`
+- [AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/) — `2026-11-29T18:29:00+00:00`
+- [AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/) — `2026-11-29T18:00:00+00:00`
+- [Amazon Connect Customer now attributes evaluation scores to specific self-service AI agents](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents/) — `2026-11-29T18:00:00+00:00`
+- [AWS publishes an open-source Terraform provider for agentic CX designer](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/) — `2026-11-29T18:00:00+00:00`
+- [AWS Quick now includes Quick Docs (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/) — `2026-11-29T17:37:00+00:00`
+- [Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/) — `2026-11-29T17:00:00+00:00`
+- [Amazon Bedrock Guardrails announces stateful guardrails in gated preview](https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/) — `2026-11-29T17:00:00+00:00`
+- [Amazon S3 Metadata removes the monthly fee for live inventory tables](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables/) — `2026-11-29T17:00:00+00:00`
+- [Amazon S3 Storage Lens now supports metrics for S3 Tables](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics/) — `2026-11-29T17:00:00+00:00`
+- [Amazon S3 now supports reading parts of multipart uploads in progress](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/) — `2026-11-29T17:00:00+00:00`
+- [Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/) — `2026-11-29T17:00:00+00:00`
+
+## GitHub Blog
+
+- [More agents, fewer blind spots: Inside GitHub Copilot code review](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) — `2026-11-30T17:30:00+00:00`
+- [Private vulnerability reporting is reshaping open source security on GitHub](https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/) — `2026-11-30T16:00:00+00:00`
+
+## Google AI Blog
+
+- [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/) — `2026-11-30T17:00:00+00:00`
+- [We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls/) — `2026-11-30T15:00:00+00:00`
+
+## OpenAI Blog
+
+- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) — `2026-11-30T08:00:00+00:00`
+- [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) — `2026-11-30T00:00:00+00:00`
+- [Smart Biz iT builds a cyber coach for small businesses with dots](https://openai.com/business/customer-stories/smart-biz-it-dots) — `2026-11-30T00:00:00+00:00`
+
+## Google Cloud Release Notes
+
+- [November 30, 2026](https://docs.cloud.google.com/release-notes#November_30_2026) — `2026-11-30T08:00:00+00:00`
+
+## Cloudflare Changelog
+
+- [AI Gateway - Send up to 10 custom metadata entries per request](https://developers.cloudflare.com/changelog/post/2026-11-30-custom-metadata-limit/) — `2026-11-30T00:00:00+00:00`
+- [BYOIP - Bring your own ASN with BYOIP](https://developers.cloudflare.com/changelog/post/2026-11-30-bring-your-own-asn/) — `2026-11-30T00:00:00+00:00`
