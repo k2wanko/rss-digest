@@ -1,0 +1,1208 @@
+{
+  "report": {
+    "run_date": "2026-12-04",
+    "generated_at": "2026-12-03T20:51:18.876555+00:00",
+    "timezone": "Asia/Tokyo",
+    "lookback_hours": 48,
+    "feeds_total": 16,
+    "feeds_ok": 16,
+    "item_count": 100,
+    "errors": [],
+    "summary_error": "one or more services failed; see workflow logs"
+  },
+  "items": [
+    {
+      "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
+      "link": "https://github.com/veniallc/cell-llm",
+      "published_at": "2026-12-03T20:25:15+00:00",
+      "summary": "<p>Article URL: <a href=\"https://github.com/veniallc/cell-llm\">https://github.com/veniallc/cell-llm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50751895\">https://news.ycombinator.com/item?id=50751895</a></p>\n<p>Points: 6</p>\n<p># Comments: 1</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency",
+      "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "published_at": "2026-12-03T20:15:19+00:00",
+      "summary": "<p>Article URL: <a href=\"https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901\">https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50751763\">https://news.ycombinator.com/item?id=50751763</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "NixOS 26.11 Released",
+      "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "published_at": "2026-12-03T19:24:34+00:00",
+      "summary": "<p>Article URL: <a href=\"https://nixos.org/blog/announcements/2026/nixos-2611/\">https://nixos.org/blog/announcements/2026/nixos-2611/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50751083\">https://news.ycombinator.com/item?id=50751083</a></p>\n<p>Points: 99</p>\n<p># Comments: 20</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Flux 3.1 Image",
+      "link": "https://bfl.ai/blog/flux-3-1",
+      "published_at": "2026-12-03T18:30:20+00:00",
+      "summary": "<p>Article URL: <a href=\"https://bfl.ai/blog/flux-3-1\">https://bfl.ai/blog/flux-3-1</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50750293\">https://news.ycombinator.com/item?id=50750293</a></p>\n<p>Points: 20</p>\n<p># Comments: 4</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "link": "https://tailscale.com/blog/pqc-key-exchange",
+      "published_at": "2026-12-03T18:29:02+00:00",
+      "summary": "<p>Article URL: <a href=\"https://tailscale.com/blog/pqc-key-exchange\">https://tailscale.com/blog/pqc-key-exchange</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50750276\">https://news.ycombinator.com/item?id=50750276</a></p>\n<p>Points: 126</p>\n<p># Comments: 23</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "published_at": "2026-12-03T18:00:00+00:00",
+      "summary": "Mid-conversation instruction and tool changes preview",
+      "source": "Google AI Blog",
+      "source_url": "https://blog.google/technology/ai/rss/",
+      "tags": [
+        "ai",
+        "google"
+      ]
+    },
+    {
+      "title": "Rex is now publicly available",
+      "link": "https://www.superlogical.com/rex",
+      "published_at": "2026-12-03T17:37:30+00:00",
+      "summary": "<p>Article URL: <a href=\"https://www.superlogical.com/rex\">https://www.superlogical.com/rex</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50749455\">https://news.ycombinator.com/item?id=50749455</a></p>\n<p>Points: 53</p>\n<p># Comments: 5</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Prelude 9B open European model",
+      "link": "https://openeurollm.eu/blog/prelude-announcement",
+      "published_at": "2026-12-03T17:32:51+00:00",
+      "summary": "<p>Article URL: <a href=\"https://openeurollm.eu/blog/prelude-announcement\">https://openeurollm.eu/blog/prelude-announcement</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50749376\">https://news.ycombinator.com/item?id=50749376</a></p>\n<p>Points: 442</p>\n<p># Comments: 89</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "published_at": "2026-12-03T17:20:53+00:00",
+      "summary": "<p>Article URL: <a href=\"https://www.superlogical.com/updates/rex-available-to-everyone\">https://www.superlogical.com/updates/rex-available-to-everyone</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50749139\">https://news.ycombinator.com/item?id=50749139</a></p>\n<p>Points: 345</p>\n<p># Comments: 145</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+      "link": "https://arktype.io/docs/blog/3.0",
+      "published_at": "2026-12-03T17:15:40+00:00",
+      "summary": "<p>ibrary author here!<p>since our last major release, agentic dev has drastically shifted the trade offs between a purely dynamic library import and an extra build step that can optimize bundle size and startup time.<p>arktype 3.0's headline feature is `@ark/aot`, which allows users to opt into a precompilation process that fully leverages the capabilities of our set-theoretic type system to output JS that is 15x faster to validate, 21x smaller and 63x quicker to start than Zod 4.<p>in our inte",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Laravel for COBOL",
+      "link": "https://github.com/pihedy/laravel-cobol",
+      "published_at": "2026-12-03T16:37:44+00:00",
+      "summary": "<p>Article URL: <a href=\"https://github.com/pihedy/laravel-cobol\">https://github.com/pihedy/laravel-cobol</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50748433\">https://news.ycombinator.com/item?id=50748433</a></p>\n<p>Points: 291</p>\n<p># Comments: 102</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "How Far Behind Are Open-Weight Models?",
+      "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "published_at": "2026-12-03T16:22:57+00:00",
+      "summary": "<p>Article URL: <a href=\"https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html\">https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50748168\">https://news.ycombinator.com/item?id=50748168</a></p>\n<p>Points: 326</p>\n<p># Comments: 265</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Introducing MiniMax M4",
+      "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "published_at": "2026-12-03T15:52:34+00:00",
+      "summary": "<p>Article URL: <a href=\"https://github.com/MiniMax-AI/MiniMax-M4\">https://github.com/MiniMax-AI/MiniMax-M4</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50747624\">https://news.ycombinator.com/item?id=50747624</a></p>\n<p>Points: 309</p>\n<p># Comments: 102</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Fingerprinting Chess Players by Their Move Timings",
+      "link": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "published_at": "2026-12-03T15:40:53+00:00",
+      "summary": "<p>Article URL: <a href=\"https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings\">https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50747426\">https://news.ycombinator.com/item?id=50747426</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+      "link": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+      "published_at": "2026-12-03T15:40:23+00:00",
+      "summary": "<p>Article URL: <a href=\"https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778\">https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50747415\">https://news.ycombinator.com/item?id=50747415</a></p>\n<p>Points: 218</p>\n<p># Comments: 149</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "link": "https://www.grilled.media/feed-a-bee/",
+      "published_at": "2026-12-03T14:43:06+00:00",
+      "summary": "<p>Article URL: <a href=\"https://www.grilled.media/feed-a-bee/\">https://www.grilled.media/feed-a-bee/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50746447\">https://news.ycombinator.com/item?id=50746447</a></p>\n<p>Points: 436</p>\n<p># Comments: 136</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "link": "https://github.com/giovantenne/nixorium",
+      "published_at": "2026-12-03T14:15:12+00:00",
+      "summary": "<p>Article URL: <a href=\"https://github.com/giovantenne/nixorium\">https://github.com/giovantenne/nixorium</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50746009\">https://news.ycombinator.com/item?id=50746009</a></p>\n<p>Points: 93</p>\n<p># Comments: 34</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Mistral Crash Dynamics, aka Crashtral",
+      "link": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "published_at": "2026-12-03T14:02:25+00:00",
+      "summary": "<p>Article URL: <a href=\"https://mistral.ai/news/mistral-crash-dynamics/\">https://mistral.ai/news/mistral-crash-dynamics/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50745806\">https://news.ycombinator.com/item?id=50745806</a></p>\n<p>Points: 87</p>\n<p># Comments: 5</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "source": "OpenAI Blog",
+      "source_url": "https://openai.com/blog/rss.xml",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+      "source": "Google AI Blog",
+      "source_url": "https://blog.google/technology/ai/rss/",
+      "tags": [
+        "ai",
+        "google"
+      ]
+    },
+    {
+      "title": "What Could Object Pascal Look Like in 2030?",
+      "link": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
+      "published_at": "2026-12-03T13:50:02+00:00",
+      "summary": "<p>Article URL: <a href=\"https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/\">https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50745638\">https://news.ycombinator.com/item?id=50745638</a></p>\n<p>Points: 44</p>\n<p># Comments: 21</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Transferring Human Thoughts into Qwen",
+      "link": "https://ruxytrace.com/research/thought-transfer/",
+      "published_at": "2026-12-03T13:20:42+00:00",
+      "summary": "<p>Article URL: <a href=\"https://ruxytrace.com/research/thought-transfer/\">https://ruxytrace.com/research/thought-transfer/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50745210\">https://news.ycombinator.com/item?id=50745210</a></p>\n<p>Points: 173</p>\n<p># Comments: 92</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "All software sucks (2007)",
+      "link": "https://harmful.cat-v.org/software/",
+      "published_at": "2026-12-03T13:16:56+00:00",
+      "summary": "<p>Article URL: <a href=\"https://harmful.cat-v.org/software/\">https://harmful.cat-v.org/software/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50745164\">https://news.ycombinator.com/item?id=50745164</a></p>\n<p>Points: 147</p>\n<p># Comments: 168</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "link": "https://blog.cloudflare.com/project-quantum-leap/",
+      "published_at": "2026-12-03T12:13:29+00:00",
+      "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
+      "source": "Cloudflare Blog",
+      "source_url": "https://blog.cloudflare.com/rss/",
+      "tags": [
+        "cloud",
+        "infra"
+      ]
+    },
+    {
+      "title": "How we measure alignment",
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "source": "OpenAI Blog",
+      "source_url": "https://openai.com/blog/rss.xml",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "モデル選びを自動化！VS Code 1.149 の Model router を GUI で作って、判断の点数を見てみた",
+      "link": "https://qiita.com/shahin0809/items/4dfccad3a722dd03914c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-03T11:23:35+00:00",
+      "summary": "はじめに\nこんにちは！一人アドカレ三日目のロホマン シャヒンです！\nこの記事は、VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 の3日目です。\n\nこの記事が少...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
+      "link": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-03T08:31:57+00:00",
+      "summary": "🐛この記事の概要\n生成AIの普及により、攻撃の自動化や、AIを組み込んだアプリ特有の脆弱性が話題になることが増えてきました。そのような状況で、改めて脆弱性について調べている人も多いのではないかと思います。そして、こんなことを思うこともあるのではないでしょうか？\n「脆弱性に...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
+      "link": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
+      "published_at": "2026-12-03T08:17:22+00:00",
+      "summary": "佐藤一憲（Google Cloud, Developer Advocate） English version テスト用アプリに 4 体の worker で /swarm をかけた実際の実行を、Antigravity の Swarm UI の Hive ビューで再生したもの（15 分間の 15 件の投稿を早送り）。 AI コーディングエージェントを使うとき、いま主流のやり方は大きく 2 つあります。エディタやターミナルでエージェントと 1 問 1 答のチャットを繰り返すか、Antigravity の /goal のようにゴールを渡してテストが通るまで自律ループで走らせるかです。どちらも 1...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "LLM RL 学習が崩壊する場合にまず調査すべきこと",
+      "link": "https://zenn.dev/noetra_techblog/articles/3a812979343f05",
+      "published_at": "2026-12-03T08:00:33+00:00",
+      "summary": "LLM RL では学習が途中で崩壊してしまうことは珍しくありません。その原因は多岐にわたりますが、中でも比較的発生しやすくかつ調査もしやすいため最初に確認すべき要因として Training/Inference Mismatch があります。 LLM RL では大規模な計算を効率化するために学習と生成を担当するパッケージがそれぞれ独立した設計になっていることが一般的です。 Noetra 事後学習チームでは RL の実施に miles を使用しており、miles でも学習と生成を別々のエンジンで処理する構成をとります。 学習: Megatron-LM + Megatron-Bridge 生成...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "link": "https://openai.com/business/customer-stories/pillsbury",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "source": "OpenAI Blog",
+      "source_url": "https://openai.com/blog/rss.xml",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Kaggleコンペ紹介：Google - The Gemma 4 Developer Agent Competition",
+      "link": "https://zenn.dev/rktm/articles/bc8bcc604d431c",
+      "published_at": "2026-12-03T07:57:26+00:00",
+      "summary": "こんにちは、Rickです。 今回は、Kaggleで開催された「Google - The Gemma 4 Developer Agent Competition」に5人のチームで参加しました。結果は7,238チーム中2,799位と結果は振るいませんでしたが、いろいろな取り組みを行ったので、コンペの概要や1位の解法とあわせて共有したいと思います。 Claude CodeやCodexのように、issueを渡すとコードを読んで修正まで行うコーディングエージェントが広く使われるようになりました。ただ、こうしたエージェントの多くは、大規模な商用モデルに支えられています。本コンペは、手元のGPUでも動...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "npm・pnpm・Bun、2026年末の自分ならどれを選ぶか",
+      "link": "https://zenn.dev/mavericks/articles/e56d1c99eaeedf",
+      "published_at": "2026-12-03T07:42:32+00:00",
+      "summary": "この記事は Mavs Advent Calendar 2026 の3日目の記事です。 昨日のAI時代の歩き方の記事で予告したとおり、今日はパッケージマネージャーの話です。 今のプロジェクトでは、モノレポに対応しやすく、安定して使えそうなものということで pnpm を選んでいました。 ただ、直近の追加機能もありますし、あらためて考えると npm、pnpm、Bun、結局どれが良いのかは変わってくるのかなと思い、自分ならどれを選ぶかを考え直してみました！ yarn は自分がほとんど使ってきていないので、この記事では割愛します。 記載内容は 2026年12月初旬時点のものです。どのツールもリリー...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Copilot Chat にもスキルが来たので エージェントとスキルの使い分けを整理してみる",
+      "link": "https://qiita.com/Takashi_Masumori/items/fe06fe3d29959baf4480?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-03T03:33:27+00:00",
+      "summary": "はじめに\nMicrosoft 365 Copilot Chat（以下、Copilot Chat）でスキルが使えるようになりました。SKILL.md か ZIP をアップロードするか、チャットの中で作ることができます。\nチャットの中で頼むと、以下のようにスキルが作られます。...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "身体 Reliability Engineering",
+      "link": "https://zenn.dev/knowledgework/articles/body-reliability-engineering",
+      "published_at": "2026-12-03T03:00:05+00:00",
+      "summary": "この記事は ナレッジワーク Advent Calendar 2026 3日目の記事です。 お久しぶりです yuma です。 AI によるパラダイムシフトの中でいかがお過ごしでしょうか？ AI がどれだけ発達しようと身体を動かす喜びは残り続けるだろうと感じています。 なので、今日は僕が実践している健康習慣を SRE っぽく紹介しようと思います。 コンセプトは意志の力に頼らず、頑張らなくても回る仕組みで睡眠・食事・運動を整えることです。 これを通じて皆さんが健康のためのアクションをひとつでもしてくれたら嬉しいです。 科学的な根拠はない部分もありますし、N = 1 なのであくまで参考程度にして...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "空気が重かったチームを、愚者のふりをして立て直した話",
+      "link": "https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-03T02:44:32+00:00",
+      "summary": "はじめに\n株式会社カオナビのアドベントカレンダー 3日目を担当する、高井です。\n今年の1月から、僕は初めてチームリーダーになりました。そして、誰も話さない、空気の重いチームを作ってしまいました。そこから約1年。あの沈黙のチームが、「あったかいチーム」と言われるまでになりま...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる",
+      "link": "https://zenn.dev/kauche/articles/f8ca28fa05885f",
+      "published_at": "2026-12-03T02:23:44+00:00",
+      "summary": "この記事はカウシェ (Part 2) Advent Calendar 2026の3日目の記事です。 こんにちは、カウシェのつかびー(@tsukaby0) です。 カウシェは「100人で企業価値1兆円」を掲げていて、人数を増やさずにAIで価値を生む組織を目指しています。 エンジニアの間ではClaude Codeを使うのが当たり前になりましたが、社内を見渡すと、まだAIを使えていない業務や、活用がこれからの部署があります。そこで2026年10月から、Slackに常駐して依頼を受ける「AI社員」botを内製し、社内の一部業務を肩代わりさせています。 今回の記事では、その取り組みについてお話しし...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "はじめてのS3ファイル保存｜どこまで共通化し、flociで何をテストするか",
+      "link": "https://qiita.com/masashige0904/items/01060d810f34862d2ec1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-03T02:22:12+00:00",
+      "summary": "この記事はこんな人におすすめ\n\nS3でのファイル保存を初めて設計する方\n共通化の範囲とローカルでのテスト方法に迷っている方\n\nこの記事で得られること\n\n認可・キーの決定・DBへの記録と、保存操作を分ける考え方\n取得用の署名付きURLと、Docker内外の接続先を設計す...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "AI時代の開発が陥る「自己消費ループ」をどう防ぐか？──速く作れる時代だからこそ「終わらせることを始める」",
+      "link": "https://zenn.dev/wn_engineering/articles/2165b3f83a9288",
+      "published_at": "2026-12-03T00:00:06+00:00",
+      "summary": "この記事は「ウェルスナビ アドベントカレンダー2026」の記事です ウェルスナビ株式会社 開発部の北原です。 2026年を振り返ると 「終わらせることを始める」 という言葉を軸にチームと向き合い続けた1年でした。 生成AIやコーディングエージェントが日常のツールになり、プロダクト開発の景色は大きく変わりました。企画の壁打ちから仕様書の作成、画面設計、コードの実装まで、日々の開発スピードは目に見えて上がっています。 その一方で、AIが当たり前になったからこそ陥りやすい罠も目につくようになりました。 行動の質も量も上がり、生み出される生成物も増えているのに、 なぜかユーザーに価値が届いている...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Basin Catalog, Basin - Basin Catalog now supports object-level role-based access control",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-basin-catalog-object-rbac/",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "summary": "<p><a href=\"https://developers.cloudflare.com/basin-catalog/\">Basin Catalog</a> now supports object-level role-based access control (RBAC). You can scope account member policies and Account API tokens to specific catalogs, namespaces, tables, and views, instead of every catalog in your account.</p>\n<p>Previously, Basin Catalog permissions applied to all catalogs in an account. Object-level access lets you follow the principle of least privilege. For example, you can give an analytics team read a",
+      "source": "Cloudflare Changelog",
+      "source_url": "https://developers.cloudflare.com/changelog/rss/index.xml",
+      "tags": [
+        "cloudflare",
+        "devtools"
+      ]
+    },
+    {
+      "title": "Basin SQL, Basin - Basin SQL JSON functions now support documents up to 16 MiB",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-json-document-size-limit-increase/",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "summary": "<p><a href=\"https://developers.cloudflare.com/basin-sql/\">Basin SQL</a> JSON functions now accept JSON documents up to 16 MiB (16,777,216 bytes), increased from the previous 2,000-byte limit.</p>\n<p>The higher limit lets you query full application events, telemetry records, and logs stored as JSON strings in Apache Iceberg tables without preprocessing or splitting fields. It applies across JSON scalar functions, including <code>json_get</code>, <code>json_get_str</code>, <code>json_get_int</code",
+      "source": "Cloudflare Changelog",
+      "source_url": "https://developers.cloudflare.com/changelog/rss/index.xml",
+      "tags": [
+        "cloudflare",
+        "devtools"
+      ]
+    },
+    {
+      "title": "Stream, Queues - Subscribe to Stream events with Queues",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-event-subscriptions/",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "summary": "<p>You can now subscribe to <a href=\"https://developers.cloudflare.com/stream/\">Stream</a> events through <a href=\"https://developers.cloudflare.com/queues/event-subscriptions/\">Queues event subscriptions</a> and receive them on a queue. Process them with a Worker or an <a href=\"https://developers.cloudflare.com/queues/configuration/pull-consumers/\">HTTP pull consumer</a> to publish videos when they are ready, react to live broadcasts starting or stopping, or track caption and download progress.",
+      "source": "Cloudflare Changelog",
+      "source_url": "https://developers.cloudflare.com/changelog/rss/index.xml",
+      "tags": [
+        "cloudflare",
+        "devtools"
+      ]
+    },
+    {
+      "title": "Cloudflare Tunnel, Cloudflare Tunnel for SASE - Disconnect Cloudflare Tunnel replicas from the dashboard",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-disconnect-replicas-dashboard/",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "summary": "<p>You can now disconnect <a href=\"https://developers.cloudflare.com/tunnel/\">Cloudflare Tunnel</a> replicas from the Cloudflare dashboard. Before, this required the API.</p>\n<p>On a tunnel's <strong>Overview</strong> tab, the <strong>Replicas</strong> section has two new actions:</p>\n<ul>\n<li><strong>Disconnect all</strong> disconnects every <code>cloudflared</code> replica of the tunnel.</li>\n<li>The disconnect button in a replica's row disconnects only that replica.</li>\n</ul>\n<p>Rotating a t",
+      "source": "Cloudflare Changelog",
+      "source_url": "https://developers.cloudflare.com/changelog/rss/index.xml",
+      "tags": [
+        "cloudflare",
+        "devtools"
+      ]
+    },
+    {
+      "title": "「完全オフラインのAI試着アプリ」を設計してみた",
+      "link": "https://qiita.com/william_wale/items/6ae6684066ff26a458fc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T23:37:43+00:00",
+      "summary": "はじめに\nこの記事は会社のAdvent Calendar 2026 12月3日の記事です。\n今回は趣味で「スマホの中だけで完結するAI試着アプリ」の設計に挑戦しています。\nきっかけは、彼女が毎朝服選びで悩んでいるのを助けたいと思い、手持ちの服を全部スマホに登録して、コーデ...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "AI エージェントに任せた長時間ジョブの完了検知をどう設計するか",
+      "link": "https://qiita.com/mitsuakiejima/items/33b482d0e3fad8fae759?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T23:21:56+00:00",
+      "summary": "最近、Muse のような AI エージェントを常駐させて、調べものから実装、定時ジョブまで任せる使い方が広がっています。私も自分のエージェントを VM 上で動かし、日々の作業のかなりの部分を任せています。\n任せる仕事が増えると、エージェントの外側で走る処理も増えてきます。手...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "「前と同じメンバーにならないチーム分け」をプリザンターのサーバスクリプトで作った",
+      "link": "https://qiita.com/implem-mashiko/items/72fa8b6f3a87cc46a9bc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T22:12:21+00:00",
+      "summary": "この記事は「OSSのノーコード・ローコード開発ツール「プリザンター」 Advent Calendar 2026」の 3 日目の記事です。\n\nはじめに\n株式会社インプリムの DX 部でエンジニアをしています。昨日の 2 日目「Claude Code に作業ログを書かせて、日報...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Golden Kubestronaut認定までの道のりと学んだこと",
+      "link": "https://qiita.com/takahiro_fukushima/items/fb0cbb6fc14633c1de62?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T22:11:51+00:00",
+      "summary": "概要\n2026年10月27日、CNCF認定プログラムであるGolden Kubestronautに認定されました。\nおおよそになりますが、日本では38番目、世界で570番代後半のタイミングので認定です。\n最初はKubernetesの知識を体系的に身につけることが目的でした...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "ゲームの「守り」を担う審査チームが自社の技術カンファレンスでブース出展した際の工夫や苦労について",
+      "link": "https://qiita.com/kuniyosh1/items/ac1803d5115e44994f34?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T22:11:44+00:00",
+      "summary": "はじめに\nこんにちは！\nCPS部で審査業務を担当している@kuniyosh1です。\nいきなりですが、皆さんは GTC（GREE Tech Conference） をご存知でしょうか？\nGTCとは、2020年から開催している、グリーの技術的な取り組みやチャレンジを外部向けに...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "AWS マイクロクレデンシャル10種を受けて思ったこと",
+      "link": "https://qiita.com/Hiromitsu-asaoka/items/262c90ce64a762aa3fee?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T22:11:31+00:00",
+      "summary": "2026年11月27日、AWS が「2027 Japan All AWS Credentials Engineers」の申し込み要件を発表しました。今回大きかったのは、対象の AWS 認定12種に加え、マイクロクレデンシャル10種が初めて要件に入ったことです。 AWS の公...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "dotsと音声会話で開発 ~社内で独り言を言ってるヤバいやつになってみた~",
+      "link": "https://qiita.com/watanabe_masaru/items/04049d02be7f03dfc288?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T22:09:49+00:00",
+      "summary": "SapeetでPMとSWEをやっている渡辺です。\nロックマンエグゼやアイアンマンに憧れて、AI と話しながら開発できる環境を作りました。ChatGPT dots に口で頼むと、裏で Claude Code や Codex が動く、そんな「独り言」作業環境を紹介します。\n\n...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "「AI の答えが違う」は、AI のせいじゃなかった ― 社内データ AI の不満を数えて分かったこと",
+      "link": "https://qiita.com/Takashi_Matsuo/items/7482c2e387b92aafcc80?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T22:08:22+00:00",
+      "summary": "この記事は SEIYU&amp;TRIAL Advent Calendar 2026 の３日目の記事です！\n\nはじめに\n昨日は @fujithuro さんの「AIも読む前提で考えるADR - なぜそうしたのか？を残すために」でした\n「AI は書かれた意図しか読めない」――前...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Knowledge Studio 入門！AI ごとに分かれる集計の答えをそろえるには【Google Cloud で業務効率化】",
+      "link": "https://qiita.com/harunatotsuka/items/1fbef41268eb5b237621?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T22:07:48+00:00",
+      "summary": "はじめに\nこれまでの2日間で、Google Meet の議事録と、そこから生まれるタスクを、手元に自動で集める仕組みを作りました。\n\nタスクがたまってくると、「期限切れのタスクは何件？」のような集計を AI に任せたくなります。\nただ、「まだ終わっていない」に保留を入...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "AIを実装者という体にするとレビュー指摘の心理的負荷が下がる（かもね）",
+      "link": "https://qiita.com/subject/items/b230342aee43c7f109d8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T22:06:46+00:00",
+      "summary": "この記事はHubble Advent Calendar 2026の3日目の記事です。\n\nはじめに\nこんにちは。\nHubbleでバックエンドエンジニアをやっています@subject です。\nHubbleでは世間のご多分に漏れずAIを活用した効率化やクオリティの向上を図っ...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "よかれと思ったリファクタリングで実地検証を吹き飛ばした話",
+      "link": "https://qiita.com/kuru-to/items/56fb13cf4a5f6bc181eb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T22:06:28+00:00",
+      "summary": "はじめに\n数年前の話ですが、「これくらいの変更なら大丈夫だろう」という軽い気持ちでコードを整理した結果、お客様にご協力いただく予定だった実地検証の機会を吹き飛ばしてしまいました。\n本記事は、そんな私のやらかしと、なぜこのようなことが起きてしまったのか、同じ失敗を防ぐにはど...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "App ID prefix に苦しめられた話",
+      "link": "https://qiita.com/kz_kazuki/items/997f89126c65be0a07bf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T22:06:11+00:00",
+      "summary": "アプリの認証基盤を入れ替える開発で、実機ではログインできるのにシミュレーターではできない、という状態が続いていました。原因はアプリ本体の App ID prefix が Team ID と違っていたことです。Apple に依頼して、prefix を Team ID に揃えて...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "M5Stack製ロボット スタックチャンに私専属のAWSコンサルタントになってもらいました",
+      "link": "https://qiita.com/yoshimi0227/items/a44d0975cbe9bc6bb3a9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T22:03:40+00:00",
+      "summary": "とても可愛いスタックチャンを、AWSコンサルタントとしてお家にお迎えしてみました！\n\nM5Stackとスタックチャンとは\nM5Stackとは小型のマイコンモジュールで、手軽にIoT開発ができる製品として人気のプロダクトです。\nスタックチャンは、そんなM5Stackで構築され...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "source": "OpenAI Blog",
+      "source_url": "https://openai.com/blog/rss.xml",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "link": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "source": "OpenAI Blog",
+      "source_url": "https://openai.com/blog/rss.xml",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "AWS Cloud WAN now supports Policy Dry Run",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "summary": "<p>AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow across Regions, segments, and hybrid connections, one policy update can affect connectivity everywhere. Dry Run lets you validate changes safely, catch misconfigurations before they cause outages, and make changes to your network with confidence.</p>\n<p>Dry Run compares the routes your new policy version would produce with the routes in effect toda",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "How do you build securely when AI is writing more of the code?",
+      "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "published_at": "2026-12-02T18:30:34+00:00",
+      "summary": "<p>AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.</p>\n<p>The post <a href=\"https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/\">How do you build securely when AI is writing more of the code?</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "source": "GitHub Blog",
+      "source_url": "https://github.blog/feed/",
+      "tags": [
+        "github",
+        "devtools"
+      ]
+    },
+    {
+      "title": "AWS Ops Agent code change risk analysis is now generally available",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "summary": "<p>AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and environments. You can request an analysis through custom agents, chat, or webhooks, or turn on automatic pull request analysis for your developers' code repositories.</p> \n<p>Code change risk analysis uses production i",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "summary": "<p>Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own isolated branch of the production database to run and validate migrations in parallel, without coordinating access to a shared staging environment or queuing behind one another. As AI agents increase the pace of application ",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "【本気で学ぶOCI】テナンシとコンパートメントから始めるOCIの構造入門",
+      "link": "https://qiita.com/na-tamura/items/96a8e6428823ee804dea?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T14:58:58+00:00",
+      "summary": "はじめに\nこんにちは！\n本記事は「本気で学ぶOCI」シリーズの第2回です。\n【本気で学ぶOCI】OCIはOracle Databaseのためのクラウドなのか？国内の事例から整理してみた\n前回は OCI がどんな場面で使われているのかを、事例と直近の発表から見てきました。\n...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった",
+      "link": "https://qiita.com/yuyanz/items/157311f02ee40910fc22?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T14:39:27+00:00",
+      "summary": "はじめに\nCopilotに日程調整メールを書いてもらう。\n⇒「あ、候補日には曜日も入れてほしい」とダメ出しをする。\n⇒その場では直る。\n⇒次に別のチャットでメールを頼んだ際、また同じことを指摘する。\n・・・面倒ですよね。\nこれを解決する方法の１つとして、「いいなぁ」と思っ...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Varlock is joining Cloudflare",
+      "link": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+      "source": "Cloudflare Blog",
+      "source_url": "https://blog.cloudflare.com/rss/",
+      "tags": [
+        "cloud",
+        "infra"
+      ]
+    },
+    {
+      "title": "【OCI認定】他クラウド全冠の新卒が教える！Architect・Networking・Securityで戸惑った違い",
+      "link": "https://qiita.com/KyoyaNishida/items/1ce8aa73328407c06077?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T08:56:50+00:00",
+      "summary": "はじめに\nKDDIアイレットの西田です。\n今年の4月から9月にかけて、AWSとGoogle Cloudの資格を全冠しました。\nその流れで、OCI（Oracle Cloud Infrastructure）のArchitect、Networking、Securityの3つも受...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
+      "published_at": "2026-12-02T08:24:00+00:00",
+      "summary": "<p>AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams.</p> \n<p>You can now set up one agent for your whole AWS Organization from your management account or a delegated administrator account. It gets read-only access to cost and usage data across your member accounts, plus Amazon CloudWatch metrics and AWS CloudTrail activity for investigations. The agent can also answer questions in natural language ",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "source": "OpenAI Blog",
+      "source_url": "https://openai.com/blog/rss.xml",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "summary": "<p>Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it e",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "summary": "<p>AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup.</p> \n<p>For networking (preview), AWS Ops Agent uses automated reasoning to troubleshoot connectivity issues across your accounts and Regions, finds missing or misconfigured firewalls, and recommends ways to improve network resiliency and close moni",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "AWS Ops Agent  adds constellations for cross-team incident response",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "summary": "<p>AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-specific Agent Spaces and brings the right team's Agent Spaces into cross-team incident investigations. Each team configures and manages their own agent's skills, memories, capabilities, and permissions.</p> \n<p>When incidents span multiple teams ",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "AWS Ops Agent integrates with Well-Architected optimization",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "summary": "<p>AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance.</p> \n<p>It prioritizes recommendations based on your business goals, impact, and effort, and provides ready-to-use AWS Systems Manager (SSM) runbooks to automate supported fixes. You can also upload AWS CloudFormation, Terraform, or AWS Cloud Development Kit (AWS CDK) files to get specific infrast",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "summary": "<p>AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control.</p> \n<p>Finding the root cause is only part of incident response. You still need to act on it safely. With directed mitigation plans, you define which actions AWS Ops Agent can take and approve actions before they run. AWS Ops Agent checks that each action is safe to apply before it runs, confirms afterward that the issue",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "summary": "<p>Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and more cost-efficient to run on shared clusters. Each tenant, represented as a data group, can now be encrypted with its own AWS KMS key, restored from a backup independently, and moved between clusters within seconds, with no application chan",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "summary": "<p>Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You simply select an Aurora PostgreSQL cluster, a target S3 Tables bucket, and the tables to replicate, and Aurora handles the rest, with no pipelines to build or maintain.</p> \n<p>With this integration, you and your AI agents can analyze operational d",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "summary": "<p>AWS AI Factories now offer&nbsp;Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements.</p> \n<p>Each AWS AI Factory combines AI accelerators, high-performance networ",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "summary": "<p>Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your sending, automatically and at no additional cost.</p> \n<p>Mailbox providers such as Gmail, Yahoo, and Outlook consider the reputation of the sending IP address when deciding whether to accept a message. Until now, the sha",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "December 02, 2026",
+      "link": "https://docs.cloud.google.com/release-notes#December_02_2026",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "summary": "<h2 class=\"release-note-product-title\">API Gateway</h2>\n<h3>Feature</h3>\n<p><strong>API Gateway agent skills</strong></p>\n<p>API Gateway agent skills are available in the public\n<a href=\"https://github.com/google/skills\"><code>google/skills</code></a> repository:\n<code>api-gateway-openapi-spec-authoring</code>,\n<code>api-gateway-backend-security-and-rate-limiting</code>, <code>api-gateway-mcp-server</code>, and\n<code>api-gateway-troubleshooting</code>. AI coding agents that use these skills can ",
+      "source": "Google Cloud Release Notes",
+      "source_url": "https://cloud.google.com/feeds/gcp-release-notes.xml",
+      "tags": [
+        "gcp",
+        "cloud"
+      ]
+    },
+    {
+      "title": "設計は意思決定。ほぼやり直しの手戻りを経て学んだこと",
+      "link": "https://qiita.com/Gaakuu/items/a7100996dcff690a5ded?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T05:47:47+00:00",
+      "summary": "この記事は リンクアンドモチベーション Advent Calendar 2026 の2日目の記事です。\n\nはじめに\n株式会社リンクアンドモチベーションの青木です。\nAIの進化で、実装はAIに任せられるようになりました。一方で設計は、人間が勘所を理解していないとAIを使っても...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Exastroが構成情報と自動化手順を分ける仕組み ―― WhatとHowの分離とTrusted Autonomy",
+      "link": "https://qiita.com/Exastro-community/items/2e3cb5c89429f98bb472?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T04:45:29+00:00",
+      "summary": "本記事について\n対象読者は、システムの構築・運用の自動化に携わるエンジニアと、自動化の仕組みづくりを検討している方です。Ansible や Terraform、GitOps などの自動化の考え方に触れたことがある方を想定しています。\n本記事は、Exastro IT Aut...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Orca使ってないやつおるか？",
+      "link": "https://zenn.dev/kra8/articles/777dd3cd435e89",
+      "published_at": "2026-12-02T03:20:45+00:00",
+      "summary": "こんにちは！ 今回は、AI Agentのための開発環境であるOrcaについて書きます。 Orcaは、Claude CodeやCodex、Grokなど、さまざまなAI Agentを一元管理できるOSSのADE（Agent Development Environment）です。 一般的な機能紹介はすでに世の中にたくさんあるので、今回は個人的に「これは便利！」と感じた機能と、あえてOrcaが向いていない人について書きたいと思います。 複数のAgentに並行してタスクを任せる際、Git Worktreeによる作業環境の分離をよしなにやってくれます。 Agentの稼働状況やコードの差分、ブラウザで...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Next.js App RouterでCookie操作制約について — Server ActionとRoute Handlerの使い分け",
+      "link": "https://zenn.dev/wn_engineering/articles/99acbb3b5c6d17",
+      "published_at": "2026-12-02T03:00:07+00:00",
+      "summary": "この記事は「ウェルスナビ アドベントカレンダー2026」の記事です こんにちは、フロントエンドエンジニアの金城です。 Next.js（App Router）で開発中、たまに以下のエラーに出くわすことがあります。 「Server ActionかRoute HandlerでしかCookieを変更できない」という内容はわかるのでさっと対応することが多いのですが、いつも次のような疑問が浮かんできます。 そもそも、なぜこの制約があるのか？ \"use server\" を付ければ解決するのか？ Server ActionとRoute Handler、どちらに寄せるべきなのか？ そこで本記事では、この制...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Obsidianを何に使ってんの？",
+      "link": "https://qiita.com/baclam/items/1b6c91f4249127b314d4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-02T01:09:02+00:00",
+      "summary": "この記事は「システムアイ Advent Calendar 2026」の 2 日目の記事です。\n\nはじめに\n「え、まだObsidian使ってんの？」となる日も近いかも、という気がしなくも無い今日この頃ですが、まだまだ使っているので自分の振り返りも兼ねて今の使い方を書いてみよう...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "published_at": "2026-12-02T01:05:00+00:00",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "source": "OpenAI Blog",
+      "source_url": "https://openai.com/blog/rss.xml",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "マネジメントされる側の仕事は「文句」を言うこと",
+      "link": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
+      "published_at": "2026-12-02T01:00:09+00:00",
+      "summary": "修正や追加の提案は、コメントまたはGitHubの編集リクエストでお待ちしております。 この記事はダイニー Advent Calendar 2026 2日目の記事です。 ダイニーで一番若いエンジニアのriya amemiya(21歳)です。 2026年11月13日に、次のイベントでこの記事と同じタイトルのLTをしました。 私自身もマネジメントされる側の一人です。 1on1での部下の仕事は、進捗の報告ではなく、文句や違和感、本音を上司に伝えることです。 「最近どう？」 「進捗は順調です」 このやり取りだけで終わる1on1は、よくあります。 時間が余っても今やっているタスクの説明で埋まり、上司...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "状態を上書きするか、操作を記録するかで変わるデータモデリング",
+      "link": "https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling",
+      "published_at": "2026-12-02T00:30:05+00:00",
+      "summary": "この記事は「Hacobell Developers Advent Calendar 2026」ー 2日目の記事です。 データ設計では、データを 1 行で持ち、変更があるたびに UPDATE で書き換える、CRUD をベースにしたモデリングがよく使われます。一方で、状態を上書きせず、行われた操作を 1 件ずつ記録していくモデリングもあります。直近の開発で、この 2 つを比べる機会がありました。 この記事では、業務システムで金額を見積もる機能を題材に、2 つのモデリングで同じ業務を表し、それぞれのメリットとデメリット、どちらを選ぶかの基準を紹介します。 見積もりは、ビジネスのいろいろな場面に...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "link": "https://openai.com/business/customer-stories/godaddy",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "source": "OpenAI Blog",
+      "source_url": "https://openai.com/blog/rss.xml",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "source": "OpenAI Blog",
+      "source_url": "https://openai.com/blog/rss.xml",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "source": "OpenAI Blog",
+      "source_url": "https://openai.com/blog/rss.xml",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "AI Gateway - Route requests to any provider that offers a model with multi-provider routing",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-multi-provider-routing/",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "<p>AI Gateway now supports multi-provider routing. When it is on, a request for a model can go to any provider that serves that model. For example, a request for a Claude model can go to Anthropic or to Google Vertex AI.</p>\n<p>Starting December 9, 2026, multi-provider routing is on by default for new gateways. Gateways created before then keep using the providers they use today until you turn the setting on.</p>\n<p>To turn on multi-provider routing for an existing gateway, go to your gateway's ",
+      "source": "Cloudflare Changelog",
+      "source_url": "https://developers.cloudflare.com/changelog/rss/index.xml",
+      "tags": [
+        "cloudflare",
+        "devtools"
+      ]
+    },
+    {
+      "title": "Cloud Workload Security - Cloud Workload Security supports Google Cloud",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-google-cloud-support/",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "<p><a href=\"https://developers.cloudflare.com/cloudflare-one/cloud-workload-security/\">Cloud Workload Security (CWS)</a> now supports Google Cloud, in addition to Cloudflare and Amazon Web Services (AWS). Route Google Cloud API requests through the CWS proxy to apply policy guardrails before requests reach Google Cloud.</p>\n<p>You can use workload filters and policies to allow approved operations and, when enforcement is enabled, block requests that violate your rules. For example, apply stricte",
+      "source": "Cloudflare Changelog",
+      "source_url": "https://developers.cloudflare.com/changelog/rss/index.xml",
+      "tags": [
+        "cloudflare",
+        "devtools"
+      ]
+    },
+    {
+      "title": "Cloudflare WAN, Magic Transit, Cloudflare One - Control static route redistribution to BGP peers",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-static-route-redistribution/",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "<p>Cloudflare WAN and Magic Transit accounts can now control whether Cloudflare advertises static WAN routes to BGP peers over IPsec and GRE tunnels.</p>\n<p>Static route redistribution is on by default, so existing BGP sessions keep their current behavior. When you turn it off, your BGP peers still receive routes learned from your other BGP peers and the prefixes in each tunnel's <strong>Additional Advertised prefix list</strong>.</p>\n<p>The setting applies to every BGP session over IPsec and GR",
+      "source": "Cloudflare Changelog",
+      "source_url": "https://developers.cloudflare.com/changelog/rss/index.xml",
+      "tags": [
+        "cloudflare",
+        "devtools"
+      ]
+    },
+    {
+      "title": "Stream - Clip videos, get caption files, and customize signed tokens with the Stream binding",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-stream-binding-clips-captions-tokens/",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "<p>The <a href=\"https://developers.cloudflare.com/stream/manage-video-library/bindings/\">Stream binding for Workers</a> now supports clipping videos, customizing signed URL tokens, and fetching caption files.</p>\n<p><strong>Clip a video</strong> into a new video from a time range of an existing one:</p>\n<div><div class=\"class\"><div class=\"relative flex border-b border-border\"><span class=\"bg-primary pointer-events-none absolute -bottom-px h-0.5 rounded-t-sm transition-[left,width] duration-200 e",
+      "source": "Cloudflare Changelog",
+      "source_url": "https://developers.cloudflare.com/changelog/rss/index.xml",
+      "tags": [
+        "cloudflare",
+        "devtools"
+      ]
+    },
+    {
+      "title": "Turnstile - Turnstile in China",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-turnstile-in-china/",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "<p>Turnstile in China is now available. Challenges and token validation use endpoints within Mainland China, eliminating cross-border network calls and making Turnstile 10x faster. For businesses serving customers in China, that means less waiting during signups, logins, and other protected interactions.</p>\n<p>Turnstile in China is included with the <a href=\"https://developers.cloudflare.com/turnstile/plans/\">Turnstile Enterprise plan</a>. To get Turnstile Enterprise, contact your account team.",
+      "source": "Cloudflare Changelog",
+      "source_url": "https://developers.cloudflare.com/changelog/rss/index.xml",
+      "tags": [
+        "cloudflare",
+        "devtools"
+      ]
+    },
+    {
+      "title": "Launch global cards faster with Stripe’s managed stablecoin card program",
+      "link": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "Today, we’re introducing a managed stablecoin card program that gives businesses a faster, simpler way to offer branded virtual cards linked to their customers’ stablecoin balances.",
+      "source": "Stripe Blog",
+      "source_url": "https://stripe.com/blog/feed.rss",
+      "tags": [
+        "fintech",
+        "devtools"
+      ]
+    },
+    {
+      "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
+      "link": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
+      "published_at": "2026-12-01T23:00:07+00:00",
+      "summary": "スクラップが 300 件を超え、どこに何を書いたかを grep では探しきれなくなりました。原本は Git に残したまま、NotebookLM（現 Gemini Notebook）に Claude Code から公式の MCP サーバー（以下、公式 MCP）で写しを入れ、Gemini アプリで複数のノートブックをまたいで聞くところまでは、公式の方法でできます。MCP は、AI のアプリに外部のツールをつなぐ標準の仕組みです。 筆者はスクラップ（記事のネタや下書きのメモ）を Git のリポジトリで管理しています。文字列検索のコマンド grep は言い換えに弱く、「Hive（Dart で使う...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
+      "link": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
+      "published_at": "2026-12-01T22:42:35+00:00",
+      "summary": "こんにちは。コロンビア大学でシステムセキュリティ・ソフトウェア検証などを研究している Koukyosyumei です。 前回の記事では、Rustのような型システムをアセンブリそのものに導入することで、機械語レベルでメモリ安全性を検査し、さらにその型検査器の健全性をLean 4で証明するNoCompilerというツールを紹介しました。 さて、今回はNoCompilerに、2つの機械語プログラムの機能等価性（Functional Equivalence）を形式検証する機能を追加し、AIエージェントにコンパイラが生成した機械語を直接最適化させてみた、という話です。 LLVMやGCCといったコン...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Muse飲みやってみた【人間主権喪失】",
+      "link": "https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-01T22:06:55+00:00",
+      "summary": "「Muse飲みがしたい」\nこんにちは、Sapeetでコミュニケーションデザイナーをしています、くさかべです。\n10月末に彗星のごとくローンチされた、AIエージェント「Muse」。\n「なんか気になる。使ってみたい。」と思っていた矢先、 「Museに全部おまかせで頼んだ」 と...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "現場作業でのSplunk備忘録",
+      "link": "https://qiita.com/yhara-222/items/0f02cb7c644b00e2e678?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-01T22:05:08+00:00",
+      "summary": "目次\n\nはじめに\nSplunkとは\nSPLとは\nまとめ\n参考書籍\n参考サイト\n\nはじめに\n今年度から新しい現場に参画しました！\n新しい現場では Splunk Enterprise を使用しており、CTシステムや業務に必要なリソース（サーバー、ストレージ、ネットワーク帯域...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "LLMアプリケーション評価のアンチパターン7選",
+      "link": "https://zenn.dev/aishift/articles/7246500ac3064f",
+      "published_at": "2026-12-01T22:00:06+00:00",
+      "summary": "この記事はCyberAgent 26th Fresh Engineer's Advent Calendar 2026の2日目の記事です。 こんにちは、AI Shift AIチームの林崎 (@u_hyszk) です。 筆者は新卒でAI Shiftに入社し、お客様向けに構築したLLMアプリケーションの評価全般を担当しています。ここでの「評価」とは、LLMの入出力だけでなく、ユーザーの行動ログやフィードバックも利用して、品質を確認する取り組み全般を指します。 評価の進め方はお客様の業務やデータによって大きく異なるため、「成功パターン」を定義することは難しいと感じています。一方で、経験を重ねるう...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Cloudflare One Client - Cloudflare One Client for Windows (version 2026.9.4083.0)",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-warp-windows-ga/",
+      "published_at": "2026-12-01T22:00:00+00:00",
+      "summary": "<p>A new GA release for the Windows Cloudflare One Client is now available on the <a href=\"https://developers.cloudflare.com/cloudflare-one/team-and-resources/devices/cloudflare-one-client/download/\">stable releases downloads page</a>.</p>\n<p>This hotfix resolves a regression specific to client versions 2026.7.1343.0 - 2026.9.3927.0 on Windows, where the in-app captive portal login window did not appear after a captive portal was detected, and selecting Open login page had no effect.</p>",
+      "source": "Cloudflare Changelog",
+      "source_url": "https://developers.cloudflare.com/changelog/rss/index.xml",
+      "tags": [
+        "cloudflare",
+        "devtools"
+      ]
+    }
+  ],
+  "day_summary": "",
+  "broadcast": "",
+  "service_summaries": {}
+}

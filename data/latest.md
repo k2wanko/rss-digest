@@ -1,141 +1,139 @@
-# RSS digest — 2026-12-03
+# RSS digest — 2026-12-04
 
-- Generated (UTC): 2026-12-02T16:34:19.810337+00:00
-- Items: 105
+- Generated (UTC): 2026-12-03T20:51:18.876555+00:00
+- Items: 100
 - Feeds OK: 16 / 16
 
 
 ## Hacker News (front page)
 
-- [AI 'Prepping' for the Medium Term](https://anil.recoil.org/notes/ai-prepping) — `2026-12-02T16:04:33+00:00`
-- [NSA Advises Immediate Transition to Post-Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) — `2026-12-02T15:52:27+00:00`
-- [GameMaker adopts Godot's AI policy, hoping to establish consistency](https://gamemaker.io/en/blog/gamemaker-ai-contributions) — `2026-12-02T14:48:05+00:00`
-- [Objections to "AI"](https://eugenrochko.com/robots) — `2026-12-02T14:34:39+00:00`
-- [Economist finds locking up students' phones adds 1–2 weeks of learning a year](https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking) — `2026-12-02T13:30:34+00:00`
-- [Don't Trust People Who Talk Like This](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this) — `2026-12-02T12:37:23+00:00`
-- [Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor](https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244) — `2026-12-02T12:00:58+00:00`
-- [The Bitter Lesson Ate Your AI Factory](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/) — `2026-12-02T11:52:13+00:00`
-- [Show HN: Code like a Viking (Hávamál programming language)](https://joisig.com/code-like-a-viking) — `2026-12-02T10:27:45+00:00`
-- [CellGemma – Model built to help accelerate discovery of new cancer therapies](https://deepmind.google/models/gemma/cellgemma/) — `2026-12-02T08:41:23+00:00`
-- [TinyGo 0.45.0](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0) — `2026-12-02T03:49:59+00:00`
-- [OpenMono: The open-source mono font](https://openmono.com/) — `2026-12-02T02:50:06+00:00`
-- [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) — `2026-12-02T01:56:11+00:00`
-- [Finding your ISP router's credentials](https://xetera.dev/article/finding-your-isp-routers-credentials) — `2026-12-02T00:08:29+00:00`
-- [The Moat Is Sinking](https://sharamp.com/personal/moat/) — `2026-12-01T22:15:36+00:00`
-- [Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers](https://www.microcontroland.org/en/projet.html) — `2026-12-01T21:47:47+00:00`
-- [Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)](https://caveman.so/news/introducing-caveling-2-mini) — `2026-12-01T21:20:01+00:00`
-- [Bacteria linked to inflammatory bowel disease identified with help from gamers](https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers) — `2026-12-01T20:39:45+00:00`
-- [ATProto's private data protocol is now in beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live) — `2026-12-01T19:07:37+00:00`
-- [Michael Levin's "Platonic Space Hypothesis" aims to explain emergent behavior](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/) — `2026-12-01T18:05:55+00:00`
+- [Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)](https://github.com/veniallc/cell-llm) — `2026-12-03T20:25:15+00:00`
+- [Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency](https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901) — `2026-12-03T20:15:19+00:00`
+- [NixOS 26.11 Released](https://nixos.org/blog/announcements/2026/nixos-2611/) — `2026-12-03T19:24:34+00:00`
+- [Flux 3.1 Image](https://bfl.ai/blog/flux-3-1) — `2026-12-03T18:30:20+00:00`
+- [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange) — `2026-12-03T18:29:02+00:00`
+- [Rex is now publicly available](https://www.superlogical.com/rex) — `2026-12-03T17:37:30+00:00`
+- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) — `2026-12-03T17:32:51+00:00`
+- [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) — `2026-12-03T17:20:53+00:00`
+- [Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator](https://arktype.io/docs/blog/3.0) — `2026-12-03T17:15:40+00:00`
+- [Laravel for COBOL](https://github.com/pihedy/laravel-cobol) — `2026-12-03T16:37:44+00:00`
+- [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) — `2026-12-03T16:22:57+00:00`
+- [Introducing MiniMax M4](https://github.com/MiniMax-AI/MiniMax-M4) — `2026-12-03T15:52:34+00:00`
+- [Fingerprinting Chess Players by Their Move Timings](https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings) — `2026-12-03T15:40:53+00:00`
+- [Adobe Acrobat Pro 2020 perpetual license no longer supported](https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778) — `2026-12-03T15:40:23+00:00`
+- [Bayer's 'Feed a Bee' campaign was used to fight bee protections](https://www.grilled.media/feed-a-bee/) — `2026-12-03T14:43:06+00:00`
+- [Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs](https://github.com/giovantenne/nixorium) — `2026-12-03T14:15:12+00:00`
+- [Mistral Crash Dynamics, aka Crashtral](https://mistral.ai/news/mistral-crash-dynamics/) — `2026-12-03T14:02:25+00:00`
+- [What Could Object Pascal Look Like in 2030?](https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/) — `2026-12-03T13:50:02+00:00`
+- [Transferring Human Thoughts into Qwen](https://ruxytrace.com/research/thought-transfer/) — `2026-12-03T13:20:42+00:00`
+- [All software sucks (2007)](https://harmful.cat-v.org/software/) — `2026-12-03T13:16:56+00:00`
+
+## Google AI Blog
+
+- [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — `2026-12-03T18:00:00+00:00`
+- [3 Gemini holiday trends — and prompts to try](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/) — `2026-12-03T14:00:00+00:00`
+
+## OpenAI Blog
+
+- [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) — `2026-12-03T14:00:00+00:00`
+- [How we measure alignment](https://openai.com/index/how-we-measure-alignment) — `2026-12-03T12:00:00+00:00`
+- [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury) — `2026-12-03T08:00:00+00:00`
+- [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) — `2026-12-02T20:00:00+00:00`
+- [How Leave a Nest’s CIO caught an outdated slide with his dot](https://openai.com/business/customer-stories/leave-a-nest) — `2026-12-02T20:00:00+00:00`
+- [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography) — `2026-12-02T08:00:00+00:00`
+- [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership) — `2026-12-02T01:05:00+00:00`
+- [How GoDaddy brings OpenAI Daybreak into everyday security work](https://openai.com/business/customer-stories/godaddy) — `2026-12-02T00:00:00+00:00`
+- [Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic) — `2026-12-02T00:00:00+00:00`
+- [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) — `2026-12-02T00:00:00+00:00`
 
 ## Cloudflare Blog
 
+- [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) — `2026-12-03T12:13:29+00:00`
 - [Varlock is joining Cloudflare](https://blog.cloudflare.com/varlock-joins-cloudflare/) — `2026-12-02T14:00:00+00:00`
-- [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe/) — `2026-12-01T01:04:14+00:00`
+
+## Qiita Trending (official)
+
+- [モデル選びを自動化！VS Code 1.149 の Model router を GUI で作って、判断の点数を見てみた](https://qiita.com/shahin0809/items/4dfccad3a722dd03914c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-03T11:23:35+00:00`
+- [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-03T08:31:57+00:00`
+- [Copilot Chat にもスキルが来たので エージェントとスキルの使い分けを整理してみる](https://qiita.com/Takashi_Masumori/items/fe06fe3d29959baf4480?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-03T03:33:27+00:00`
+- [空気が重かったチームを、愚者のふりをして立て直した話](https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-03T02:44:32+00:00`
+- [はじめてのS3ファイル保存｜どこまで共通化し、flociで何をテストするか](https://qiita.com/masashige0904/items/01060d810f34862d2ec1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-03T02:22:12+00:00`
+- [「完全オフラインのAI試着アプリ」を設計してみた](https://qiita.com/william_wale/items/6ae6684066ff26a458fc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T23:37:43+00:00`
+- [AI エージェントに任せた長時間ジョブの完了検知をどう設計するか](https://qiita.com/mitsuakiejima/items/33b482d0e3fad8fae759?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T23:21:56+00:00`
+- [「前と同じメンバーにならないチーム分け」をプリザンターのサーバスクリプトで作った](https://qiita.com/implem-mashiko/items/72fa8b6f3a87cc46a9bc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T22:12:21+00:00`
+- [Golden Kubestronaut認定までの道のりと学んだこと](https://qiita.com/takahiro_fukushima/items/fb0cbb6fc14633c1de62?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T22:11:51+00:00`
+- [ゲームの「守り」を担う審査チームが自社の技術カンファレンスでブース出展した際の工夫や苦労について](https://qiita.com/kuniyosh1/items/ac1803d5115e44994f34?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T22:11:44+00:00`
+- [AWS マイクロクレデンシャル10種を受けて思ったこと](https://qiita.com/Hiromitsu-asaoka/items/262c90ce64a762aa3fee?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T22:11:31+00:00`
+- [dotsと音声会話で開発 ~社内で独り言を言ってるヤバいやつになってみた~](https://qiita.com/watanabe_masaru/items/04049d02be7f03dfc288?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T22:09:49+00:00`
+- [「AI の答えが違う」は、AI のせいじゃなかった ― 社内データ AI の不満を数えて分かったこと](https://qiita.com/Takashi_Matsuo/items/7482c2e387b92aafcc80?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T22:08:22+00:00`
+- [Knowledge Studio 入門！AI ごとに分かれる集計の答えをそろえるには【Google Cloud で業務効率化】](https://qiita.com/harunatotsuka/items/1fbef41268eb5b237621?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T22:07:48+00:00`
+- [AIを実装者という体にするとレビュー指摘の心理的負荷が下がる（かもね）](https://qiita.com/subject/items/b230342aee43c7f109d8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T22:06:46+00:00`
+- [よかれと思ったリファクタリングで実地検証を吹き飛ばした話](https://qiita.com/kuru-to/items/56fb13cf4a5f6bc181eb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T22:06:28+00:00`
+- [App ID prefix に苦しめられた話](https://qiita.com/kz_kazuki/items/997f89126c65be0a07bf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T22:06:11+00:00`
+- [M5Stack製ロボット スタックチャンに私専属のAWSコンサルタントになってもらいました](https://qiita.com/yoshimi0227/items/a44d0975cbe9bc6bb3a9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T22:03:40+00:00`
+- [【本気で学ぶOCI】テナンシとコンパートメントから始めるOCIの構造入門](https://qiita.com/na-tamura/items/96a8e6428823ee804dea?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T14:58:58+00:00`
+- [Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった](https://qiita.com/yuyanz/items/157311f02ee40910fc22?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T14:39:27+00:00`
+- [【OCI認定】他クラウド全冠の新卒が教える！Architect・Networking・Securityで戸惑った違い](https://qiita.com/KyoyaNishida/items/1ce8aa73328407c06077?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T08:56:50+00:00`
+- [設計は意思決定。ほぼやり直しの手戻りを経て学んだこと](https://qiita.com/Gaakuu/items/a7100996dcff690a5ded?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T05:47:47+00:00`
+- [Exastroが構成情報と自動化手順を分ける仕組み ―― WhatとHowの分離とTrusted Autonomy](https://qiita.com/Exastro-community/items/2e3cb5c89429f98bb472?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T04:45:29+00:00`
+- [Obsidianを何に使ってんの？](https://qiita.com/baclam/items/1b6c91f4249127b314d4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T01:09:02+00:00`
+- [Muse飲みやってみた【人間主権喪失】](https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T22:06:55+00:00`
+- [現場作業でのSplunk備忘録](https://qiita.com/yhara-222/items/0f02cb7c644b00e2e678?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T22:05:08+00:00`
+
+## Zenn Trending
+
+- [Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか](https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1) — `2026-12-03T08:17:22+00:00`
+- [LLM RL 学習が崩壊する場合にまず調査すべきこと](https://zenn.dev/noetra_techblog/articles/3a812979343f05) — `2026-12-03T08:00:33+00:00`
+- [Kaggleコンペ紹介：Google - The Gemma 4 Developer Agent Competition](https://zenn.dev/rktm/articles/bc8bcc604d431c) — `2026-12-03T07:57:26+00:00`
+- [npm・pnpm・Bun、2026年末の自分ならどれを選ぶか](https://zenn.dev/mavericks/articles/e56d1c99eaeedf) — `2026-12-03T07:42:32+00:00`
+- [身体 Reliability Engineering](https://zenn.dev/knowledgework/articles/body-reliability-engineering) — `2026-12-03T03:00:05+00:00`
+- [Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる](https://zenn.dev/kauche/articles/f8ca28fa05885f) — `2026-12-03T02:23:44+00:00`
+- [AI時代の開発が陥る「自己消費ループ」をどう防ぐか？──速く作れる時代だからこそ「終わらせることを始める」](https://zenn.dev/wn_engineering/articles/2165b3f83a9288) — `2026-12-03T00:00:06+00:00`
+- [Orca使ってないやつおるか？](https://zenn.dev/kra8/articles/777dd3cd435e89) — `2026-12-02T03:20:45+00:00`
+- [Next.js App RouterでCookie操作制約について — Server ActionとRoute Handlerの使い分け](https://zenn.dev/wn_engineering/articles/99acbb3b5c6d17) — `2026-12-02T03:00:07+00:00`
+- [マネジメントされる側の仕事は「文句」を言うこと](https://zenn.dev/dinii/articles/890aaffdf0dfeb) — `2026-12-02T01:00:09+00:00`
+- [状態を上書きするか、操作を記録するかで変わるデータモデリング](https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling) — `2026-12-02T00:30:05+00:00`
+- [NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す](https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code) — `2026-12-01T23:00:07+00:00`
+- [AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話](https://zenn.dev/koukyosyumei/articles/c12422d128b9c6) — `2026-12-01T22:42:35+00:00`
+- [LLMアプリケーション評価のアンチパターン7選](https://zenn.dev/aishift/articles/7246500ac3064f) — `2026-12-01T22:00:06+00:00`
+
+## Cloudflare Changelog
+
+- [Basin Catalog, Basin - Basin Catalog now supports object-level role-based access control](https://developers.cloudflare.com/changelog/post/2026-12-03-basin-catalog-object-rbac/) — `2026-12-03T00:00:00+00:00`
+- [Basin SQL, Basin - Basin SQL JSON functions now support documents up to 16 MiB](https://developers.cloudflare.com/changelog/post/2026-12-03-json-document-size-limit-increase/) — `2026-12-03T00:00:00+00:00`
+- [Stream, Queues - Subscribe to Stream events with Queues](https://developers.cloudflare.com/changelog/post/2026-12-03-event-subscriptions/) — `2026-12-03T00:00:00+00:00`
+- [Cloudflare Tunnel, Cloudflare Tunnel for SASE - Disconnect Cloudflare Tunnel replicas from the dashboard](https://developers.cloudflare.com/changelog/post/2026-12-03-disconnect-replicas-dashboard/) — `2026-12-03T00:00:00+00:00`
+- [AI Gateway - Route requests to any provider that offers a model with multi-provider routing](https://developers.cloudflare.com/changelog/post/2026-12-02-multi-provider-routing/) — `2026-12-02T00:00:00+00:00`
+- [Cloud Workload Security - Cloud Workload Security supports Google Cloud](https://developers.cloudflare.com/changelog/post/2026-12-02-google-cloud-support/) — `2026-12-02T00:00:00+00:00`
+- [Cloudflare WAN, Magic Transit, Cloudflare One - Control static route redistribution to BGP peers](https://developers.cloudflare.com/changelog/post/2026-12-02-static-route-redistribution/) — `2026-12-02T00:00:00+00:00`
+- [Stream - Clip videos, get caption files, and customize signed tokens with the Stream binding](https://developers.cloudflare.com/changelog/post/2026-12-02-stream-binding-clips-captions-tokens/) — `2026-12-02T00:00:00+00:00`
+- [Turnstile - Turnstile in China](https://developers.cloudflare.com/changelog/post/2026-12-02-turnstile-in-china/) — `2026-12-02T00:00:00+00:00`
+- [Cloudflare One Client - Cloudflare One Client for Windows (version 2026.9.4083.0)](https://developers.cloudflare.com/changelog/post/2026-12-01-warp-windows-ga/) — `2026-12-01T22:00:00+00:00`
+
+## AWS What's New
+
+- [AWS Cloud WAN now supports Policy Dry Run](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/) — `2026-12-02T20:00:00+00:00`
+- [AWS Ops Agent code change risk analysis is now generally available](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/) — `2026-12-02T16:00:00+00:00`
+- [Announcing database branching for Amazon Aurora PostgreSQL (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/) — `2026-12-02T16:00:00+00:00`
+- [AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/) — `2026-12-02T08:24:00+00:00`
+- [Announcing database cluster groups for Amazon Aurora MySQL (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/) — `2026-12-02T08:00:00+00:00`
+- [AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/) — `2026-12-02T08:00:00+00:00`
+- [AWS Ops Agent  adds constellations for cross-team incident response](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/) — `2026-12-02T08:00:00+00:00`
+- [AWS Ops Agent integrates with Well-Architected optimization](https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/) — `2026-12-02T08:00:00+00:00`
+- [AWS Ops Agent adds directed mitigation plans to speed up incident response](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/) — `2026-12-02T08:00:00+00:00`
+- [Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/) — `2026-12-02T08:00:00+00:00`
+- [Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/) — `2026-12-02T08:00:00+00:00`
+- [AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers](https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/) — `2026-12-02T08:00:00+00:00`
+- [Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/) — `2026-12-02T08:00:00+00:00`
+
+## GitHub Blog
+
+- [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/) — `2026-12-02T18:30:34+00:00`
 
 ## Google Cloud Release Notes
 
 - [December 02, 2026](https://docs.cloud.google.com/release-notes#December_02_2026) — `2026-12-02T08:00:00+00:00`
-- [December 01, 2026](https://docs.cloud.google.com/release-notes#December_01_2026) — `2026-12-01T08:00:00+00:00`
 
-## Qiita Trending (official)
+## Stripe Blog
 
-- [Exastroが構成情報と自動化手順を分ける仕組み ―― WhatとHowの分離とTrusted Autonomy](https://qiita.com/Exastro-community/items/2e3cb5c89429f98bb472?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T04:45:29+00:00`
-- [AWS re:Invent 2026 国際交流](https://qiita.com/har1101/items/916fad6827d96139fe92?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T03:55:32+00:00`
-- [Obsidianを何に使ってんの？](https://qiita.com/baclam/items/1b6c91f4249127b314d4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T01:09:02+00:00`
-- [日本新聞協会技術委員会賞を受賞したので、文字起こしサービス「ALOFA」を自慢させてください！](https://qiita.com/yamaguchi-m25/items/5e1fdb9f1b4e572b3b0a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-02T00:58:58+00:00`
-- [Zend_Dateは、ロケールを指定しないとブラウザの言語に合わせて日付を読む](https://qiita.com/nkp25/items/b108590f8a87f13ec7d2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T22:08:19+00:00`
-- [AI ハーネスエンジニアリングを実践してAI開発の品質を検証みました](https://qiita.com/magic10r/items/0c0b6b1a68e4af6e0c5e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T22:08:04+00:00`
-- [Muse飲みやってみた【人間主権喪失】](https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T22:06:55+00:00`
-- [探索的テストを「ツアー×セッションベースドテスト×AI」で仕組み化してみた話](https://qiita.com/ISummer/items/b05a8739d6f690527d1c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T22:05:59+00:00`
-- [なぜReactの公式ドキュメントにHTML要素が載っているのか](https://qiita.com/uhyo/items/5c9a240f4c6256188090?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T22:05:10+00:00`
-- [Claude Code に作業ログを書かせて、日報と工数入力をプリザンターで自動化した](https://qiita.com/implem-mashiko/items/93355e87e53169a62565?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T22:04:57+00:00`
-- [AIも読む前提で考えるADR - なぜそうしたのか？を残すために](https://qiita.com/fujithuro/items/207ecbfdaa31982b3772?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T21:01:00+00:00`
-- [文化祭で1600人が利用する入場システムでログイン障害が起きたお話](https://qiita.com/rpiuser1923/items/03f55c2e850999d06230?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T17:46:26+00:00`
-- [お前らが AI と書いた記事がクソつまらん理由。](https://qiita.com/haihaikazuma/items/15622d5b1c64b9d8d689?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T17:03:05+00:00`
-- [VS Code 1.147 の Model routers：モデルを自分で選ばなくていい？ Auto・Fusion との違いと when の書き方](https://qiita.com/shahin0809/items/2edc0e50a787d391caca?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T16:14:28+00:00`
-- [【本気で学ぶOCI】OCIはOracle Databaseのためのクラウドなのか？国内の事例から整理してみた](https://qiita.com/na-tamura/items/1b5902743e99f0e122c4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T14:42:08+00:00`
-- [転職したらリプレイス担当だった件〜チートスキル「AI」で無双できると思ってました〜](https://qiita.com/MIDO-ruby7/items/23dfac1f244b85961725?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T13:22:20+00:00`
-- [AI使いすぎてアホになってないか心配だった私の振り返り](https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T13:08:43+00:00`
-- [【AWS】図解 新しいAmplifyは何が変わったのか 仕組み・ユーザー管理・エージェント対応から整理する【Amplify Gen 3】](https://qiita.com/Nana_777/items/2086674f35546f313153?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T12:49:26+00:00`
-- [Copilot Coworkで考えるトークン資本経営](https://qiita.com/katohiro_fi/items/3e9797782148ffb4fd54?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T12:26:21+00:00`
-- [未経験から入社して丸４ヶ月働いた自分の正直な所感（接客業→エンジニア転職）](https://qiita.com/metappi/items/d8d4ef4ca6a7be15d3b6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T11:07:46+00:00`
-- [仕事のほとんどをAIに任せられるようになった営業が、じゃあ今何をそんなに忙しくしているのか。そもそも忙しいのか。](https://qiita.com/takasuke22/items/98f8ee67ebb2adc33242?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-01T01:25:27+00:00`
-- [AIが絶対にわからないことをどう伝えるか ― コーヒー焙煎編](https://qiita.com/tomoma2/items/fc650d475b98a76468cb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:09:42+00:00`
-- [【クソアプリ】Windows95 DG Edition](https://qiita.com/pik/items/787116d20bc7cdc3db31?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:06:41+00:00`
-- [「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全](https://qiita.com/kikuziro/items/580da6efb303b01d9ec0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:04:05+00:00`
-- [「聞く」から「任せる」へ ― AI Agent を使い始めて変わった作業と、安心して任せるためのちょっとした備え](https://qiita.com/omomukumamani_piroshi/items/5948adfaab08efcac69f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T22:01:54+00:00`
-- [2026年12月、まだAIに仕事は奪われないと思う理由と、車に轢かれた5分間の話](https://qiita.com/sapi_kawahara/items/5651b6499ca494ae9145?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-11-30T16:59:11+00:00`
-
-## Zenn Trending
-
-- [2000件のリグレッションテストを捨てて、パターン網羅型からユーザーストーリーベースへ](https://zenn.dev/bitkey_dev/articles/14e14a3f223874) — `2026-12-02T01:00:10+00:00`
-- [マネジメントされる側の仕事は「文句」を言うこと](https://zenn.dev/dinii/articles/890aaffdf0dfeb) — `2026-12-02T01:00:09+00:00`
-- [状態を上書きするか、操作を記録するかで変わるデータモデリング](https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling) — `2026-12-02T00:30:05+00:00`
-- [android CLIを使って、Compose PreviewのUI差分をスクショテストなしでASを開かずにPR上で確認する](https://zenn.dev/syarihu/articles/0fc1c752ced34b) — `2026-12-02T00:00:06+00:00`
-- [NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す](https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code) — `2026-12-01T23:00:07+00:00`
-- [AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話](https://zenn.dev/koukyosyumei/articles/c12422d128b9c6) — `2026-12-01T22:42:35+00:00`
-- [LLMアプリケーション評価のアンチパターン7選](https://zenn.dev/aishift/articles/7246500ac3064f) — `2026-12-01T22:00:06+00:00`
-- [無料のCloudflareでMinecraftサーバーを動かす](https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202) — `2026-12-01T15:00:07+00:00`
-- [踏み台 EC2 を使い捨てにしてメンテナンスを減らす](https://zenn.dev/babyjob/articles/ephemeral-bastion-ec2) — `2026-12-01T15:00:06+00:00`
-- [管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）](https://zenn.dev/my_vision/articles/b6a59833ef2356) — `2026-12-01T09:30:02+00:00`
-- [【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した](https://zenn.dev/happy_elements/articles/ba33693ccc1228) — `2026-12-01T05:59:46+00:00`
-- [Android エミュレータの「3D の部屋」の壁にバーコードを貼って、AI にスキャン画面を動作確認させる](https://zenn.dev/zaico/articles/f5eb7e8eb07909) — `2026-12-01T03:00:06+00:00`
-- [Web 標準動向 2026年11月版](https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611) — `2026-12-01T03:00:05+00:00`
-- [Orca Botsが便利すぎたので色々作ってみた](https://zenn.dev/contrea/articles/8f46067b3071da) — `2026-12-01T01:00:22+00:00`
-- [AIエージェント時代のE2E自動テストフレームワーク "e2e" について](https://zenn.dev/tsuemura/articles/81194bee65de6a) — `2026-11-30T23:04:15+00:00`
-
-## OpenAI Blog
-
-- [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) — `2026-12-02T00:00:00+00:00`
-- [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) — `2026-12-01T16:30:00+00:00`
-
-## Cloudflare Changelog
-
-- [Turnstile - Turnstile in China](https://developers.cloudflare.com/changelog/post/2026-12-02-turnstile-in-china/) — `2026-12-02T00:00:00+00:00`
-- [Cloudflare One Client - Cloudflare One Client for Windows (version 2026.9.4083.0)](https://developers.cloudflare.com/changelog/post/2026-12-01-warp-windows-ga/) — `2026-12-01T22:00:00+00:00`
-- [R2 - R2 default bandwidth limit](https://developers.cloudflare.com/changelog/post/2026-12-01-r2-bandwidth-limit/) — `2026-12-01T00:00:00+00:00`
-- [WAF - WAF Release - 2026-12-01](https://developers.cloudflare.com/changelog/post/2026-12-01-waf-release/) — `2026-12-01T00:00:00+00:00`
-- [WAF - WAF Release - Scheduled changes for 2026-12-08](https://developers.cloudflare.com/changelog/post/scheduled-waf-release/) — `2026-12-01T00:00:00+00:00`
-- [Workers - The Temporal API is now available in Workers](https://developers.cloudflare.com/changelog/post/2026-12-01-temporal-api/) — `2026-12-01T00:00:00+00:00`
-
-## AWS What's New
-
-- [Amazon Bedrock AgentCore harness now supports Amazon Ergo](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/) — `2026-12-01T17:00:00+00:00`
-- [Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/) — `2026-12-01T16:11:00+00:00`
-- [Introducing AWS Continuum for software supply chain (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/) — `2026-12-01T16:00:00+00:00`
-- [AWS Agent Registry now includes fleet view for centralized agent governance](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/) — `2026-12-01T16:00:00+00:00`
-- [Amazon Bedrock AgentCore runtime now supports Strands Box](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/) — `2026-12-01T16:00:00+00:00`
-- [Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/) — `2026-12-01T16:00:00+00:00`
-- [Amazon Ergo open weight foundation model is now available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/) — `2026-12-01T16:00:00+00:00`
-- [Claude Managed Agents for Amazon Bedrock is now available in preview](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/) — `2026-12-01T16:00:00+00:00`
-- [Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/) — `2026-12-01T16:00:00+00:00`
-- [Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/) — `2026-12-01T16:00:00+00:00`
-- [Service-affiliated operating mode is now generally available for AWS Private CA](https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/) — `2026-12-01T15:00:00+00:00`
-- [Amazon Athena powered by DuckDB, now available in preview](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb) — `2026-12-01T14:59:00+00:00`
-- [Amazon Redshift Serverless now lets you run SQL within seconds with no setup](https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/) — `2026-12-01T14:00:00+00:00`
-- [Amazon Redshift extension for DuckDB brings warehouse scale to local SQL](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/) — `2026-12-01T13:00:00+00:00`
-- [AWS announces AI cost governance in AWS Billing and Cost Management](https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/) — `2026-12-01T08:54:00+00:00`
-- [Introducing AWS Continuum for agents (Gated Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/) — `2026-12-01T08:19:00+00:00`
-- [Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances](https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/) — `2026-12-01T08:08:00+00:00`
-- [AWS Quick Now Consumes Agent Context from AWS Context](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-in-aws-quick/) — `2026-12-01T08:07:00+00:00`
-- [AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak](https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/) — `2026-12-01T08:00:00+00:00`
-- [AWS Greenlight (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview) — `2026-12-01T08:00:00+00:00`
-- [AWS Context is now generally available](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/) — `2026-12-01T08:00:00+00:00`
-- [Amazon Bedrock Gateway and smart routing are now available in gated preview](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/) — `2026-12-01T08:00:00+00:00`
-- [Amazon EKS announces support for agent and workload identity (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/) — `2026-12-01T08:00:00+00:00`
-- [Introducing AWS Continuum web app (Gated Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/) — `2026-12-01T08:00:00+00:00`
-- [​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview​​​](https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview/) — `2026-12-01T08:00:00+00:00`
-- [Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/) — `2026-12-01T08:00:00+00:00`
-- [AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/) — `2026-12-01T08:00:00+00:00`
-- [Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs](https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/) — `2026-12-01T08:00:00+00:00`
-- [Introducing storage-optimized Amazon EC2 I9g and I9ge instances](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/) — `2026-12-01T08:00:00+00:00`
-- [​Introducing AWS Continuum for threats (Gated Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/) — `2026-12-01T08:00:00+00:00`
-
-## GitHub Blog
-
-- [More agents, fewer blind spots: Inside GitHub Copilot code review](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) — `2026-11-30T17:30:00+00:00`
-
-## Google AI Blog
-
-- [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/) — `2026-11-30T17:00:00+00:00`
+- [Launch global cards faster with Stripe’s managed stablecoin card program](https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program) — `2026-12-02T00:00:00+00:00`
