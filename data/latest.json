@@ -1,21 +1,21 @@
 {
   "report": {
-    "run_date": "2026-12-07",
-    "generated_at": "2026-12-07T02:14:23.112737+00:00",
+    "run_date": "2026-12-08",
+    "generated_at": "2026-12-08T06:58:48.401713+00:00",
     "timezone": "Asia/Tokyo",
     "lookback_hours": 48,
     "feeds_total": 16,
     "feeds_ok": 16,
-    "item_count": 56,
+    "item_count": 70,
     "errors": [],
     "summary_error": "one or more services failed; see workflow logs"
   },
   "items": [
     {
-      "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
-      "link": "http://fyne.io/blog/2026/12/06/fyshos-0.1/",
-      "published_at": "2026-12-06T23:51:36+00:00",
-      "summary": "<p>Article URL: <a href=\"http://fyne.io/blog/2026/12/06/fyshos-0.1/\">http://fyne.io/blog/2026/12/06/fyshos-0.1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50789171\">https://news.ycombinator.com/item?id=50789171</a></p>\n<p>Points: 11</p>\n<p># Comments: 14</p>",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "link": "https://zhoujingyu.com/nedo/",
+      "published_at": "2026-12-08T02:03:23+00:00",
+      "summary": "<p>Article URL: <a href=\"https://zhoujingyu.com/nedo/\">https://zhoujingyu.com/nedo/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50803387\">https://news.ycombinator.com/item?id=50803387</a></p>\n<p>Points: 77</p>\n<p># Comments: 10</p>",
       "source": "Hacker News (front page)",
       "source_url": "https://hnrss.org/frontpage",
       "tags": [
@@ -24,10 +24,10 @@
       ]
     },
     {
-      "title": "\"ARR\" Stands for \"Fraud\"",
-      "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
-      "published_at": "2026-12-06T23:45:32+00:00",
-      "summary": "<p>Article URL: <a href=\"https://maddo.xxx/thoughts/arr-stands-for-fraud.html\">https://maddo.xxx/thoughts/arr-stands-for-fraud.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50789142\">https://news.ycombinator.com/item?id=50789142</a></p>\n<p>Points: 67</p>\n<p># Comments: 19</p>",
+      "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+      "link": "https://postbirdapp.com/",
+      "published_at": "2026-12-08T01:55:52+00:00",
+      "summary": "<p>Article URL: <a href=\"https://postbirdapp.com/\">https://postbirdapp.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50803342\">https://news.ycombinator.com/item?id=50803342</a></p>\n<p>Points: 45</p>\n<p># Comments: 8</p>",
       "source": "Hacker News (front page)",
       "source_url": "https://hnrss.org/frontpage",
       "tags": [
@@ -36,15 +36,687 @@
       ]
     },
     {
-      "title": "French chateau owner takes Google to court over fake reviews",
-      "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
-      "published_at": "2026-12-06T23:06:06+00:00",
-      "summary": "<p>Article URL: <a href=\"https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140\">https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50788870\">https://news.ycombinator.com/item?id=50788870</a></p>\n<p>Points: 62</p>\n<p># Comments: 24</p>",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "published_at": "2026-12-08T01:43:08+00:00",
+      "summary": "<p>Article URL: <a href=\"https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/\">https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50803268\">https://news.ycombinator.com/item?id=50803268</a></p>\n<p>Points: 189</p>\n<p># Comments: 93</p>",
       "source": "Hacker News (front page)",
       "source_url": "https://hnrss.org/frontpage",
       "tags": [
         "tech",
         "news"
+      ]
+    },
+    {
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "link": "https://mrbruh.com/zoom/",
+      "published_at": "2026-12-08T01:32:55+00:00",
+      "summary": "<p>Article URL: <a href=\"https://mrbruh.com/zoom/\">https://mrbruh.com/zoom/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50803168\">https://news.ycombinator.com/item?id=50803168</a></p>\n<p>Points: 131</p>\n<p># Comments: 17</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+      "link": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+      "published_at": "2026-12-08T00:30:19+00:00",
+      "summary": "<p>All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.<p>The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50802686\">https://news.ycombinator.com/item?id=50802686</a></p>\n<p>Points: 64</p>\n<p># Comments: 23</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Beyond the Theorem Economy",
+      "link": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "published_at": "2026-12-07T23:56:19+00:00",
+      "summary": "<p>Previous writing by David Bessis includes his article “The fall of the theorem economy” (https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy) which was widely shared in mathematical circles.<p>In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of the few people who doesn’t embellish and isn’t histrionic (in either the pro- or anti-AI directions), but who actually articulates very well what many mathematicians think and value, and why,",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+      "link": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+      "published_at": "2026-12-07T23:50:44+00:00",
+      "summary": "<p>Article URL: <a href=\"https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/\">https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50802361\">https://news.ycombinator.com/item?id=50802361</a></p>\n<p>Points: 23</p>\n<p># Comments: 15</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Let's Make a Theremin",
+      "link": "https://blog.coredump.cx/p/lets-make-a-theremin",
+      "published_at": "2026-12-07T23:45:13+00:00",
+      "summary": "<p>Article URL: <a href=\"https://blog.coredump.cx/p/lets-make-a-theremin\">https://blog.coredump.cx/p/lets-make-a-theremin</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50802312\">https://news.ycombinator.com/item?id=50802312</a></p>\n<p>Points: 31</p>\n<p># Comments: 8</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "link": "https://getfrostbyte.dev/?via=hn",
+      "published_at": "2026-12-07T23:38:36+00:00",
+      "summary": "<p>Hi HN! I'm Thomas.<p>I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem.<p>Most of my code now is written by Claude or Codex. Last year, I kept my plan/vision in local markdown files that were stored in the repo. This worked for a while, but it got confusing ",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+      "published_at": "2026-12-07T22:21:00+00:00",
+      "summary": "<p>Amazon Managed Streaming for Apache Kafka (<a href=\"https://aws.amazon.com/msk/features/express-brokers-for-amazon-msk/\">Amazon MSK</a>) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs by removing data that has been consumed by downstream applications.</p> \n<p>MSK Express Brokers are designed to deliver up to 3x more throughput per broker",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "published_at": "2026-12-07T21:20:41+00:00",
+      "summary": "<p>Article URL: <a href=\"https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50800830\">https://news.ycombinator.com/item?id=50800830</a></p>\n<p>Points: 230</p>\n<p># Comments: 67</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "published_at": "2026-12-07T21:06:26+00:00",
+      "summary": "<p><a href=\"https://agus.red/writeups/tcp-port-hijack/\" rel=\"nofollow\">https://agus.red/writeups/tcp-port-hijack/</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50800677\">https://news.ycombinator.com/item?id=50800677</a></p>\n<p>Points: 541</p>\n<p># Comments: 121</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+      "published_at": "2026-12-07T20:00:00+00:00",
+      "summary": "<p>Today, AWS announced a new <a href=\"https://aws.amazon.com/directconnect\">AWS Direct Connect</a> location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio.&nbsp;From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available.</p> \n<p>Direct Connect let",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "link": "https://cohere.com/blog/transcribe-2",
+      "published_at": "2026-12-07T19:49:54+00:00",
+      "summary": "<p>Article URL: <a href=\"https://cohere.com/blog/transcribe-2\">https://cohere.com/blog/transcribe-2</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50799662\">https://news.ycombinator.com/item?id=50799662</a></p>\n<p>Points: 332</p>\n<p># Comments: 100</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "link": "https://defyallchallenges.com/",
+      "published_at": "2026-12-07T19:11:24+00:00",
+      "summary": "<p>Article URL: <a href=\"https://defyallchallenges.com/\">https://defyallchallenges.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50799160\">https://news.ycombinator.com/item?id=50799160</a></p>\n<p>Points: 279</p>\n<p># Comments: 65</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "AWS Quick introduces usage datasets for organization-wide observability",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+      "published_at": "2026-12-07T19:00:00+00:00",
+      "summary": "<p>AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, how usage compares across desktop and web, how agent hours are consumed by service, and how users rate responses. This gives organizations the visibility they need for usage reporting, resource planning, and internal cost allocation.</p> \n<p>A guided, open source setup script delivers Quick usage ",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "link": "https://news.ycombinator.com/item?id=50798828",
+      "published_at": "2026-12-07T18:46:09+00:00",
+      "summary": "<p>Six years ago, the HN comment <a href=\"https://news.ycombinator.com/item?id=22407624\">https://news.ycombinator.com/item?id=22407624</a> inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree.<p>One module led to another and earlier this year I completed my Master's in Mathe",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "published_at": "2026-12-07T18:00:00+00:00",
+      "summary": "Abstract intersecting boxes",
+      "source": "Google AI Blog",
+      "source_url": "https://blog.google/technology/ai/rss/",
+      "tags": [
+        "ai",
+        "google"
+      ]
+    },
+    {
+      "title": "Ask HN: Is learning a waste of time?",
+      "link": "https://news.ycombinator.com/item?id=50797973",
+      "published_at": "2026-12-07T17:37:36+00:00",
+      "summary": "<p>I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.<p>I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" in 25 minutes.<p>They came back 5 minutes later with said clone, and although it was extremely b",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "AWS HealthOmics now supports up to 60K run parameters",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
+      "published_at": "2026-12-07T17:34:00+00:00",
+      "summary": "<p>AWS HealthOmics now supports specifying run parameters by reference using a JSON file stored in Amazon S3, enabling you to start runs with up to 60,000 Amazon S3 URIs and 100 MiB in total. This lets you process large cohorts and population-scale studies in a single run, without splitting inputs across multiple runs or restructuring your workflow. <a href=\"https://aws.amazon.com/healthomics/\">AWS HealthOmics</a> is a HIPAA-eligible service that helps healthcare and life sciences customers acce",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "AWS HealthOmics now supports runtime Nextflow configuration",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
+      "published_at": "2026-12-07T17:30:00+00:00",
+      "summary": "<p>AWS HealthOmics now supports Nextflow configuration for private workflows at run time, enabling you to customize settings such as task retry strategies, resource allocations, and process directives at run time. With runtime Nextflow configuration, you can iterate faster and adapt a single Nextflow workflow to different datasets, cost targets, and operational requirements. <a href=\"https://aws.amazon.com/healthomics/\">AWS HealthOmics</a> is a HIPAA-eligible service that helps healthcare and li",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "They are vibecoding in the field",
+      "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "published_at": "2026-12-07T17:00:54+00:00",
+      "summary": "<p>Article URL: <a href=\"https://fig.blue/posts/they-are-vibecoding-in-the-field/\">https://fig.blue/posts/they-are-vibecoding-in-the-field/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797510\">https://news.ycombinator.com/item?id=50797510</a></p>\n<p>Points: 516</p>\n<p># Comments: 291</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+      "published_at": "2026-12-07T17:00:00+00:00",
+      "summary": "<p>Today, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the need to move files after a run completes. <a href=\"https://aws.amazon.com/healthomics/\">AWS HealthOmics</a> is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows.</p> \n<p>By default, Heal",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "published_at": "2026-12-07T16:54:29+00:00",
+      "summary": "<p>Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/\">Copilot Fusion: #1 among coding agents, at one-third the cost</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "source": "GitHub Blog",
+      "source_url": "https://github.blog/feed/",
+      "tags": [
+        "github",
+        "devtools"
+      ]
+    },
+    {
+      "title": "GitHub needs collective moderation primitives",
+      "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "published_at": "2026-12-07T16:54:26+00:00",
+      "summary": "<p>Article URL: <a href=\"https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives\">https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797440\">https://news.ycombinator.com/item?id=50797440</a></p>\n<p>Points: 199</p>\n<p># Comments: 108</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "published_at": "2026-12-07T16:44:34+00:00",
+      "summary": "<p>Article URL: <a href=\"https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap\">https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797321\">https://news.ycombinator.com/item?id=50797321</a></p>\n<p>Points: 338</p>\n<p># Comments: 198</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "SOC2レポート取得にまつわるあれこれ",
+      "link": "https://zenn.dev/eugenek9969/articles/829a7441120ab6",
+      "published_at": "2026-12-07T16:16:50+00:00",
+      "summary": "本記事は情シスSlackのアドベントカレンダー #1の参加記事です 会社でSOC2レポート取得に向けて動き始めた時から現在の運用まで感じたことを徒然と書いているので纏まりがないかもしれませんがご容赦ください。 SOC2とは何ぞや、といった説明は既に多数あるのでそういった話は割愛してその辺りの解説から零れ落ちるような話を書いています。 SOC2自体を知りたいならこの辺りをオススメ VantaやDrataのようなGRCツールを契約すれば、何をすればいいかある程度分かりますが、そもそも契約する前に何をすればいいのか知りたいところです。 その場合は日本公認会計士協会が出している翻訳があるので「T...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Introducing the new Amazon Bedrock console",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+      "published_at": "2026-12-07T15:43:00+00:00",
+      "summary": "<p>Today, <a href=\"https://aws.amazon.com/bedrock/?trk=d8ec3b19-0f37-4f8c-8c12-189f913e205c&amp;sc_channel=el\">Amazon Bedrock</a> introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console brings model discovery, testing, API access, and monitoring into one streamlined workflow, so you can find the right model and move quickly from evaluation to production.</p> \n<p>Start in the",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "link": "https://news.ycombinator.com/item?id=50796504",
+      "published_at": "2026-12-07T15:39:06+00:00",
+      "summary": "<p>Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist.<p>I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example).  But wikis, graph dbs, project management framewo",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "僕の考える最強の競馬AI",
+      "link": "https://zenn.dev/ageonsen/articles/15417dfc88eaa5",
+      "published_at": "2026-12-07T15:33:08+00:00",
+      "summary": "競馬AIというとどのようなイメージを持たれるでしょうか？ひと昔前なら、特徴量エンジニアリングしてlightgbmでポン！のようなものをイメージされていたかもしれません。（私も試してみましたが、このアプローチはナイーヴすぎて多くの場合うまくいかないように思われる。主に予測確率があてにならない。） ここでは、もう少し頭良さそうな競馬AIの作り方の一案を示したいと思います。 投機家ギャンブルが好きな人なら、予測が正しいことより予測確率が正しいことの方が役立つことは理解されていると思います。loglossが最適化されて欲しいですよね。そして、各馬の勝率は広義のAIがなくてもある程度オッズから推定...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "published_at": "2026-12-07T15:19:41+00:00",
+      "summary": "<p>Article URL: <a href=\"https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/\">https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50796259\">https://news.ycombinator.com/item?id=50796259</a></p>\n<p>Points: 194</p>\n<p># Comments: 74</p>",
+      "source": "Hacker News (front page)",
+      "source_url": "https://hnrss.org/frontpage",
+      "tags": [
+        "tech",
+        "news"
+      ]
+    },
+    {
+      "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+      "published_at": "2026-12-07T15:11:00+00:00",
+      "summary": "<p>Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-mantle endpoint. You can now add web grounding to applications you run on bedrock-runtime, without switching endpoints, and use it with cross-Region inference to route requests across AWS Regions for higher throughput. Web Search is a built-in, server-side tool that performs web search entirely wit",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "【GuardDuty】夜中に起こされたくない！EC2の隔離をLambdaで自動化してみた",
+      "link": "https://qiita.com/KyoyaNishida/items/c1d13497aaf42a7e917f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-07T14:40:19+00:00",
+      "summary": "はじめに\n2026年12月5日に、「企業のサイバー対応業務を、残業の上限規制の例外にする指針を政府が検討している」と日経が報じました。\nXの投稿は、12月7日の時点で330万回以上表示されていて、エンジニアの反応もたくさん流れてきました。\n正直、夜中に起こされる前提なのか...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+      "published_at": "2026-12-07T14:35:00+00:00",
+      "summary": "<p>Durability for Amazon ElastiCache for Valkey is&nbsp;now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency, operational autonomy, and resiliency needs of the AWS European Sovereign Cloud.</p> \n<p>ElastiCache durability stores your data in a Multi-AZ transactional log, which supports fast failover, recovery, and node restarts. Yo",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Laravel RustでHello Worldを表示するまでに詰まった4つのこと",
+      "link": "https://zenn.dev/ait/articles/laravel-rust-hello-world-pitfalls",
+      "published_at": "2026-12-07T14:15:15+00:00",
+      "summary": "2026年12月1日に、Laravelの書き方をRustで使えるフレームワーク「Laravel Rust」の最初のベータが公開されました。ルーティング、ミドルウェア、セッション、認証、モデル、キューなどをそろえたフルスタックのフレームワークで、基盤はAxumとTokioです。PHPやComposerは使いません。 この記事は、macOSで新しいアプリを作り、/helloにHello, World!を表示するまでの記録です。公式の手順に沿って進め、途中で詰まった4か所と、それぞれの直し方を書きます。 確認した環境は次のとおりです。 macOS（Apple Silicon） Rust 1.1...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
+      "link": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
+      "published_at": "2026-12-07T14:02:27+00:00",
+      "summary": "先日、何気なく自分のGitHubユーザー名でエゴサをしていたところ、見覚えのない論文が検索結果に出てきました。 タイトルは日本語訳で 「 サプライズ・マスキング：モデルの尤度を用いたプライベートデータのフィルタリング 」。 著者の所属を見てみると、OpenAI と書かれています。 なんでOpenAIの論文が自分のエゴサで引っかかるんだろうと思いながら本文を読んでみると、 私が個人開発しているOSSの ExStruct が研究実験に使われていました。 もちろん、OpenAIから事前に連絡があったわけでもなく、私自身もこの論文の存在を全く知りませんでした。 せっかくの機会なので、どのような研...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "ハーネスエンジニアリングの定義を知っておこう",
+      "link": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+      "published_at": "2026-12-07T12:27:56+00:00",
+      "summary": "ナウキャストCTOの隅田です。 先日、ハーネスエンジニアリングについて記事を書きました。 ありがたいことに、たくさんの反響をいただきました。発信に力を入れる理由がしっかり出来そうです！ ところで、記事への様々な反応を見て、プロンプトだけではハーネスにはならないのでは？というコメントをいくつかもらっていることに気づきました。もちろんプロンプト=ハーネスではないです。記事の構成としてプロンプトエンジニアリングに少し寄せすぎた & 前提知識をだいぶ端折ってしまっていたなという反省のもと、ハーネスエンジニアリングの定義について短い補足記事を書くことにしました。 ハーネスとは、エージェントを構成す...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "技術力という枷にハマった学生エンジニアへ",
+      "link": "https://qiita.com/Inlet-back/items/b1384c396ce80add81a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-07T12:18:23+00:00",
+      "summary": "※これはあくまでお気持ち表明と同じ学生に向けたエールです。自戒も込めて\n\n技術力とは何か。\n\n手段や手法などを用いて物事を成し遂げる能力\n\n辞書にはこう書かれてた。だから何やねんと思うかもしれない。\nじゃあみんな、技術力と聞いて何を思い浮かべた？\nコードを書ける？アプリを作...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Laravel Rustの開発生産性を検証していたら、本家のコンパイル性能を改善することになった",
+      "link": "https://zenn.dev/shm_7ec/articles/laravel-rust-compile-time",
+      "published_at": "2026-12-07T11:13:34+00:00",
+      "summary": "2026年12月1日（米国時間）、Laravel の Rust 版である Laravel Rust のベータ版が公開されました。翌日には Laravel Go も公開されています。 Introducing Laravel for Rust 公式のベンチマークでは、Laravel Rust のピークスループットは 1,774 RPS、Laravel PHP は 97 RPS でした。約18倍です。発表直後の話題も、ほとんどがこの実行性能に関するものでした。 一方で、私が気になったのは開発時の速さです。Rust は実行が速い代わりに、コンパイルを待つ時間があります。コードを1行直してから結果...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "チャットは“ほぼ”間違った UI？ GitHub Blog「When chat is the wrong UI」を読んで、Canvas で自作ツールを作ってみた",
+      "link": "https://qiita.com/shahin0809/items/38c3709c05ae7ab3adb1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-07T11:08:35+00:00",
+      "summary": "はじめに\nこんにちは！一人アドカレ７日目のロホマン シャヒンです！\nこの記事は、次の2つの Advent Calendar 2026 の７日目です。\n\nVS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 ...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Amazon Connect Customer now supports multilingual conversational analytics",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "summary": "<p>Amazon Connect Customer now supports analytics for conversations in up to five different languages. The spoken language is automatically detected for each conversation turn, creating transcripts that follow language switches. Language-specific analytics, such as sentiment analysis and redaction, are applied per language where available, and the summary is generated in the most spoken language.</p> \n<p>The set of languages is configured in a single flow block, eliminating the need for conditio",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "summary": "<p>Amazon Connect Customer now provides real-time conversational analytics for end-customer self-service experiences. Analytics include customer sentiment throughout the call which helps identify opportunities to improve AI-driven experiences based on actual conversations. Additionally, when automated interactions require human assistance, agents first receive a summary of the AI interaction, helping them understand context immediately and quickly address customer needs.</p> \n<p>To learn more ab",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "summary": "<p>New AWS customers can now earn AWS Free Tier credits with two new activities: deploying a full-stack web app with AWS Amplify and creating a table with Amazon DynamoDB. Each activity guides you step by step from the AWS Console Home so you can get hands-on with AWS services. With seven activities available, choose any five and earn USD $20 for each, up to USD $100 in additional credits, on top of the USD $100 you receive when you sign up..</p>\n<p>In the Amplify activity, you launch a React, N",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "AWS IoT Core now supports custom domain names for the AWS IoT credential provider",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials/",
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "summary": "<p><a href=\"https://aws.amazon.com/iot-core/\">AWS IoT Core</a> now enables you to use <a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/iot-custom-endpoints-configurable.html\" target=\"_blank\">configurable endpoints</a>, including custom domain names, when your devices request temporary credentials from the <a href=\"https://docs.aws.amazon.com/iot/latest/developerguide/authorizing-direct-aws.html\" target=\"_blank\">AWS IoT credential provider</a> to securely call other AWS services. Yo",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "summary": "<p>Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). U7in-16TB instances offer 16 TiB of DDR5 memory, enabling customers to scale transaction processing throughput in a fast growing data environment.</p> \n<p>U7in-16TB instances provide 896 vCPUs, up to 100 Gbps of Amazon EBS ba",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "summary": "<p>Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan.</p>\n<p>With the Japan geographic inference profile, Amazon Bedrock routes requests between the Tokyo and Osaka Regions to help maintain throughput and availability during peak demand, while customer data stays within Japan. This helps organizations with data ",
+      "source": "AWS What's New",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "tags": [
+        "aws",
+        "cloud"
+      ]
+    },
+    {
+      "title": "December 07, 2026",
+      "link": "https://docs.cloud.google.com/release-notes#December_07_2026",
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "summary": "<h2 class=\"release-note-product-title\">Agent Registry</h2>\n<h3>Feature</h3>\n<p>Customer-managed encryption keys (CMEK) for standalone skills in Agent Registry\nare\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available (GA)</a>.\nYou can protect skill payloads at rest in the <code>us</code> and <code>eu</code> locations with a\nCloud KMS key that you manage, and enforce CMEK protection by using\nOrganization Policy constraints.</p>\n<p>For more information, see\n<a href=",
+      "source": "Google Cloud Release Notes",
+      "source_url": "https://cloud.google.com/feeds/gcp-release-notes.xml",
+      "tags": [
+        "gcp",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Cloudflare Gateway + Workers：欲しい機能を「自分で書ける」セキュア Web ゲートウェイ（SWG）",
+      "link": "https://zenn.dev/oymk/articles/689cb2a60f2a92",
+      "published_at": "2026-12-07T07:00:05+00:00",
+      "summary": "2026 年 10 月に Cloudflare が A fully programmable secure web gateway を発表しました。 Cloudflare Gateway（セキュア Web ゲートウェイ：SWG：HTTP フォワードプロキシー）にも Worker を噛ませることができるようになりました。 これまで管理者は、各ベンダーのセキュア Web ゲートウェイが提供する限られた機能の範囲内でポリシーをデザインするしかありませんでした。 そのため、個々の組織ならではの課題を解決したり、要望を実現する術が提供されない場合、実装を我慢するか複雑な構成で達成する（簡素さや速度...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
+      "link": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
+      "published_at": "2026-12-07T06:00:05+00:00",
+      "summary": "こんにちは。ぷーじ（@yug1224）です。 判定ロジックのテスト、例を並べる形で書いていませんか？ 私たちのチームもそうでした。書いた組み合わせは確かめられますが、書かれていない組み合わせや、どのテストも見ていない分岐は、テストを書いた人が気づいた範囲でしか見つかりません。 AI が実装の大部分を書くようになり、私たちのチームでは「ルールに合っているかの判定は CI と AI に寄せ、人は判断に集中する」と決めました。判定ロジックの約束が守られているかも、人が全組み合わせを追うのではなく仕組みで判定したい。そこで、日本時間の 2026-12-04 に公開されたばかりの TanStack...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "エンジニアになって、大学で学んだUI/UXを考え直した",
+      "link": "https://qiita.com/lee-jiwon/items/9c05d4b32689ad56beb9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-07T04:09:22+00:00",
+      "summary": "はじめに\n韓国の大学で、ダブルメジャーの一環としてUI/UXを学びました。今、AIを使いながら開発するなかで、そのときに学んだことを思い出す場面が増えました。\nAIを使うと、実装のたたき台から画面案やレイアウトまで、以前よりずっと早く形にできます。私自身、エンジニアとして...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
+      "link": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
+      "published_at": "2026-12-07T04:00:05+00:00",
+      "summary": "この記事は「ウェルスナビ アドベントカレンダー2026」の記事です こんにちは、ウェルスナビで技術広報をしている安田です。 カンファレンス協賛に関わったことがある人なら共感できると思いますが、一口に協賛といっても、企画、デザイン、ノベルティや備品の手配、登壇準備、当日の運営まで、協賛はめちゃくちゃやることが多いです。協力してくれる関係者の皆さんには毎度頭が上がりません。 そういうわけで、タスクに追われてバタバタ準備が進んでしまうことも多いですが、その中で「そもそも自分たちは何のために協賛していて、どういうスタンスでその場に立ちたいんだっけ？」と考える瞬間が何度も出てきました。 今回は初心...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "A2UI × AG-UI で「エージェントが画面を返す」をモックで組み立ててみた",
+      "link": "https://zenn.dev/aishift/articles/8a72fe2b666ab8",
+      "published_at": "2026-12-07T02:15:36+00:00",
+      "summary": "この記事は AI Shift Advent Calendar 2026 の 7 日目の記事です。 こんにちは☀️ 株式会社AI Shiftでフロントエンドエンジニアをしているさっちゃんです！（X：おさわ / 吉岡 爽） 本記事では、A2UI と AG-UI を 7 ステップで組み立ててみました。LLM はまだつながず、決まった JSON を返すだけのモックのエージェントで、画面が届いて操作が戻るまでの流れを確かめています。 題材は「出張申請フォーム」です。 A2UI：エージェントが「どんな画面を出すか」を JSON で返すための仕様です。画面側はあらかじめ用意した部品の一覧（カタログ）だ...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "もっと暇になろう。そして実験をしよう。",
+      "link": "https://zenn.dev/gennei/articles/c930a338308701",
+      "published_at": "2026-12-07T01:09:25+00:00",
+      "summary": "この記事は株式会社カオナビ Advent Calendar 2026 6日目の記事です。 AIで仕事が進むようになりました。うれしくて、もっと成果を出そうと、ひとつ終わると次の仕事を探していた。でも、これではずっと忙しい。学ぶ時間もない。 AIが調査や実装を進めても、その方針でよいか、変更を採用してよいかを判断するのは人間だ。そこで自分が判断できなければ、仕事は止まる。AIに任せられることが増えるほど、自分の判断がボトルネックになる。 自分の場合、AIで早く終わったぶんまで、次の仕事で埋めようとしていた。そこで、自分の仕事を終えたあとの時間を、やってみたかったことに使ってみた。AIをどう...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "数学の未解決問題に挑戦してみた",
+      "link": "https://qiita.com/Gingnose/items/c92358931e3bd5c69c48?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-07T00:53:30+00:00",
+      "summary": "※風邪をひいており、まとめ方が適当になっております。後日補強しますので、ご理解ください。\n\nはじめに\n\n先月、Levent Alpöge さんが OpenAI のフロンティアモデルを用いてリーマン予想を証明したと発表しました。それに便乗して一素人がAIを用いて数学の未解...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "[AI利用無し]【実務未経験からエンジニアになって3年】挑戦を続けて広がった視野とキャリアを語ってみた",
+      "link": "https://qiita.com/taka_xin/items/4150bee6adb63f4564c8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-07T00:12:13+00:00",
+      "summary": "はじめに\nはじめまして。\n過去に私の記事を読んでくれたことがある方はお久しぶりです。\n私は、約３年前に実務未経験でエンジニアに転職しました。\nその３年間は楽しく、そして濃い時間だったと深く感じています。\nそんな３年間を振り返る記事にしようと思います。\n\nこれからエンジニア...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+      "link": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "published_at": "2026-12-07T00:00:08+00:00",
+      "summary": "データアナリティクスラボ株式会社 データソリューション事業部の赤川です。 LLMのオープンウェイトモデルは、この1年で次々に新しくなり、公開のたびに性能の向上が伝えられてきました。しかし、高性能な計算機を前提とした大きなモデルも多いため、手元のPCで動く大きさに量子化したときに、何がどれだけ変わったのかは分かりにくいと感じていました。 そこで、2021年に発売されたミドルレンジのGPUであるRTX 3060と、RAM 32GBを搭載した自宅のPCを使い、次の3つを調べました。 同じPCで動くモデルの精度は、この1年でどれだけ向上したのか 精度と速度はどのような関係にあり、推論エンジンの更...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
+      "tags": [
+        "tech",
+        "ja"
+      ]
+    },
+    {
+      "title": "Multiplayer Agents Everywhere you Work",
+      "link": "https://cursor.com/changelog/multiplayer-slack",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "summary": "",
+      "source": "Cursor Blog (mirror)",
+      "source_url": "https://raw.githubusercontent.com/leontloveless/ai-rss-feeds/main/feeds/cursor-blog.xml",
+      "tags": [
+        "ai",
+        "devtools"
+      ]
+    },
+    {
+      "title": "API Shield - Investigate learned schema violations with Schema analytics (beta)",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-07-learned-schema-analytics/",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "summary": "<p>Schema analytics is now available in beta for API Shield. You can inspect requests that violate automatically learned schema for a saved operation before enforcing schema validation.</p>\n<p>In <strong>Web Assets</strong> &gt; <strong>Operations</strong>, open the details view for a saved operation to explore <strong>Schema analytics</strong>. You can track daily violation percentages, inspect observed violations grouped by request field and constraint alongside the current learned schema, and",
+      "source": "Cloudflare Changelog",
+      "source_url": "https://developers.cloudflare.com/changelog/rss/index.xml",
+      "tags": [
+        "cloudflare",
+        "devtools"
+      ]
+    },
+    {
+      "title": "Basin SQL, Basin - Basin SQL query latency reduced by up to 65%",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-07-basin-sql-query-latency-improvements/",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "summary": "<p><a href=\"https://developers.cloudflare.com/basin-sql/\">Basin SQL</a> read queries now complete significantly faster. Before a query scans any data, Basin SQL loads the table's Apache Iceberg metadata from <a href=\"https://developers.cloudflare.com/basin-catalog/\">Basin Catalog</a>. This step accounted for more than half of total query time, and is now much cheaper:</p>\n<ul>\n<li><strong>Only referenced snapshots</strong>: For read queries and <code>DESCRIBE</code>, Basin SQL now requests only ",
+      "source": "Cloudflare Changelog",
+      "source_url": "https://developers.cloudflare.com/changelog/rss/index.xml",
+      "tags": [
+        "cloudflare",
+        "devtools"
       ]
     },
     {
@@ -60,199 +732,67 @@
       ]
     },
     {
-      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
-      "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
-      "published_at": "2026-12-06T22:59:51+00:00",
-      "summary": "<p>Article URL: <a href=\"https://unseen-japan.com/karte-data-leak-japan-banks/\">https://unseen-japan.com/karte-data-leak-japan-banks/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50788834\">https://news.ycombinator.com/item?id=50788834</a></p>\n<p>Points: 21</p>\n<p># Comments: 1</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
+      "title": "寝ている間に LLM が有望な売買ルールを探し続けるループを作った",
+      "link": "https://qiita.com/Koba_Anfield/items/ca2063a03f64d07a5406?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-06T22:11:52+00:00",
+      "summary": "こんにちは、アンフィールド（@bway5c）です!\n普段はマックンさんの AI Trade Lab で研鑽を積んでいます。\nこの記事は「botter／AI投資 Advent Calendar 2026」の7日目の記事です。\n個人で米国株のデイトレードの「勝てる戦略」を探す研...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
       "tags": [
         "tech",
-        "news"
+        "ja"
       ]
     },
     {
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "link": "https://twitter.com/game00dev/status/2129709935953076495",
-      "published_at": "2026-12-06T22:53:09+00:00",
-      "summary": "<p>Article URL: <a href=\"https://twitter.com/game00dev/status/2129709935953076495\">https://twitter.com/game00dev/status/2129709935953076495</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50788769\">https://news.ycombinator.com/item?id=50788769</a></p>\n<p>Points: 133</p>\n<p># Comments: 32</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
+      "title": "なぜ社内データを全部入れてもAIは使えないのか？ ― PMのための「価値から逆算する」データ整理4ステップ",
+      "link": "https://qiita.com/HironoK/items/7fa11f5f3460798a96e8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-06T22:10:58+00:00",
+      "summary": "はじめに\nこんにちは、Sapeetでプロジェクトマネージャーを担当している工藤です。\nここ1〜2年、業界を問わず多くのお客様から、似たご相談をいただくようになりました。\n\n「生成AIは導入した。社内のデータも入れた。でも、思ったほど使われていない」\n\n話を伺うと、AIの...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
       "tags": [
         "tech",
-        "news"
+        "ja"
       ]
     },
     {
-      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-      "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-      "published_at": "2026-12-06T22:32:45+00:00",
-      "summary": "<p>Article URL: <a href=\"https://twitter.com/rohanpaul_ai/status/2128994665320079536\">https://twitter.com/rohanpaul_ai/status/2128994665320079536</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50788570\">https://news.ycombinator.com/item?id=50788570</a></p>\n<p>Points: 113</p>\n<p># Comments: 43</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
+      "title": "スクリプトの自己修復に向けて、AIでスモークテストを復旧できるか検証してみた",
+      "link": "https://qiita.com/sa_me/items/92302b56fd2a78df1b61?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-06T22:10:13+00:00",
+      "summary": "Airtest × Claude Code で、止まったテストを AI で先に進めつつ、検証ブロッカーは見逃さない仕組みを試しました\n\nはじめに\nゲーム開発では、ビルドのたびに「本格的なテストを始められる状態か」をスモークテストで自動確認することがあります。ホームからクエス...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
       "tags": [
         "tech",
-        "news"
+        "ja"
       ]
     },
     {
-      "title": "Show HN: German Enigma Machine Walkthrough",
-      "link": "https://raemond.com/enigma/",
-      "published_at": "2026-12-06T21:36:50+00:00",
-      "summary": "<p>Article URL: <a href=\"https://raemond.com/enigma/\">https://raemond.com/enigma/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50788058\">https://news.ycombinator.com/item?id=50788058</a></p>\n<p>Points: 75</p>\n<p># Comments: 8</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
+      "title": "インシデント管理の自動化とAIによる初動対応の迅速化",
+      "link": "https://qiita.com/gyunyu_daisuki/items/3036fdaf49aef79278fc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-06T22:04:36+00:00",
+      "summary": "Zabbix ✕ Pleasanter連携で情報を一元管理\nみなさんこんにちは。Pleasanter使ってますか？\n昨年、Pleasanter×Zabbixでサーバー監視から棚卸まで一元管理する方法という記事を書きました。\nZabbixで検知した障害をAPIでPleasa...",
+      "source": "Qiita Trending (official)",
+      "source_url": "https://qiita.com/popular-items/feed",
       "tags": [
         "tech",
-        "news"
+        "ja"
       ]
     },
     {
-      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-      "link": "https://github.com/matu6968/open-mt7601u-fw",
-      "published_at": "2026-12-06T21:33:36+00:00",
-      "summary": "<p>Article URL: <a href=\"https://github.com/matu6968/open-mt7601u-fw\">https://github.com/matu6968/open-mt7601u-fw</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50788025\">https://news.ycombinator.com/item?id=50788025</a></p>\n<p>Points: 95</p>\n<p># Comments: 21</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
+      "title": "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
+      "link": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
+      "published_at": "2026-12-06T16:13:16+00:00",
+      "summary": "この記事は Google Cloud Japan Advent Calendar 2026 の 6 日目の記事で、「Google Cloud で作るソフトウェアファクトリー」シリーズの第 1 回です。製品の提供状況や数値は、2026 年 12 月時点の情報です。 コーディングエージェントが PR を作ることは、もう珍しくありません。 Google では、新規コードの 75% は AI が生成しエンジニアが承認したものです（2025 年秋は 50%、Google Cloud Next '26 のブログ、2026 年 4 月 22 日）。また、2026 年 10 月の Gemini 4 Ar...",
+      "source": "Zenn Trending",
+      "source_url": "https://zenn.dev/feed",
       "tags": [
         "tech",
-        "news"
+        "ja"
       ]
     },
     {
-      "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
-      "link": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
-      "published_at": "2026-12-06T21:29:40+00:00",
-      "summary": "<p>Article URL: <a href=\"http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html\">http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50787980\">https://news.ycombinator.com/item?id=50787980</a></p>\n<p>Points: 22</p>\n<p># Comments: 4</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
-      "tags": [
-        "tech",
-        "news"
-      ]
-    },
-    {
-      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
-      "link": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
-      "published_at": "2026-12-06T21:26:22+00:00",
-      "summary": "<p>Article URL: <a href=\"https://ashutoshai.com/showcase/guides/local-family-medical-companion\">https://ashutoshai.com/showcase/guides/local-family-medical-companion</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50787943\">https://news.ycombinator.com/item?id=50787943</a></p>\n<p>Points: 72</p>\n<p># Comments: 27</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
-      "tags": [
-        "tech",
-        "news"
-      ]
-    },
-    {
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "published_at": "2026-12-06T20:29:13+00:00",
-      "summary": "<p>Article URL: <a href=\"https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\">https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50787397\">https://news.ycombinator.com/item?id=50787397</a></p>\n<p>Points: 122</p>\n<p># Comments: 92</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
-      "tags": [
-        "tech",
-        "news"
-      ]
-    },
-    {
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "published_at": "2026-12-06T20:21:36+00:00",
-      "summary": "<p>Article URL: <a href=\"https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi\">https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50787332\">https://news.ycombinator.com/item?id=50787332</a></p>\n<p>Points: 453</p>\n<p># Comments: 270</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
-      "tags": [
-        "tech",
-        "news"
-      ]
-    },
-    {
-      "title": "Learnings from running an LLM honeypot network",
-      "link": "https://vectoral.com/blog/llm-honeypot-network",
-      "published_at": "2026-12-06T20:02:17+00:00",
-      "summary": "<p>Article URL: <a href=\"https://vectoral.com/blog/llm-honeypot-network\">https://vectoral.com/blog/llm-honeypot-network</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50787125\">https://news.ycombinator.com/item?id=50787125</a></p>\n<p>Points: 71</p>\n<p># Comments: 12</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
-      "tags": [
-        "tech",
-        "news"
-      ]
-    },
-    {
-      "title": "Robotic dog designed to scare off bears",
-      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
-      "published_at": "2026-12-06T18:38:33+00:00",
-      "summary": "<p>Article URL: <a href=\"https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/\">https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50786310\">https://news.ycombinator.com/item?id=50786310</a></p>\n<p>Points: 41</p>\n<p># Comments: 50</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
-      "tags": [
-        "tech",
-        "news"
-      ]
-    },
-    {
-      "title": "How fast can you break an elliptic curve?",
-      "link": "https://ecdlp.live/",
-      "published_at": "2026-12-06T17:44:04+00:00",
-      "summary": "<p>Article URL: <a href=\"https://ecdlp.live/\">https://ecdlp.live/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50785772\">https://news.ycombinator.com/item?id=50785772</a></p>\n<p>Points: 226</p>\n<p># Comments: 67</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
-      "tags": [
-        "tech",
-        "news"
-      ]
-    },
-    {
-      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
-      "link": "https://artie.com/careers",
-      "published_at": "2026-12-06T17:04:06+00:00",
-      "summary": "<p>Article URL: <a href=\"https://artie.com/careers\">https://artie.com/careers</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50785408\">https://news.ycombinator.com/item?id=50785408</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
-      "tags": [
-        "tech",
-        "news"
-      ]
-    },
-    {
-      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
-      "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-      "published_at": "2026-12-06T16:38:31+00:00",
-      "summary": "<p>Article URL: <a href=\"https://issei.space/blog/kindle-paperwhite-5th-gen-2026/\">https://issei.space/blog/kindle-paperwhite-5th-gen-2026/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50785178\">https://news.ycombinator.com/item?id=50785178</a></p>\n<p>Points: 95</p>\n<p># Comments: 68</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
-      "tags": [
-        "tech",
-        "news"
-      ]
-    },
-    {
-      "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "published_at": "2026-12-06T16:20:37+00:00",
-      "summary": "<p>Article URL: <a href=\"https://www.dogatekin.com/blog/zurich-cryptogram/\">https://www.dogatekin.com/blog/zurich-cryptogram/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50785014\">https://news.ycombinator.com/item?id=50785014</a></p>\n<p>Points: 431</p>\n<p># Comments: 69</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
-      "tags": [
-        "tech",
-        "news"
-      ]
-    },
-    {
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "published_at": "2026-12-06T16:04:41+00:00",
-      "summary": "<p>Article URL: <a href=\"https://hy.tencent.ai/research/hymath?langVersion=en\">https://hy.tencent.ai/research/hymath?langVersion=en</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50784883\">https://news.ycombinator.com/item?id=50784883</a></p>\n<p>Points: 781</p>\n<p># Comments: 290</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
-      "tags": [
-        "tech",
-        "news"
-      ]
-    },
-    {
-      "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
+      "title": "「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える",
       "link": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
       "published_at": "2026-12-06T15:00:07+00:00",
       "summary": "生成AIによって、ソフトウェア開発は大きく変わり始めています。 コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software Development Life Cycle）の多くの工程でAIが利用されるようになりました。 開発効率や品質が向上するのはもちろん重要です。 しかし、本当に大きな変化はそこではないのかもしれません。 AIを使って速くなるのは、開発者だけではないからです。 攻撃者もAIを使えます。 その前提に立つと、これからのセキュリティ設計では「脆弱性を作りこまないこと」だけでなく、 脆弱性が見つかり、攻撃が始まっても生き残れること まで考えてシステム...",
@@ -264,22 +804,10 @@
       ]
     },
     {
-      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-      "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "published_at": "2026-12-06T14:28:54+00:00",
-      "summary": "<p>Article URL: <a href=\"https://blog.everstrike.io/mt-gox-repayment-timeline/\">https://blog.everstrike.io/mt-gox-repayment-timeline/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50784058\">https://news.ycombinator.com/item?id=50784058</a></p>\n<p>Points: 262</p>\n<p># Comments: 179</p>",
-      "source": "Hacker News (front page)",
-      "source_url": "https://hnrss.org/frontpage",
-      "tags": [
-        "tech",
-        "news"
-      ]
-    },
-    {
-      "title": "【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか",
-      "link": "https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-06T11:08:12+00:00",
-      "summary": "はじめに\nこんにちは！一人アドカレ６日目のロホマン シャヒンです！\nこの記事は、VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026の６日目です。\n\nこの記事が少し...",
+      "title": "話しかけるだけで、プリザンターのアプリが1分半でできた",
+      "link": "https://qiita.com/Implem/items/ed87fb7d0c01142d6e83?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-06T13:12:43+00:00",
+      "summary": "この記事は OSSのノーコード・ローコード開発ツール「プリザンター」 Advent Calendar 2026 の6日目です。\n\nはじめに\n10年前の今日、富士通のアドベントカレンダーでプリザンターを紹介しました。\n当時、富士通グループ企業の社員だった私が、\n自分で考えて、...",
       "source": "Qiita Trending (official)",
       "source_url": "https://qiita.com/popular-items/feed",
       "tags": [
@@ -288,34 +816,10 @@
       ]
     },
     {
-      "title": "AWS Context をマネジメントコンソールでひと通り触ってみた",
-      "link": "https://zenn.dev/aws_japan/articles/f150a96c913d8a",
-      "published_at": "2026-12-06T09:02:48+00:00",
-      "summary": "2026.12 にようやく一般提供となった AWS Context を、コンソールでざっと触ってみたのでブログにまとめます。 AWS Context は、テーブルやドキュメントの中身と、それぞれのつながりをコンテキストグラフにまとめて、エージェントから使えるようにするサービスです。 ネットショップのデータをイメージして、次の 4 つを試してみました。 1/ Glue の用語集（Business glossaries）をテーブルと列に付ける 2/ ドキュメントからオントロジーを作る（オントロジーの生成） 3/ 作ったオントロジーが、テーブルとドキュメントの両方につながるかを見る 4/ テー...",
-      "source": "Zenn Trending",
-      "source_url": "https://zenn.dev/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "ブラウザのデータ保存、どれが安全なのか？ IndexedDB など7 種の保存先を「XSS耐性・容量・暗号化・リスク」で比較してみた（ LocalStorage・IndexedDB・Cookie・chrome.storage・OPFS など）",
-      "link": "https://qiita.com/songchong/items/b535cffe00b67e9cf65f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-06T08:10:12+00:00",
-      "summary": "Web アプリや Chrome 拡張機能を作ると、データをブラウザのどこに保存するかを決める場面があります。保存先は 7 種あり、どれが安全なのかは、仕様を読むだけでは分かりにくいところがあります。IT連携マップ編集部は、7 種の保存先を XSS 耐性・容量・暗号化・消去リ...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "委託先 1 社への侵入が「1.8 億件の漏えい」に見える仕組み — KARTE の影響を 81 件の発表から調べた",
-      "link": "https://qiita.com/songchong/items/266ec70bc8f698aeaab9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-06T08:10:07+00:00",
-      "summary": "2026 年 11 月、CX プラットフォーム「KARTE」への不正アクセスのあと、利用企業の公表が毎日のように続きました。各社の発表の数を足すと、1 億件を超えます。では、1 社への侵入が、なぜ「1.8 億件」の数になるのでしょうか。\n答えは、本体と利用企業とで、数えてい...",
+      "title": "非エンジニアがDifyでAIチャットボットを作ってみた話",
+      "link": "https://qiita.com/sayaka46/items/e2759047f02b24a3d65a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "published_at": "2026-12-06T08:36:12+00:00",
+      "summary": "記事を読みにきてくださってありがとうございます\nシステムアイで人事をやっていて、非エンジニアの私がノーコードで採用についての問い合わせに答えるチャットボットを作りました。「ちょっとやってみたい」くらいの気持ちで始めたチャットボットの作成、紆余曲折ありでなんとか完成した話です...",
       "source": "Qiita Trending (official)",
       "source_url": "https://qiita.com/popular-items/feed",
       "tags": [
@@ -342,341 +846,6 @@
       "summary": "はじめに\n最近、Microsoft CopilotにHTMLを作ってもらうことにハマっています。\n調べものをした結果や、何かを比較した結果など、とりあえずHTMLにしてもらうと、結構見やすいんですよね。\nで、最近は見やすくしてもらうだけでなく、HTMLにちょっとした機能を...",
       "source": "Qiita Trending (official)",
       "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "e2eのexplore機能を使い、工夫してみた〜AIエージェント時代のE2E自動テストフレームワーク〜",
-      "link": "https://qiita.com/55ymzn/items/be957cc224cb50df84a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-06T06:06:20+00:00",
-      "summary": "はじめに\n本記事は、e2e Advent Calendar 2026 の記事です。\n\n末村さんが以下の記事で「どなたか記事書いてほしいです！」と書いていたので、しゃあなしの explore 機能を試してみました。v0.26.1 のものです。\n\nAIエージェント時代のE...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "発表当日の朝30分で丸ごと作り直せる ― AIネイティブなスライド・動画資料づくり",
-      "link": "https://zenn.dev/nttdata_tech/articles/0e5de22811c1a3",
-      "published_at": "2026-12-06T03:00:06+00:00",
-      "summary": "AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026 の6日目を担当する Yacht です。 2026年11月24日、バンコクで開かれた NTT DATA のイベント「IGNITE」に出展しました。 ブースでは、私が取り組んでいる AI-Ready Knowledge の紹介動画を英語で流していました。ところが当日、英語の動画で足を止める人はあまりおらず、より目に留まりやすいタイ語の動画が必要だと判断しました。 急遽、そこから30分でタイ語画面版の動画を完成させました。作業は Claude Code に話しかけながら進めました。いわゆるバイブ...",
-      "source": "Zenn Trending",
-      "source_url": "https://zenn.dev/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "手動診断でしか見つからない脆弱性の話",
-      "link": "https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-06T02:27:19+00:00",
-      "summary": "こんにちは、株式会社ドットログのひよっこセキュリティエンジニアです。\n今回は、私の生業としている脆弱性診断の強みでもある手動診断について、自動スキャンとの違いを交えながらお話しします。\n\n目次\n\nはじめに\n自動スキャンが得意なこと\n自動・手動・コードレビューの役割分担\n\n自...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "履歴学習を実現するニューラルかな漢字変換モデル「nagamochi-v1」",
-      "link": "https://zenn.dev/azookey/articles/1f566c7167b6e4",
-      "published_at": "2026-12-06T02:01:28+00:00",
-      "summary": "2024年に公開したazooKey（macOS）では「ニューラルかな漢字変換システム Zenzai」という新しい仕組みを提案・搭載し、従来式の変換では実現不可能だった高精度な変換と実用的な速度を両立しました。 今回、これまで利用していた「zenz」というニューラルかな漢字変換モデルのシリーズと異なるアーキテクチャを持つ「nagamochi-v1」というモデルを構築し、履歴学習を大きく改善しました。この記事では履歴学習がこれまで難しかった背景や、nagamochi-v1の仕組みを紹介します。 nagamochi-v1は以下で試すことができます。 Zenzaiのコアにあるのは、zenzと呼ぶ...",
-      "source": "Zenn Trending",
-      "source_url": "https://zenn.dev/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "【DuckDB】推しが全国区になったので、私のユースケースを元に布教したい",
-      "link": "https://qiita.com/ryu-ki/items/97f03634e128345a23c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-06T01:16:41+00:00",
-      "summary": "はじめに\nre:Invent 2026 で、DuckDB が AWS の分析サービスの中心に置かれました。Amazon Athena のエンジンに DuckDB を選べるようになり、Amazon EMR と Amazon Redshift にも載る予定です。\n私は2025...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "各社 ontology プロダクトの思想を比較する",
-      "link": "https://zenn.dev/aishift/articles/22a98ea5311bed",
-      "published_at": "2026-12-06T00:00:07+00:00",
-      "summary": "この記事は AI Shift Advent Calendar 2026 の 6 日目の記事です🎄 こんにちは。AIチームの村田 ( @em_portero ) です。 LLM の性能が向上し続ける近年 \"何を彼らに入力するか\" という問いが常に議論されているように感じます。 ChatGPT 登場後の prompt engineering に始まり、context engineering として一般化され、ここ数ヶ月では ontology engineering という言葉も目にするようになりました。 いずれのタームも定義が揺れるものかと思いますが、個人的にはそれぞれ、 個別訓練が不要だが...",
-      "source": "Zenn Trending",
-      "source_url": "https://zenn.dev/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "【15選】こんなGitはやだ、引き継ぎで出会ったら白目をむくやつ",
-      "link": "https://qiita.com/sapi_kawahara/items/f51d16b001651ccdbdbf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T22:12:07+00:00",
-      "summary": "Gitは開発者の味方のはずだった。……はずだったのだが、引き継ぎ現場に放り込まれると怪異になる。\n「前任者がいなくなった」「ドキュメントがない」「でも本番は動いている」――そんな状況で出会う、思わず胃が痛くなる「ダメなGit」を15位から1位までのランキングで書く。\n\nこん...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "祖母の短歌をAIで画像から文字起こしするシステムを作り、無料かつ1週間で2,700首をデジタルデータ化した話",
-      "link": "https://qiita.com/h53/items/84f3449a74ca8d3eb7ae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T22:09:31+00:00",
-      "summary": "本記事は 「Solve」を体現する！ Works Human Intelligence Advent Calendar 2026 の6日目の記事です。\n\n概要（TL;DR）\n\n祖母が約30年に渡って短歌雑誌に投稿した短歌を全てデジタルデータ化する必要が生じたよ\nスマホで短歌...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "FDEってEngineerだけどメインはエンジニアリングなんかじゃなかった",
-      "link": "https://qiita.com/kurogoma939/items/8cfa9467fdef22178a28?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T22:09:30+00:00",
-      "summary": "弊社は AI エージェントの導入支援を、VISIONARY FDE という名前で提供しています。FDE（Forward Deployed Engineer）は、顧客と直接組んで、自社の技術を顧客に固有の課題に合わせて組み立て、本番の導入と運用まで自分で担い、現場で学んだこと...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "Flutterのホーム画面ウィジェットでhome_widgetをやめてPigeonに変更した理由",
-      "link": "https://qiita.com/raphael-kawabata/items/26c56dc07cf5db6fbe12?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T22:09:23+00:00",
-      "summary": "Flutterのホーム画面ウィジェットでhome_widgetをやめてPigeonに変更した理由\n\nはじめに\nスマホのホーム画面に「今日の天気」や「カレンダー」がパッと表示される ホーム画面ウィジェット、便利ですよね。\nFlutter（フラッター）という技術を使うと、iP...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "線形代数からはじめるフーリエ変換",
-      "link": "https://qiita.com/uyu0914/items/0ffd42939dc8f5e51ae6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T22:08:52+00:00",
-      "summary": "はじめに\n初めまして！PhysiKyu Advent Calenderの6日目を担当させていただく, 理学部物理学科1年のうゆと申します.\n今回, 人生で初めてこういった記事を書くにあたって, テーマ選びには非常に手こずりました...というのも, そもそも何を書けばいいの...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "Power Automate（クラウドフロー）で、SharePoint リストの画像列をメールの添付ファイルとして送信したい",
-      "link": "https://qiita.com/eigogakuto/items/37484ea4770f45ce335b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T22:08:44+00:00",
-      "summary": "この記事は、Microsoft Power Automate Advent Calendar 2026 12月06日担当分の記事です。\n\n序\nPower Automate を使って、SharePoint リストに保存されている画像をメールに添付して送信したい....",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "イチローかAIかクイズ",
-      "link": "https://qiita.com/kawai1001/items/70791173cd913d439a8d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T22:08:28+00:00",
-      "summary": "星新一賞の衝撃\nこんにちは。カワイです。\n星新一賞はご存じでしょうか。\nショートショートの巨匠、星新一の名を冠した、SFショートショート及びSF短編小説を対象とした公募文学賞なのですが、\n今年の2月に発表された第13回星新一賞の一般部門の受賞4作品中3作品で、AIが使用さ...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "Power Apps 新しい自動生成アプリを確認してみる",
-      "link": "https://qiita.com/yamad365/items/f20d862eef395f05ff6d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T22:07:50+00:00",
-      "summary": "以前の記事では、SharePoint リストから生成される新しい Power Apps キャンバスアプリについて紹介しました。\n\n今回は、その続きです。\nこの記事は、Power Apps Advent Calendar 2026 12月6日 担当分の記事です。\n\nPow...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "Power BI Desktop for Appsを試してみた",
-      "link": "https://qiita.com/tsukapon/items/b03880f392c4d84d37d7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T22:07:13+00:00",
-      "summary": "この記事は Microsoft Power BI Advent Calendar 2026 の 6日目 の記事です。\n\n自己紹介\n佐賀県で着物小売業の情シスをしています。\nまたSAGA Smart Communityのローコードツール勉強会の主催者として、佐賀市内また...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "自治体システム標準化と文字 ― 行政事務標準文字を PythonとJava で確かめてみた",
-      "link": "https://qiita.com/mogu64000/items/334f2514caaf829d1ec3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T22:04:36+00:00",
-      "summary": "はじめに\n公共システム Advent Calendar 2026、6日目の記事です。\n\nこの記事を書いた理由\n自治体システム標準化において、「データ要件・連携要件の標準仕様」が制定されたことは、非常に重要なポイントです。文字の扱いは、このデータ要件・連携要件の標準仕様に加...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "もしも絵心がない人が描いた動物の正面の絵が象形文字になったら",
-      "link": "https://qiita.com/10long/items/6a3b509d5fd1abfdc3c8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T22:03:59+00:00",
-      "summary": "はじめに\nこの記事は SEIYU&amp;TRIAL Advent Calendar 2026 の 5 日目の記事です。\n昨日は、@tou_kenichiro さんの「生成AIパスポートの取り方」でした。AIパスポートというか、今のご時世なんでもAIでできちゃうから、そういう意味...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "\"あの人が辞める前に\" - Webex 会話丸ごと アーカイブツール (+自分用拡張)",
-      "link": "https://qiita.com/kikuta2055/items/28a28c08bff2e4498390?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T22:03:53+00:00",
-      "summary": "はじめに\n\nこの記事はシスコの有志による Cisco Systems Japan Advent Calendar 2026 の 六日目として投稿しています。\n\n2017年版: https://qiita.com/advent-calendar/2017/cisco\n2...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
-      "link": "https://zenn.dev/mediba/articles/8ac621d40b67da",
-      "published_at": "2026-12-05T22:00:05+00:00",
-      "summary": "仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・整形・振り分けの 3 つに分けて書きます。 先に、前提を 3 つ断っておきます。 利用している AI エージェントは Claude Code です。ほかのエージェントでも使えるように、指示は AGENTS.md に書いています（実際に試したのは Claude Code だけ...",
-      "source": "Zenn Trending",
-      "source_url": "https://zenn.dev/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "All Builders Welcome Grantとして初めて参加したAWS re:Inventで得た、技術以外の4つの学び",
-      "link": "https://qiita.com/hoshi7_n/items/d1c05ed8cd3f2eb2ef6e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T15:43:57+00:00",
-      "summary": "はじめに\n今年、All Builders Welcome Grantに採択いただき、2度目となるAWS re:Inventに参加しました。\nAWS re:Inventといえば、新サービスの発表や技術セッション、ワークショップなど、最先端の技術を学ぶことができるイベントです...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "AI時代だからこそ、Qiitaにアウトプットする意味があると思う",
-      "link": "https://qiita.com/keitakei777/items/d09eebd08264bc72547d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T15:28:37+00:00",
-      "summary": "はじめてのアドベントカレンダーということで、記事をアウトプットするという観点でちょっと考えたことを記事としていきます。（あくまで個人的な意見も含んでいますのでご承知を）\nまず結論として、技術を学習するうえで、Qiitaなどに記事を書くことは、非常に効果的な学習方法の一つだと...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "Kotlinで円周率を計算してみよう",
-      "link": "https://qiita.com/tmyt/items/fa0f9e5fedd85321c0a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T15:00:36+00:00",
-      "summary": "まえがき\n私、去年も円周率を計算していた1みたいなんですが、今年も円周率を計算する話をします。\nみなさんKotlinは使っていますか？私は普段あまり使う機会がないのですが、Kotlinは大好きです。Kotlinの好きなところを挙げるとするとベタですが by によるProp...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "AIに任せて作った個人ツールたち",
-      "link": "https://zenn.dev/babyjob/articles/introduction-to-personal-tools",
-      "published_at": "2026-12-05T15:00:07+00:00",
-      "summary": "この記事は BABY JOB Advent Calendar 2026 の 6 日目の記事です。 AIが登場してから、その活用方法についてたくさんの話題が上がっています。 プロンプトエンジニアリング、ガードレール、ループエンジニアリング、ソフトウェアファクトリー……。毎週のように新しい言葉が生まれ、追いかけるだけでも一苦労... 正直なところ、AI関連の話題に少し疲れてきた方もいるのではないでしょうか。 そこで！この記事では箸休めとして、深いことは何も考えずにAIに頼んで作った、しょうもない個人ツールをいくつか紹介しようと思います！！ 肩の力を抜いてお読みください！！ 一言でいうと、どう...",
-      "source": "Zenn Trending",
-      "source_url": "https://zenn.dev/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "Copilot Harness のコンテキストウィンドウ上限値を計測してみた",
-      "link": "https://qiita.com/katohiro_fi/items/e8766489e022049a53aa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T13:58:58+00:00",
-      "summary": "サマリー（忙しい人向け）\nMicrosoft Copilot Harness（Copilot Studio Agent）が、1つのウインドウでどこまで覚えているか、そのコンテキストウィンドウ上限値を計測しました。\nモデルはClaude Sonnet 5.5とClaude ...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "Microsoft Discoveryで細胞画像解析・ゲノム解析・文献レビューを試してみた　～研究ワークフローはどこまで一気通貫になるのか？～",
-      "link": "https://qiita.com/punico/items/705d2ae30cc3b9d53f0f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "published_at": "2026-12-05T11:16:02+00:00",
-      "summary": "はじめに\n先日、Microsoft Discoveryを触る機会があり、\n\nCell Paintingを用いた細胞形態解析\nSARS-CoV-2の変異解析ワークフロー整理\nSARS-CoV-2関連文献の比較レビュー\n\nを試してみました。\n実際に使ってみて感じたのは、\n\nD...",
-      "source": "Qiita Trending (official)",
-      "source_url": "https://qiita.com/popular-items/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "脆弱性検知ツール作ってみた",
-      "link": "https://zenn.dev/wwwave/articles/25eedc6bb7a468",
-      "published_at": "2026-12-05T09:14:00+00:00",
-      "summary": "この記事は、社内アドベントカレンダー12/5の記事です。 最近、脆弱性の情報が次から次へと発表されて大変ですよね。 どういう脆弱性なのか、自分たちのプロダクトには関係あるのかなどなど 情報のキャッチアップと対応の判断がとにかく求められて大変です。 今回はその問題を少しでも解決するための脆弱性検知ツールを作成してみました。 今回はGASのWebアプリとして作りました。 画面はこんな感じ。 ※テスト用に登録したSBOMを使ってます 1日に1回、関連する脆弱性があるかをチェックして、対応や検討が必要なものがあれば通知が飛んでいきます。 チェック対象はSBOMに記載のあるコンポーネントが中心。 ...",
-      "source": "Zenn Trending",
-      "source_url": "https://zenn.dev/feed",
-      "tags": [
-        "tech",
-        "ja"
-      ]
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "source": "OpenAI Blog",
-      "source_url": "https://openai.com/blog/rss.xml",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
-      "link": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
-      "published_at": "2026-12-05T02:59:20+00:00",
-      "summary": "Reactをはじめとする現代のWebフロントエンドでは、宣言的なUI、状態管理の抽象化、サーバーサイドレンダリング、非同期処理の宣言的な制御など、アプリケーション開発者が直接記述する命令的な処理を減らす仕組みが発展してきました。 一方で、アプリケーションそのもののアーキテクチャについては、依然として多くの設計上の課題が存在します。 ある機能を変更するために、複数のディレクトリを横断する必要がある 機能間の依存関係が複雑になり、変更の影響範囲を把握できない ビジネスロジックと副作用が混在し、テストや動作の予測が難しくなる フレームワークが提供する抽象化と、アプリケーション独自の設計が噛み合...",
-      "source": "Zenn Trending",
-      "source_url": "https://zenn.dev/feed",
       "tags": [
         "tech",
         "ja"
