@@ -1,76 +1,109 @@
-# RSS digest — 2026-12-21
+# RSS digest — 2026-12-22
 
-- Generated (UTC): 2026-12-21T00:10:02.866307+00:00
-- Items: 58
+- Generated (UTC): 2026-12-22T02:32:10.123685+00:00
+- Items: 73
 - Feeds OK: 16 / 16
 
 
 ## Hacker News (front page)
 
-- [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages) — `2026-12-20T23:18:37+00:00`
-- [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) — `2026-12-20T23:00:07+00:00`
-- [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/) — `2026-12-20T21:04:16+00:00`
-- [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka) — `2026-12-20T20:53:11+00:00`
-- [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) — `2026-12-20T19:52:05+00:00`
-- [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs) — `2026-12-20T18:22:56+00:00`
-- [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug) — `2026-12-20T18:11:16+00:00`
-- [What models do when humanity disappears](https://octopus-os.si/experiments/silent-earth/) — `2026-12-20T18:09:31+00:00`
-- [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/) — `2026-12-20T17:54:24+00:00`
-- [Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com) — `2026-12-20T17:41:43+00:00`
-- [Eating blueberries increases blood flow to brain regions linked to cognition](https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html) — `2026-12-20T16:57:50+00:00`
-- [The free-energy principle: a unified brain theory? (2010) [pdf]](https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf) — `2026-12-20T15:23:44+00:00`
-- [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) — `2026-12-20T15:06:01+00:00`
-- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) — `2026-12-20T12:37:23+00:00`
-- [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg) — `2026-12-20T11:13:15+00:00`
-- [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/) — `2026-12-20T10:20:00+00:00`
-- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) — `2026-12-20T09:50:06+00:00`
-- [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) — `2026-12-20T07:48:49+00:00`
-- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) — `2026-12-19T18:29:30+00:00`
-- [Flipping 450 pixels with 9 solenoids and precision timing [video]](https://www.youtube.com/watch?v=t78lDbjub_c) — `2026-12-19T14:15:53+00:00`
+- [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) — `2026-12-22T02:10:43+00:00`
+- [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator) — `2026-12-22T00:48:53+00:00`
+- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) — `2026-12-22T00:09:39+00:00`
+- [Opus 5.6 blocks any research in number theory and algebraic geometry](https://twitter.com/littmath/status/2135122318204526837) — `2026-12-21T23:59:00+00:00`
+- [Apple Container](https://github.com/apple/container) — `2026-12-21T23:42:42+00:00`
+- [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) — `2026-12-21T23:34:20+00:00`
+- [IACR Board Statement on AI and the Future of Open Cryptographic Research](https://iacr.org/policy/ai_statement.html) — `2026-12-21T22:56:11+00:00`
+- [The unreasonable effectiveness of affine transformations](https://liorpachter.wordpress.com/2026/12/21/affine-transformations/) — `2026-12-21T22:14:26+00:00`
+- [Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months) — `2026-12-21T22:00:36+00:00`
+- [Starship Flight 16](https://www.spacex.com/launches/starship-flight-16) — `2026-12-21T21:10:34+00:00`
+- [macOS Golden Gate 27.3.1 Released](https://support.apple.com/en-us/150285) — `2026-12-21T20:56:46+00:00`
+- [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces) — `2026-12-21T20:45:25+00:00`
+- [GNM – Google's new open-source 3D digital human head engine](https://google.github.io/GNM/) — `2026-12-21T20:41:55+00:00`
+- [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) — `2026-12-21T19:52:37+00:00`
+- [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) — `2026-12-21T19:36:02+00:00`
+- [Nvidia and SpaceXSI Join the Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/) — `2026-12-21T19:10:16+00:00`
+- [Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) — `2026-12-21T18:24:44+00:00`
+- [Lost John le Carré novella featuring George Smiley discovered in Oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford) — `2026-12-21T18:23:27+00:00`
+- [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/) — `2026-12-21T17:48:14+00:00`
+- [Pi Roam](https://pi.dev/roam) — `2026-12-21T17:05:56+00:00`
 
-## Qiita Trending (official)
+## AWS What's New
 
-- [Copilot code review が GA：Adaptive / Max の費用、30% オフ、1/14 の既定値変更、重大度フィルター](https://qiita.com/shahin0809/items/77113e4d4123c4375dba?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T18:38:01+00:00`
-- [【Google Cloud】AWSの感覚で触るとずれる！プロジェクト・API・VPC・IAMの違い早見表](https://qiita.com/KyoyaNishida/items/12528d550cf92a24f678?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T16:14:01+00:00`
-- [Power BIの「担当者が異動すると更新が止まる」問題をWorkspace Identityで解決したい](https://qiita.com/k_maki/items/c9956e6ec42a3b26b91b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T08:58:27+00:00`
-- [【Oracle AI Database@マルチクラウド】3つの認定で比較したクラウドとの繋ぎ方](https://qiita.com/KyoyaNishida/items/ba8cb9222d6af6dfed5f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T07:57:42+00:00`
-- [手書きでプログラミングしてみた](https://qiita.com/k-morita412/items/e63b6984d01d67fef67a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T06:59:32+00:00`
-- [Databricksのゴールドレイヤーでは何をするのか](https://qiita.com/yomogi_enginner/items/c5c61619c0af35e0fd5f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T06:50:58+00:00`
-- [君たちはどうTRIMるか ― Amazon EBS Adaptive VolumesのTRIMと性能負荷を実機で測定してみた](https://qiita.com/hachi3tsu/items/e865de8fd63838347d18?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T06:26:16+00:00`
-- [みんなでおしゃべりクソ野郎になろう 〜 Speaking能力アゲアゲ会のご紹介](https://qiita.com/rmrf/items/20c6cb5f457bd52b9a46?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T05:53:45+00:00`
-- [Reactで作ったシンプルな学習記録アプリをTypeScript, TailwindCSSを入れて改修した](https://qiita.com/taki-umi/items/b1ae1dbb16afa9f3a093?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T04:43:38+00:00`
-- [CopilotライセンスなしでWork IQ APIをPowerShellから叩いてみた](https://qiita.com/DaddyDaddy/items/eb3987107d64c0833749?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T03:32:50+00:00`
-- [[React] react-hook-form の初期値設定について(defaultValues or values)](https://qiita.com/taki-umi/items/436217d1038a1a724e71?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T03:04:47+00:00`
-- [【非エンジニア向け】Slackの名前に休暇情報を自動で書く仕組み](https://qiita.com/sh-kimura1106/items/96e2fb7c165b6fdb4e1c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T02:27:45+00:00`
-- [AXはDXの次ではない｜CWBJメンバーの「AXエバンジェリスト講座2026」受講記](https://qiita.com/makinono/items/174f0e9e3d780c0dd692?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-19T22:57:48+00:00`
-- [自作言語 Palanの紹介](https://qiita.com/tosyama/items/562ae3ac590a9738e2fd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-19T22:55:52+00:00`
-- [AWS EC2 Mac Instances の利用開始で躓いたこと](https://qiita.com/tmatsu200/items/32d31078f932db87b54e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-19T22:10:19+00:00`
-- [「Muse」に1日の行動管理を任せて分かった、AIエージェントに任せていいこと・ダメなこと](https://qiita.com/shuumiyamoto/items/4da441ff65ac448574a3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-19T22:09:54+00:00`
-- [AIは人間の感性を拡張できるのか？ ― AIと踊って、蒙古タンメンに負けた話](https://qiita.com/rihoyasui/items/e5fb694cb3a8f1332df4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-19T22:08:57+00:00`
-- [Copilot で業務の「効率」だけでなく「質」を上げられた、私の使い方と感謝を伝えたい](https://qiita.com/ikageso17g/items/8fd415b01ad4ed2f727f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-19T22:08:03+00:00`
-- [Linux環境の構築に携わった学び](https://qiita.com/takaha99/items/1e988b8c1008ea4c544a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-19T22:06:42+00:00`
-- [野良プロダクトエンジニアとして生きる](https://qiita.com/s_satoh/items/e1716d65c93ec70e6498?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-19T22:05:38+00:00`
-- [［構成図と比較表で見る］Bedrock AgentCoreで動くAIエージェントのセキュリティ機能のまとめ](https://qiita.com/j2-yano/items/41da4a4b2ed1740de097?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-19T22:03:50+00:00`
-- [Issue status と Project の Status、同期する？ しない？ Sync with issue status の使い分けと Repository boards 運用](https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-19T18:28:53+00:00`
-- [Lean 4を用いてMリーグ（麻雀）ルールを形式化したところ、考慮漏れを発見した](https://qiita.com/shosy/items/dd68340ea6cc9a30afc6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-19T14:33:09+00:00`
-- [CVE を見つけたとき、周りに何を伝えればいいのか調べてみた](https://qiita.com/11akajet/items/16f9ecf9b39cf4ca7710?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-19T13:47:04+00:00`
-- [その判断、本当に自分だけで決めて大丈夫？属人化リスクを防ぐ「報連相の仕組み化」](https://qiita.com/ryu_ji_0501/items/b9eea9423afc3077a574?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-19T10:45:15+00:00`
-- [AI Builders Day 2026 登壇資料まとめ](https://qiita.com/kuracchi_enj/items/9b7d2a4de72d0a4e671b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-19T10:19:03+00:00`
-- [なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解](https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-19T05:32:36+00:00`
-
-## Zenn Trending
-
-- [Authorization: Bearer を書くのをやめて、DPoPを使おう](https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer) — `2026-12-19T22:00:07+00:00`
-- [Anthropic が発表した新言語 Rattle が気になったので覗いてみた](https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061) — `2026-12-19T14:50:47+00:00`
-- [RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40](https://zenn.dev/bpf/articles/c226ce9dea6851) — `2026-12-19T13:37:16+00:00`
-- [Ceph から学ぶストレージ入門](https://zenn.dev/r4ynode/articles/ceph-storage-intro) — `2026-12-19T12:00:05+00:00`
-- [複数プロジェクトを並行で回すときに意識していたこと](https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c) — `2026-12-19T11:41:33+00:00`
-- [ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）](https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1) — `2026-12-19T08:19:55+00:00`
-- [M5Stack との蜜月を目指して](https://zenn.dev/micchiebear/articles/58f75b779194bb) — `2026-12-19T07:46:48+00:00`
-- [デジタル庁「AI駆動開発実践ガイドブック」（DS-930）を整理する](https://zenn.dev/gekal/articles/digital-agency-ai-driven-development-guidebook) — `2026-12-19T04:40:12+00:00`
-- [Raspberry Pi Pico の動かし方](https://zenn.dev/megeton/articles/c534f700abf98d) — `2026-12-19T04:32:55+00:00`
-- [人に見せるREADMEをもっとリッチにしよう](https://zenn.dev/9me/articles/a56f10b524878f) — `2026-12-19T03:59:45+00:00`
+- [Amazon VPC now supports custom rule limits for individual security groups](https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/) — `2026-12-21T23:31:00+00:00`
+- [AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager](https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/) — `2026-12-21T23:12:00+00:00`
+- [Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/) — `2026-12-21T20:25:00+00:00`
+- [Amazon Connect Customer adds 50 new voices for agentic self-service](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/) — `2026-12-21T20:13:00+00:00`
+- [Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency](https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/) — `2026-12-21T20:00:00+00:00`
+- [Amazon Connect Customer now supports four new locales for agentic voice experiences](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/) — `2026-12-21T18:30:00+00:00`
+- [OpenAI Voyager program is now available to AWS customers in gated preview](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/) — `2026-12-21T16:06:00+00:00`
+- [Amazon Connect Customer simplifies Cases APIs for faster integration](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis) — `2026-12-21T16:00:00+00:00`
+- [Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/) — `2026-12-21T16:00:00+00:00`
+- [Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/) — `2026-12-21T15:00:00+00:00`
+- [AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway](https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/) — `2026-12-21T13:00:00+00:00`
+- [Amazon SQS now supports up to 100 message attributes](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/) — `2026-12-21T08:00:00+00:00`
+- [Amazon WorkSpaces Applications adds AWS PrivateLink for Windows Desktop OS](https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/) — `2026-12-21T08:00:00+00:00`
 
 ## Cloudflare Changelog
 
-- [Cloud Workload Security - CWS proxy 0.4.0](https://developers.cloudflare.com/changelog/post/2026-12-18-cws-proxy-0-4-0/) — `2026-12-19T09:54:49+00:00`
+- [Containers - Default single-instance Container limits doubled to 8 vCPU, 24 GiB memory, and 40 GB disk](https://developers.cloudflare.com/changelog/post/2026-12-17-double-default-instance-limits/) — `2026-12-21T18:29:41+00:00`
+- [Cloudflare Observability, Analytics, Cloudflare Fundamentals - New Observability and Dashboards roles](https://developers.cloudflare.com/changelog/post/2026-12-21-observability-and-dashboards-roles/) — `2026-12-21T16:07:27+00:00`
+- [Cloudflare One Client - Cloudflare One Client for macOS (version 2026.10.2792.1)](https://developers.cloudflare.com/changelog/post/2026-12-21-warp-macos-beta/) — `2026-12-21T16:05:55+00:00`
+- [Cloudflare One Client - Cloudflare One Client for Windows (version 2026.10.2792.1)](https://developers.cloudflare.com/changelog/post/2026-12-21-warp-windows-beta/) — `2026-12-21T16:05:38+00:00`
+- [Analytics, Cloudflare CLI - CLI SQL commands use account-scoped endpoints](https://developers.cloudflare.com/changelog/post/2026-12-21-sql-account-scoped-endpoints/) — `2026-12-21T15:13:56+00:00`
+
+## GitHub Blog
+
+- [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/) — `2026-12-21T16:00:00+00:00`
+
+## Google AI Blog
+
+- [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/) — `2026-12-21T16:00:00+00:00`
+
+## Zenn Trending
+
+- [止まらないプログレスバーの作り方](https://zenn.dev/litalico/articles/57dffb4d44dd40) — `2026-12-21T15:00:07+00:00`
+- [WebブラウザでNostrのタイムラインを高速に読み込むための工夫](https://zenn.dev/lkjsxc/articles/7fe7ebbf80f2f2) — `2026-12-21T14:45:03+00:00`
+- [Lean の vcgen で手続き的プログラムを検証する -- Boyer-Moore の多数決アルゴリズム --](https://zenn.dev/rikitoro/articles/2b9c75102b4ca9) — `2026-12-21T13:09:44+00:00`
+- [2026年のLLM系論文私的5選](https://zenn.dev/mkj/articles/d3a23f94d49e63) — `2026-12-21T12:30:05+00:00`
+- [現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ](https://zenn.dev/tanukiring/articles/80e320929ca19a) — `2026-12-21T09:18:55+00:00`
+- [プロダクトエンジニアは、どこまで仕様を決めていいのか](https://zenn.dev/moshjp/articles/588e00d307a531) — `2026-12-21T02:32:27+00:00`
+- [脆弱性対応を自律的に行うSecurity Factoryを構築する](https://zenn.dev/ubie_dev/articles/38c9bbda6bac75) — `2026-12-21T02:19:13+00:00`
+- [パレート最適化で「通勤しやすく、家賃が安く、買い物や移動に困らない」理想の居住駅を探してみた](https://zenn.dev/dalab/articles/bbe19ede6ee404) — `2026-12-21T01:00:05+00:00`
+- [AI-DLC 2.12 で複数リポジトリをチームで分担する](https://zenn.dev/aws_japan/articles/aidlc-workflows-multirepo-kiro-cli) — `2026-12-20T12:35:24+00:00`
+
+## Cloudflare Blog
+
+- [Introducing global rate limiting](https://blog.cloudflare.com/global-rate-limiting/) — `2026-12-21T14:00:00+00:00`
+
+## OpenAI Blog
+
+- [Introducing OpenAI Voyager](https://openai.com/index/voyager) — `2026-12-21T14:00:00+00:00`
+- [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) — `2026-12-21T06:00:00+00:00`
+- [The next generation of game development](https://openai.com/index/next-generation-game-development) — `2026-12-21T05:44:00+00:00`
+- [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber) — `2026-12-21T00:00:00+00:00`
+- [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra) — `2026-12-21T00:00:00+00:00`
+
+## Qiita Trending (official)
+
+- [【OCI】東京⇔大阪の遅延は約8.7ms！RPCでつないで公式ダッシュボードと比べてみた](https://qiita.com/KyoyaNishida/items/0e5c5ce7046fd46463aa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-21T13:21:30+00:00`
+- [AIにハーネスが必要なら、人間にも必要だ──2年目エンジニアのデスク環境紹介](https://qiita.com/Daddy_Daddy/items/1a04a37536fbec66e72b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-21T10:22:17+00:00`
+- [読んだら♡を送りませんか、というご提案](https://qiita.com/Blacpans/items/3abd99d4c08bfda86917?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-21T06:41:01+00:00`
+- [「Claude 禁止」のライセンスを置くと、Claude は作業を断るのか](https://qiita.com/suwa_nobu/items/34fea8299d71eb766b33?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-21T03:48:11+00:00`
+- [Copilot や Power Platform の「伴走支援」には、どのようなスキルが求められるのか考えてみる](https://qiita.com/Takashi_Masumori/items/a0bb59fb6a0b82d17573?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-21T03:23:21+00:00`
+- [紙の上の仕事はAIに、隣に座る仕事は人に ― 生成AIは「最高速の紙の上のコンサル」だったという話](https://qiita.com/tomoyuki_hiraga/items/9b30ea93a26b0e4a2f5d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-21T01:07:24+00:00`
+- [AIが書く時代、エンジニアの仕事は「読んで責任を持つこと」になった](https://qiita.com/iwata_at/items/1942de7dd1d55529b29c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T22:12:04+00:00`
+- [アイコンに恋して（キャンバスアプリのクラシック・モダンのアイコン検索を作った）](https://qiita.com/akira_365/items/5ad2ffc712d447d8594f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T22:09:35+00:00`
+- [年末の大掃除として、自宅のUSBケーブル22本をUSBテスターで測って9本捨てた](https://qiita.com/Suemura/items/93fc04fb11fdbf146566?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T22:08:47+00:00`
+- [Claude Codeの「スキル」でテストケース作成を自動化したら、1機能あたり2人日ほど工数削減できた話](https://qiita.com/over_/items/6bd29478efe91356ec42?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T22:07:53+00:00`
+- [AI とデータがあれば、BI は不要なのか](https://qiita.com/PowerBIxyz/items/41a1ead4419b5c306a74?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T22:07:44+00:00`
+- [消費税1%のレジを作ったら、Quarkusの答え合わせにLeanを持ち込むことになった](https://qiita.com/satoshihiraishi/items/09ef234e913ec111ede3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T22:03:10+00:00`
+- [おれは本番DBへアプリを向けていたらいつのまにかそこは検証DBだった（どうすんだよ）](https://qiita.com/nfujita55a/items/ddfc06d29245213b7c15?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T16:43:15+00:00`
+- [【Google Cloud】AWSの感覚で触るとずれる！プロジェクト・API・VPC・IAMの違い早見表](https://qiita.com/KyoyaNishida/items/12528d550cf92a24f678?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T16:14:01+00:00`
+- [設計書のGitHub版管理・再提出フロー「Issue-Driven Spec Patch Flow」の提案](https://qiita.com/sapi_kawahara/items/5f8f7dd85fa4b77a7282?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T13:28:11+00:00`
+- [パワポも動画も作らない。検証メモからClaudeのArtifactsで勉強会の資料を作ってみた](https://qiita.com/you_184/items/ab175b14063c01e94678?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T09:02:20+00:00`
+- [みんなでおしゃべりクソ野郎になろう 〜 Speaking能力アゲアゲ会のご紹介](https://qiita.com/rmrf/items/20c6cb5f457bd52b9a46?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items) — `2026-12-20T05:53:45+00:00`
+
+## Google Cloud Release Notes
+
+- [December 21, 2026](https://docs.cloud.google.com/release-notes#December_21_2026) — `2026-12-21T08:00:00+00:00`
